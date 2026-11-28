@@ -1,5 +1,5 @@
 {
-  "candidate_blocks_checked": 4925,
+  "candidate_blocks_checked": 4942,
   "daily_topic_mentions": [
     {
       "candidate_blocks": 3,
@@ -12012,162 +12012,270 @@
       "date": "2026-11-25",
       "mentioning_reports": 1,
       "topic": "vaccination"
+    },
+    {
+      "candidate_blocks": 3,
+      "date": "2026-11-26",
+      "mentioning_reports": 1,
+      "topic": "border_screening"
+    },
+    {
+      "candidate_blocks": 4,
+      "date": "2026-11-26",
+      "mentioning_reports": 1,
+      "topic": "community_engagement"
+    },
+    {
+      "candidate_blocks": 3,
+      "date": "2026-11-26",
+      "mentioning_reports": 1,
+      "topic": "contact_tracing"
+    },
+    {
+      "candidate_blocks": 4,
+      "date": "2026-11-26",
+      "mentioning_reports": 1,
+      "topic": "ipc_and_burials"
+    },
+    {
+      "candidate_blocks": 5,
+      "date": "2026-11-26",
+      "mentioning_reports": 1,
+      "topic": "laboratory"
+    },
+    {
+      "candidate_blocks": 1,
+      "date": "2026-11-26",
+      "mentioning_reports": 1,
+      "topic": "logistics_and_supplies"
+    },
+    {
+      "candidate_blocks": 1,
+      "date": "2026-11-26",
+      "mentioning_reports": 1,
+      "topic": "psychosocial_support"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-11-26",
+      "mentioning_reports": 1,
+      "topic": "service_continuity"
+    },
+    {
+      "candidate_blocks": 4,
+      "date": "2026-11-26",
+      "mentioning_reports": 1,
+      "topic": "surveillance_and_alerts"
+    },
+    {
+      "candidate_blocks": 14,
+      "date": "2026-11-26",
+      "mentioning_reports": 1,
+      "topic": "treatment_capacity"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-11-26",
+      "mentioning_reports": 1,
+      "topic": "vaccination"
     }
   ],
   "event_type_province_clusters": [
     {
-      "candidate_passages": 328,
+      "candidate_passages": 331,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 92,
+      "distinct_reporting_sitreps": 93,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-07-26",
-      "last_report_date": "2026-11-25",
+      "last_report_date": "2026-11-26",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
         {
-          "excerpt": "Ituri : 13 laboratoires sur 15 ont fonctionné (86,7 %), les laboratoires de la Maladie à Virus Ebola (MVE) des zones de santé de Nizi et Lita ayant été suspendus en raison de la situation sécuritaire ",
+          "excerpt": "Tshopo : Lancement du renforcement des capacités diagnostiques MVE pour les prestataires de laboratoire, Descente de travail au CTE pour améliorer la promptitude et la fluidité du circuit des échantil",
           "source": {
-            "candidate_id": "195-p07-b000-607f442fa9",
-            "date": "2026-11-25",
+            "candidate_id": "196-p07-b000-6eb8ceedb7",
+            "date": "2026-11-26",
             "page": 7,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
           }
         },
         {
-          "excerpt": "Haut-Uélé : 6 100 doses reçues, 5 097 doses utilisées (couverture de 84 %), laissant un reliquat de 1 003 doses à travers les ZS éligibles. 5. Continuité des Soins 5.2.1. Principales actions Ituri : É",
+          "excerpt": "Nord-Kivu : 94 alertes de décès reçues, aboutissant à la réalisation de 92 EDS (avec prélèvement de swabs), malgré des contraintes logistiques et sécuritaires observées dans certaines zones (ex. Oicha",
           "source": {
-            "candidate_id": "195-p09-b000-7f10eed5f9",
-            "date": "2026-11-25",
+            "candidate_id": "196-p07-b001-0e179e09e7",
+            "date": "2026-11-26",
+            "page": 7,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
+        {
+          "excerpt": "Nord-Kivu : Intensification des activités de communication : 1 906 visites à domicile (touchant 176 745 personnes), 4 257 causeries éducatives et 161 sessions de communication de masse, Actions ciblée",
+          "source": {
+            "candidate_id": "196-p09-b000-678673d68a",
+            "date": "2026-11-26",
             "page": 9,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
-        },
-        {
-          "excerpt": "Haut-Uélé : Couverture de 6/8 ZS touchées, prise en charge de 63 patients (32 confirmés et 31 suspects), annonce de 8 résultats de laboratoire et suivi de 51 accompagnants, 62 PPL et 7 membres de ména",
-          "source": {
-            "candidate_id": "195-p10-b000-cfa59bfb16",
-            "date": "2026-11-25",
-            "page": 10,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 345,
+      "candidate_passages": 348,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 109,
+      "distinct_reporting_sitreps": 110,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-06-30",
-      "last_report_date": "2026-11-25",
+      "last_report_date": "2026-11-26",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
-          "excerpt": "Le taux de suivi des contacts s’établit à 82,1 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (85,1%) mais toujours inférieur au seuil de 95 %, avec l",
+          "excerpt": "Tshopo : Lancement du renforcement des capacités diagnostiques MVE pour les prestataires de laboratoire, Descente de travail au CTE pour améliorer la promptitude et la fluidité du circuit des échantil",
           "source": {
-            "candidate_id": "195-p05-b014-a0af9399a0",
-            "date": "2026-11-25",
-            "page": 5,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
+            "candidate_id": "196-p07-b000-6eb8ceedb7",
+            "date": "2026-11-26",
+            "page": 7,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
           }
         },
         {
-          "excerpt": "Ituri : 13 laboratoires sur 15 ont fonctionné (86,7 %), les laboratoires de la Maladie à Virus Ebola (MVE) des zones de santé de Nizi et Lita ayant été suspendus en raison de la situation sécuritaire ",
+          "excerpt": "Nord-Kivu : 94 alertes de décès reçues, aboutissant à la réalisation de 92 EDS (avec prélèvement de swabs), malgré des contraintes logistiques et sécuritaires observées dans certaines zones (ex. Oicha",
           "source": {
-            "candidate_id": "195-p07-b000-607f442fa9",
-            "date": "2026-11-25",
+            "candidate_id": "196-p07-b001-0e179e09e7",
+            "date": "2026-11-26",
             "page": 7,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
           }
         },
         {
-          "excerpt": "Nord-Kivu : 77 alertes de décès reçues, 52 EDS réalisées, et 1 corps swabé. Tshopo : 7 alertes de décès gérées au total, avec un taux de réalisation des EDS de 66 %. Ituri : 74 alertes reçues (dont 28",
+          "excerpt": "Nord-Kivu : Intensification des activités de communication : 1 906 visites à domicile (touchant 176 745 personnes), 4 257 causeries éducatives et 161 sessions de communication de masse, Actions ciblée",
           "source": {
-            "candidate_id": "195-p07-b001-9bbc8673b5",
-            "date": "2026-11-25",
-            "page": 7,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
+            "candidate_id": "196-p09-b000-678673d68a",
+            "date": "2026-11-26",
+            "page": 9,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 582,
+      "candidate_passages": 586,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 168,
+      "distinct_reporting_sitreps": 169,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-05-19",
-      "last_report_date": "2026-11-25",
+      "last_report_date": "2026-11-26",
       "province_mention": "Ituri",
       "recent_examples": [
         {
-          "excerpt": "Le taux de suivi des contacts s’établit à 82,1 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (85,1%) mais toujours inférieur au seuil de 95 %, avec l",
+          "excerpt": "Le taux de suivi des contacts s’établit à 79,2 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (82,1%) mais toujours inférieur au seuil de 95 %, avec l",
           "source": {
-            "candidate_id": "195-p05-b014-a0af9399a0",
-            "date": "2026-11-25",
+            "candidate_id": "196-p05-b014-f9b9daa53c",
+            "date": "2026-11-26",
             "page": 5,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
           }
         },
         {
-          "excerpt": "Ituri : 13 laboratoires sur 15 ont fonctionné (86,7 %), les laboratoires de la Maladie à Virus Ebola (MVE) des zones de santé de Nizi et Lita ayant été suspendus en raison de la situation sécuritaire ",
+          "excerpt": "Tshopo : Lancement du renforcement des capacités diagnostiques MVE pour les prestataires de laboratoire, Descente de travail au CTE pour améliorer la promptitude et la fluidité du circuit des échantil",
           "source": {
-            "candidate_id": "195-p07-b000-607f442fa9",
-            "date": "2026-11-25",
+            "candidate_id": "196-p07-b000-6eb8ceedb7",
+            "date": "2026-11-26",
             "page": 7,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
           }
         },
         {
-          "excerpt": "Nord-Kivu : 77 alertes de décès reçues, 52 EDS réalisées, et 1 corps swabé. Tshopo : 7 alertes de décès gérées au total, avec un taux de réalisation des EDS de 66 %. Ituri : 74 alertes reçues (dont 28",
+          "excerpt": "Nord-Kivu : 94 alertes de décès reçues, aboutissant à la réalisation de 92 EDS (avec prélèvement de swabs), malgré des contraintes logistiques et sécuritaires observées dans certaines zones (ex. Oicha",
           "source": {
-            "candidate_id": "195-p07-b001-9bbc8673b5",
-            "date": "2026-11-25",
+            "candidate_id": "196-p07-b001-0e179e09e7",
+            "date": "2026-11-26",
             "page": 7,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 575,
+      "candidate_passages": 579,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 158,
+      "distinct_reporting_sitreps": 159,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-05-27",
-      "last_report_date": "2026-11-25",
+      "last_report_date": "2026-11-26",
       "province_mention": "Nord-Kivu",
       "recent_examples": [
         {
-          "excerpt": "Le taux de suivi des contacts s’établit à 82,1 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (85,1%) mais toujours inférieur au seuil de 95 %, avec l",
+          "excerpt": "Le taux de suivi des contacts s’établit à 79,2 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (82,1%) mais toujours inférieur au seuil de 95 %, avec l",
           "source": {
-            "candidate_id": "195-p05-b014-a0af9399a0",
-            "date": "2026-11-25",
+            "candidate_id": "196-p05-b014-f9b9daa53c",
+            "date": "2026-11-26",
             "page": 5,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
           }
         },
         {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 201 échantillons ont été reçus et 193 analysés (8 en cours), ventilés entre 111 nouveaux échantillons testés (taux de positivité de 14 %, soit e",
+          "excerpt": "Tshopo : Lancement du renforcement des capacités diagnostiques MVE pour les prestataires de laboratoire, Descente de travail au CTE pour améliorer la promptitude et la fluidité du circuit des échantil",
           "source": {
-            "candidate_id": "195-p06-b048-a5444710b9",
-            "date": "2026-11-25",
-            "page": 6,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
+            "candidate_id": "196-p07-b000-6eb8ceedb7",
+            "date": "2026-11-26",
+            "page": 7,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
+        {
+          "excerpt": "Nord-Kivu : 94 alertes de décès reçues, aboutissant à la réalisation de 92 EDS (avec prélèvement de swabs), malgré des contraintes logistiques et sécuritaires observées dans certaines zones (ex. Oicha",
+          "source": {
+            "candidate_id": "196-p07-b001-0e179e09e7",
+            "date": "2026-11-26",
+            "page": 7,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        }
+      ],
+      "review_status": "UNVERIFIED_THEME_CLUSTER"
+    },
+    {
+      "candidate_passages": 75,
+      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
+      "distinct_reporting_sitreps": 23,
+      "event_type_candidate": "activity_or_delivery",
+      "first_report_date": "2026-10-19",
+      "last_report_date": "2026-11-26",
+      "province_mention": "Nord-Ubangi",
+      "recent_examples": [
+        {
+          "excerpt": "Tshopo : Lancement du renforcement des capacités diagnostiques MVE pour les prestataires de laboratoire, Descente de travail au CTE pour améliorer la promptitude et la fluidité du circuit des échantil",
+          "source": {
+            "candidate_id": "196-p07-b000-6eb8ceedb7",
+            "date": "2026-11-26",
+            "page": 7,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
+        {
+          "excerpt": "Nord-Kivu : Intensification des activités de communication : 1 906 visites à domicile (touchant 176 745 personnes), 4 257 causeries éducatives et 161 sessions de communication de masse, Actions ciblée",
+          "source": {
+            "candidate_id": "196-p09-b000-678673d68a",
+            "date": "2026-11-26",
+            "page": 9,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
           }
         },
         {
@@ -12184,30 +12292,30 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 73,
+      "candidate_passages": 66,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 22,
+      "distinct_reporting_sitreps": 56,
       "event_type_candidate": "activity_or_delivery",
-      "first_report_date": "2026-10-19",
-      "last_report_date": "2026-11-25",
-      "province_mention": "Nord-Ubangi",
+      "first_report_date": "2026-06-02",
+      "last_report_date": "2026-11-26",
+      "province_mention": "Sud-Kivu",
       "recent_examples": [
         {
-          "excerpt": "Ituri : 13 laboratoires sur 15 ont fonctionné (86,7 %), les laboratoires de la Maladie à Virus Ebola (MVE) des zones de santé de Nizi et Lita ayant été suspendus en raison de la situation sécuritaire ",
+          "excerpt": "Le taux de suivi des contacts s’établit à 79,2 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (82,1%) mais toujours inférieur au seuil de 95 %, avec l",
           "source": {
-            "candidate_id": "195-p07-b000-607f442fa9",
-            "date": "2026-11-25",
-            "page": 7,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
+            "candidate_id": "196-p05-b014-f9b9daa53c",
+            "date": "2026-11-26",
+            "page": 5,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
           }
         },
         {
-          "excerpt": "Haut-Uélé : 6 100 doses reçues, 5 097 doses utilisées (couverture de 84 %), laissant un reliquat de 1 003 doses à travers les ZS éligibles. 5. Continuité des Soins 5.2.1. Principales actions Ituri : É",
+          "excerpt": "Le taux de suivi des contacts s’établit à 82,1 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (85,1%) mais toujours inférieur au seuil de 95 %, avec l",
           "source": {
-            "candidate_id": "195-p09-b000-7f10eed5f9",
+            "candidate_id": "195-p05-b014-a0af9399a0",
             "date": "2026-11-25",
-            "page": 9,
+            "page": 5,
             "report_number": 195,
             "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
           }
@@ -12228,54 +12336,32 @@
     {
       "candidate_passages": 65,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 55,
-      "event_type_candidate": "activity_or_delivery",
-      "first_report_date": "2026-06-02",
-      "last_report_date": "2026-11-25",
-      "province_mention": "Sud-Kivu",
-      "recent_examples": [
-        {
-          "excerpt": "Le taux de suivi des contacts s’établit à 82,1 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (85,1%) mais toujours inférieur au seuil de 95 %, avec l",
-          "source": {
-            "candidate_id": "195-p05-b014-a0af9399a0",
-            "date": "2026-11-25",
-            "page": 5,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
-        },
-        {
-          "excerpt": "Haut-Uélé : Couverture de 6/8 ZS touchées, prise en charge de 63 patients (32 confirmés et 31 suspects), annonce de 8 résultats de laboratoire et suivi de 51 accompagnants, 62 PPL et 7 membres de ména",
-          "source": {
-            "candidate_id": "195-p10-b000-cfa59bfb16",
-            "date": "2026-11-25",
-            "page": 10,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
-        },
-        {
-          "excerpt": "Nord-Kivu : Le soutien nutritionnel a pris en charge 171 enfants séparés en crèche, distribué des vivres (DGV) à 53 ménages de patients, et assisté des nourrissons sous substitut de lait maternel (SLM",
-          "source": {
-            "candidate_id": "194-p09-b000-95f8357324",
-            "date": "2026-11-24",
-            "page": 9,
-            "report_number": 194,
-            "source_sha256": "1c7b2387c1029d4477da9499f7eb8781de11503fc40ccc4eea8db9e398e49e83"
-          }
-        }
-      ],
-      "review_status": "UNVERIFIED_THEME_CLUSTER"
-    },
-    {
-      "candidate_passages": 63,
-      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 31,
+      "distinct_reporting_sitreps": 32,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-09-11",
-      "last_report_date": "2026-11-25",
+      "last_report_date": "2026-11-26",
       "province_mention": "Sud-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "Tshopo : Lancement du renforcement des capacités diagnostiques MVE pour les prestataires de laboratoire, Descente de travail au CTE pour améliorer la promptitude et la fluidité du circuit des échantil",
+          "source": {
+            "candidate_id": "196-p07-b000-6eb8ceedb7",
+            "date": "2026-11-26",
+            "page": 7,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
+        {
+          "excerpt": "Nord-Kivu : Intensification des activités de communication : 1 906 visites à domicile (touchant 176 745 personnes), 4 257 causeries éducatives et 161 sessions de communication de masse, Actions ciblée",
+          "source": {
+            "candidate_id": "196-p09-b000-678673d68a",
+            "date": "2026-11-26",
+            "page": 9,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
         {
           "excerpt": "Ituri : 13 laboratoires sur 15 ont fonctionné (86,7 %), les laboratoires de la Maladie à Virus Ebola (MVE) des zones de santé de Nizi et Lita ayant été suspendus en raison de la situation sécuritaire ",
           "source": {
@@ -12285,65 +12371,45 @@
             "report_number": 195,
             "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
           }
-        },
-        {
-          "excerpt": "Sud-Ubangi : La province comptabilise 55 jours sans cas positif confirmé. Aucun cas confirmé n'est actuellement hospitalisé, seuls 4 cas suspects étant pris en charge aux lits (2 à Zongo et 4 à Mbaya)",
-          "source": {
-            "candidate_id": "195-p08-b004-4f8919ecd5",
-            "date": "2026-11-25",
-            "page": 8,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
-        },
-        {
-          "excerpt": "Haut-Uélé : 6 100 doses reçues, 5 097 doses utilisées (couverture de 84 %), laissant un reliquat de 1 003 doses à travers les ZS éligibles. 5. Continuité des Soins 5.2.1. Principales actions Ituri : É",
-          "source": {
-            "candidate_id": "195-p09-b000-7f10eed5f9",
-            "date": "2026-11-25",
-            "page": 9,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 436,
+      "candidate_passages": 438,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 122,
+      "distinct_reporting_sitreps": 123,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-06-30",
-      "last_report_date": "2026-11-25",
+      "last_report_date": "2026-11-26",
       "province_mention": "Tshopo",
       "recent_examples": [
+        {
+          "excerpt": "Tshopo : Lancement du renforcement des capacités diagnostiques MVE pour les prestataires de laboratoire, Descente de travail au CTE pour améliorer la promptitude et la fluidité du circuit des échantil",
+          "source": {
+            "candidate_id": "196-p07-b000-6eb8ceedb7",
+            "date": "2026-11-26",
+            "page": 7,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
+        {
+          "excerpt": "Nord-Kivu : Intensification des activités de communication : 1 906 visites à domicile (touchant 176 745 personnes), 4 257 causeries éducatives et 161 sessions de communication de masse, Actions ciblée",
+          "source": {
+            "candidate_id": "196-p09-b000-678673d68a",
+            "date": "2026-11-26",
+            "page": 9,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
         {
           "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 201 échantillons ont été reçus et 193 analysés (8 en cours), ventilés entre 111 nouveaux échantillons testés (taux de positivité de 14 %, soit e",
           "source": {
             "candidate_id": "195-p06-b048-a5444710b9",
             "date": "2026-11-25",
             "page": 6,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
-        },
-        {
-          "excerpt": "Ituri : 13 laboratoires sur 15 ont fonctionné (86,7 %), les laboratoires de la Maladie à Virus Ebola (MVE) des zones de santé de Nizi et Lita ayant été suspendus en raison de la situation sécuritaire ",
-          "source": {
-            "candidate_id": "195-p07-b000-607f442fa9",
-            "date": "2026-11-25",
-            "page": 7,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
-        },
-        {
-          "excerpt": "Nord-Kivu : 77 alertes de décès reçues, 52 EDS réalisées, et 1 corps swabé. Tshopo : 7 alertes de décès gérées au total, avec un taux de réalisation des EDS de 66 %. Ituri : 74 alertes reçues (dont 28",
-          "source": {
-            "candidate_id": "195-p07-b001-9bbc8673b5",
-            "date": "2026-11-25",
-            "page": 7,
             "report_number": 195,
             "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
           }
@@ -12394,15 +12460,25 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 278,
+      "candidate_passages": 279,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 96,
+      "distinct_reporting_sitreps": 97,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-08-12",
-      "last_report_date": "2026-11-25",
+      "last_report_date": "2026-11-26",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
         {
+          "excerpt": "7. Sécurité 7.2.1. Principales actions Nord-Kivu : Manque de dispositifs d'isolement et de matériel de base (thermoflashs, chlore, EPI, réservoirs d'eau) dans plusieurs PoC du Sud-Kivu (Kavimvira, Kal",
+          "source": {
+            "candidate_id": "196-p10-b000-b805c9c681",
+            "date": "2026-11-26",
+            "page": 10,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
+        {
           "excerpt": "Ituri : 13 laboratoires sur 15 ont fonctionné (86,7 %), les laboratoires de la Maladie à Virus Ebola (MVE) des zones de santé de Nizi et Lita ayant été suspendus en raison de la situation sécuritaire ",
           "source": {
             "candidate_id": "195-p07-b000-607f442fa9",
@@ -12421,30 +12497,40 @@
             "report_number": 195,
             "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
           }
-        },
-        {
-          "excerpt": "Haut-Uélé : Couverture de 6/8 ZS touchées, prise en charge de 63 patients (32 confirmés et 31 suspects), annonce de 8 résultats de laboratoire et suivi de 51 accompagnants, 62 PPL et 7 membres de ména",
-          "source": {
-            "candidate_id": "195-p10-b000-cfa59bfb16",
-            "date": "2026-11-25",
-            "page": 10,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 309,
+      "candidate_passages": 311,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 110,
+      "distinct_reporting_sitreps": 111,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-07-02",
-      "last_report_date": "2026-11-25",
+      "last_report_date": "2026-11-26",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
+          "excerpt": "3.3. Vaccination 3.3.1. Principales actions Nord-Kivu : 6 459 personnes vaccinées (dont 3 508 hommes et 2 951 femmes, répartis dans 24 aires de santé de 7 ZS déclarantes comme Beni, Oicha, Mabalako, K",
+          "source": {
+            "candidate_id": "196-p08-b008-b8b399d368",
+            "date": "2026-11-26",
+            "page": 8,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
+        {
+          "excerpt": "7. Sécurité 7.2.1. Principales actions Nord-Kivu : Manque de dispositifs d'isolement et de matériel de base (thermoflashs, chlore, EPI, réservoirs d'eau) dans plusieurs PoC du Sud-Kivu (Kavimvira, Kal",
+          "source": {
+            "candidate_id": "196-p10-b000-b805c9c681",
+            "date": "2026-11-26",
+            "page": 10,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
+        {
           "excerpt": "Ituri : 13 laboratoires sur 15 ont fonctionné (86,7 %), les laboratoires de la Maladie à Virus Ebola (MVE) des zones de santé de Nizi et Lita ayant été suspendus en raison de la situation sécuritaire ",
           "source": {
             "candidate_id": "195-p07-b000-607f442fa9",
@@ -12453,65 +12539,45 @@
             "report_number": 195,
             "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
           }
-        },
-        {
-          "excerpt": "Haut-Uélé : 77 patients sont hospitalisés aux lits (45 confirmés et 32 suspects), avec 19 nouvelles admissions (14 suspects et 5 confirmés), un taux d'occupation global des lits de 44 % (49 % pour les",
-          "source": {
-            "candidate_id": "195-p08-b003-4cc2e452dd",
-            "date": "2026-11-25",
-            "page": 8,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
-        },
-        {
-          "excerpt": "Haut-Uélé : 6 100 doses reçues, 5 097 doses utilisées (couverture de 84 %), laissant un reliquat de 1 003 doses à travers les ZS éligibles. 5. Continuité des Soins 5.2.1. Principales actions Ituri : É",
-          "source": {
-            "candidate_id": "195-p09-b000-7f10eed5f9",
-            "date": "2026-11-25",
-            "page": 9,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 476,
+      "candidate_passages": 478,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 144,
+      "distinct_reporting_sitreps": 145,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-05-24",
-      "last_report_date": "2026-11-25",
+      "last_report_date": "2026-11-26",
       "province_mention": "Ituri",
       "recent_examples": [
         {
+          "excerpt": "3.3. Vaccination 3.3.1. Principales actions Nord-Kivu : 6 459 personnes vaccinées (dont 3 508 hommes et 2 951 femmes, répartis dans 24 aires de santé de 7 ZS déclarantes comme Beni, Oicha, Mabalako, K",
+          "source": {
+            "candidate_id": "196-p08-b008-b8b399d368",
+            "date": "2026-11-26",
+            "page": 8,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
+        {
+          "excerpt": "7. Sécurité 7.2.1. Principales actions Nord-Kivu : Manque de dispositifs d'isolement et de matériel de base (thermoflashs, chlore, EPI, réservoirs d'eau) dans plusieurs PoC du Sud-Kivu (Kavimvira, Kal",
+          "source": {
+            "candidate_id": "196-p10-b000-b805c9c681",
+            "date": "2026-11-26",
+            "page": 10,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
+        {
           "excerpt": "Ituri : 13 laboratoires sur 15 ont fonctionné (86,7 %), les laboratoires de la Maladie à Virus Ebola (MVE) des zones de santé de Nizi et Lita ayant été suspendus en raison de la situation sécuritaire ",
           "source": {
             "candidate_id": "195-p07-b000-607f442fa9",
             "date": "2026-11-25",
             "page": 7,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
-        },
-        {
-          "excerpt": "Haut-Uélé : 6 100 doses reçues, 5 097 doses utilisées (couverture de 84 %), laissant un reliquat de 1 003 doses à travers les ZS éligibles. 5. Continuité des Soins 5.2.1. Principales actions Ituri : É",
-          "source": {
-            "candidate_id": "195-p09-b000-7f10eed5f9",
-            "date": "2026-11-25",
-            "page": 9,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
-        },
-        {
-          "excerpt": "Haut-Uélé : Couverture de 6/8 ZS touchées, prise en charge de 63 patients (32 confirmés et 31 suspects), annonce de 8 résultats de laboratoire et suivi de 51 accompagnants, 62 PPL et 7 membres de ména",
-          "source": {
-            "candidate_id": "195-p10-b000-cfa59bfb16",
-            "date": "2026-11-25",
-            "page": 10,
             "report_number": 195,
             "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
           }
@@ -12520,40 +12586,40 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 410,
+      "candidate_passages": 412,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 148,
+      "distinct_reporting_sitreps": 149,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-05-20",
-      "last_report_date": "2026-11-25",
+      "last_report_date": "2026-11-26",
       "province_mention": "Nord-Kivu",
       "recent_examples": [
+        {
+          "excerpt": "3.3. Vaccination 3.3.1. Principales actions Nord-Kivu : 6 459 personnes vaccinées (dont 3 508 hommes et 2 951 femmes, répartis dans 24 aires de santé de 7 ZS déclarantes comme Beni, Oicha, Mabalako, K",
+          "source": {
+            "candidate_id": "196-p08-b008-b8b399d368",
+            "date": "2026-11-26",
+            "page": 8,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
+        {
+          "excerpt": "7. Sécurité 7.2.1. Principales actions Nord-Kivu : Manque de dispositifs d'isolement et de matériel de base (thermoflashs, chlore, EPI, réservoirs d'eau) dans plusieurs PoC du Sud-Kivu (Kavimvira, Kal",
+          "source": {
+            "candidate_id": "196-p10-b000-b805c9c681",
+            "date": "2026-11-26",
+            "page": 10,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
         {
           "excerpt": "Ituri : 13 laboratoires sur 15 ont fonctionné (86,7 %), les laboratoires de la Maladie à Virus Ebola (MVE) des zones de santé de Nizi et Lita ayant été suspendus en raison de la situation sécuritaire ",
           "source": {
             "candidate_id": "195-p07-b000-607f442fa9",
             "date": "2026-11-25",
             "page": 7,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
-        },
-        {
-          "excerpt": "Haut-Uélé : 6 100 doses reçues, 5 097 doses utilisées (couverture de 84 %), laissant un reliquat de 1 003 doses à travers les ZS éligibles. 5. Continuité des Soins 5.2.1. Principales actions Ituri : É",
-          "source": {
-            "candidate_id": "195-p09-b000-7f10eed5f9",
-            "date": "2026-11-25",
-            "page": 9,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
-        },
-        {
-          "excerpt": "Haut-Uélé : Couverture de 6/8 ZS touchées, prise en charge de 63 patients (32 confirmés et 31 suspects), annonce de 8 résultats de laboratoire et suivi de 51 accompagnants, 62 PPL et 7 membres de ména",
-          "source": {
-            "candidate_id": "195-p10-b000-cfa59bfb16",
-            "date": "2026-11-25",
-            "page": 10,
             "report_number": 195,
             "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
           }
@@ -12604,14 +12670,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 70,
+      "candidate_passages": 71,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 64,
+      "distinct_reporting_sitreps": 65,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-06-04",
-      "last_report_date": "2026-11-25",
+      "last_report_date": "2026-11-26",
       "province_mention": "Sud-Kivu",
       "recent_examples": [
+        {
+          "excerpt": "7. Sécurité 7.2.1. Principales actions Nord-Kivu : Manque de dispositifs d'isolement et de matériel de base (thermoflashs, chlore, EPI, réservoirs d'eau) dans plusieurs PoC du Sud-Kivu (Kavimvira, Kal",
+          "source": {
+            "candidate_id": "196-p10-b000-b805c9c681",
+            "date": "2026-11-26",
+            "page": 10,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
         {
           "excerpt": "Haut-Uélé : Couverture de 6/8 ZS touchées, prise en charge de 63 patients (32 confirmés et 31 suspects), annonce de 8 résultats de laboratoire et suivi de 51 accompagnants, 62 PPL et 7 membres de ména",
           "source": {
@@ -12630,16 +12706,6 @@
             "page": 9,
             "report_number": 194,
             "source_sha256": "1c7b2387c1029d4477da9499f7eb8781de11503fc40ccc4eea8db9e398e49e83"
-          }
-        },
-        {
-          "excerpt": "Ituri : la surveillance aux points d'entrée et de contrôle (PoE/PoC) affiche 163 792 voyageurs enregistrés, dont 157 089 screenés (soit un taux de dépistage de 96 %), pour une complétude des rapports ",
-          "source": {
-            "candidate_id": "191-p06-b000-9808eee0bf",
-            "date": "2026-11-21",
-            "page": 6,
-            "report_number": 191,
-            "source_sha256": "46205fc5d8e79fb6827915065c9237ac65ea19db19eee9a5e0c5f601acdfe9e5"
           }
         }
       ],
@@ -12688,14 +12754,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 370,
+      "candidate_passages": 371,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 119,
+      "distinct_reporting_sitreps": 120,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-07-02",
-      "last_report_date": "2026-11-25",
+      "last_report_date": "2026-11-26",
       "province_mention": "Tshopo",
       "recent_examples": [
+        {
+          "excerpt": "3.3. Vaccination 3.3.1. Principales actions Nord-Kivu : 6 459 personnes vaccinées (dont 3 508 hommes et 2 951 femmes, répartis dans 24 aires de santé de 7 ZS déclarantes comme Beni, Oicha, Mabalako, K",
+          "source": {
+            "candidate_id": "196-p08-b008-b8b399d368",
+            "date": "2026-11-26",
+            "page": 8,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
         {
           "excerpt": "Ituri : 13 laboratoires sur 15 ont fonctionné (86,7 %), les laboratoires de la Maladie à Virus Ebola (MVE) des zones de santé de Nizi et Lita ayant été suspendus en raison de la situation sécuritaire ",
           "source": {
@@ -12712,16 +12788,6 @@
             "candidate_id": "195-p09-b000-7f10eed5f9",
             "date": "2026-11-25",
             "page": 9,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
-        },
-        {
-          "excerpt": "Haut-Uélé : Couverture de 6/8 ZS touchées, prise en charge de 63 patients (32 confirmés et 31 suspects), annonce de 8 résultats de laboratoire et suivi de 51 accompagnants, 62 PPL et 7 membres de ména",
-          "source": {
-            "candidate_id": "195-p10-b000-cfa59bfb16",
-            "date": "2026-11-25",
-            "page": 10,
             "report_number": 195,
             "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
           }
@@ -13150,14 +13216,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 136,
+      "candidate_passages": 137,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 64,
+      "distinct_reporting_sitreps": 65,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-08-20",
-      "last_report_date": "2026-11-25",
+      "last_report_date": "2026-11-26",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
+        {
+          "excerpt": "Tshopo : 25 215 voyageurs passés aux différents PoC (dont l'Aéroport de Bangboka, Onatra, Kisangani) et lancement du 1er jour de briefing des prestataires du fleuve (« Fleuve sans Ebola ») organisé pa",
+          "source": {
+            "candidate_id": "196-p06-b001-157d6555e4",
+            "date": "2026-11-26",
+            "page": 6,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
         {
           "excerpt": "Bas-Uélé : Arrivée de l'équipe conjointe PNHF et OIM. Un incident de destruction de dispositifs de lavage des mains a été enregistré au PoC PK12 Isiro lors d'une grève de motards. Sud-Ubangi : Mission",
           "source": {
@@ -13177,29 +13253,29 @@
             "report_number": 195,
             "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
           }
-        },
-        {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Le réseau des laboratoires a reçu 251 échantillons, en a analysé 241 (10 en cours). La positivité globale s'établit à 13 % pour les nouveaux éch",
-          "source": {
-            "candidate_id": "194-p06-b000-0a37742b7a",
-            "date": "2026-11-24",
-            "page": 6,
-            "report_number": 194,
-            "source_sha256": "1c7b2387c1029d4477da9499f7eb8781de11503fc40ccc4eea8db9e398e49e83"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 141,
+      "candidate_passages": 142,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 77,
+      "distinct_reporting_sitreps": 78,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-08-07",
-      "last_report_date": "2026-11-25",
+      "last_report_date": "2026-11-26",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
+        {
+          "excerpt": "Tshopo : 25 215 voyageurs passés aux différents PoC (dont l'Aéroport de Bangboka, Onatra, Kisangani) et lancement du 1er jour de briefing des prestataires du fleuve (« Fleuve sans Ebola ») organisé pa",
+          "source": {
+            "candidate_id": "196-p06-b001-157d6555e4",
+            "date": "2026-11-26",
+            "page": 6,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
         {
           "excerpt": "Le taux de suivi des contacts s’établit à 82,1 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (85,1%) mais toujours inférieur au seuil de 95 %, avec l",
           "source": {
@@ -13218,16 +13294,6 @@
             "page": 7,
             "report_number": 195,
             "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
-        },
-        {
-          "excerpt": "Le taux de suivi des contacts s’établit à 85,1 % dans les cinq provinces ayant des contacts en cours de suivi en hausse par rapport à la veille (77,6%) mais toujours inférieur au seuil de 95 %, avec l",
-          "source": {
-            "candidate_id": "194-p05-b012-1bf23a78aa",
-            "date": "2026-11-24",
-            "page": 5,
-            "report_number": 194,
-            "source_sha256": "1c7b2387c1029d4477da9499f7eb8781de11503fc40ccc4eea8db9e398e49e83"
           }
         }
       ],
@@ -13402,14 +13468,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 36,
+      "candidate_passages": 37,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 21,
+      "distinct_reporting_sitreps": 22,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-10-29",
-      "last_report_date": "2026-11-25",
+      "last_report_date": "2026-11-26",
       "province_mention": "Sud-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "Tshopo : 25 215 voyageurs passés aux différents PoC (dont l'Aéroport de Bangboka, Onatra, Kisangani) et lancement du 1er jour de briefing des prestataires du fleuve (« Fleuve sans Ebola ») organisé pa",
+          "source": {
+            "candidate_id": "196-p06-b001-157d6555e4",
+            "date": "2026-11-26",
+            "page": 6,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
         {
           "excerpt": "Bas-Uélé : Arrivée de l'équipe conjointe PNHF et OIM. Un incident de destruction de dispositifs de lavage des mains a été enregistré au PoC PK12 Isiro lors d'une grève de motards. Sud-Ubangi : Mission",
           "source": {
@@ -13429,29 +13505,29 @@
             "report_number": 195,
             "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
           }
-        },
-        {
-          "excerpt": "4.3. Vaccination 4.3.1. Principales actions Nord-Kivu : La campagne de vaccination ciblée (notamment dans le cadre de l'étude BRAVO) progresse avec un cumul de 5 342 personnes vaccinées (dont 4 999 ad",
-          "source": {
-            "candidate_id": "194-p08-b000-78a43b7f33",
-            "date": "2026-11-24",
-            "page": 8,
-            "report_number": 194,
-            "source_sha256": "1c7b2387c1029d4477da9499f7eb8781de11503fc40ccc4eea8db9e398e49e83"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 172,
+      "candidate_passages": 173,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 88,
+      "distinct_reporting_sitreps": 89,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-07-16",
-      "last_report_date": "2026-11-25",
+      "last_report_date": "2026-11-26",
       "province_mention": "Tshopo",
       "recent_examples": [
+        {
+          "excerpt": "Tshopo : 25 215 voyageurs passés aux différents PoC (dont l'Aéroport de Bangboka, Onatra, Kisangani) et lancement du 1er jour de briefing des prestataires du fleuve (« Fleuve sans Ebola ») organisé pa",
+          "source": {
+            "candidate_id": "196-p06-b001-157d6555e4",
+            "date": "2026-11-26",
+            "page": 6,
+            "report_number": 196,
+            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
+          }
+        },
         {
           "excerpt": "Ituri : 13 laboratoires sur 15 ont fonctionné (86,7 %), les laboratoires de la Maladie à Virus Ebola (MVE) des zones de santé de Nizi et Lita ayant été suspendus en raison de la situation sécuritaire ",
           "source": {
@@ -13468,16 +13544,6 @@
             "candidate_id": "194-p05-b012-1bf23a78aa",
             "date": "2026-11-24",
             "page": 5,
-            "report_number": 194,
-            "source_sha256": "1c7b2387c1029d4477da9499f7eb8781de11503fc40ccc4eea8db9e398e49e83"
-          }
-        },
-        {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Le réseau des laboratoires a reçu 251 échantillons, en a analysé 241 (10 en cours). La positivité globale s'établit à 13 % pour les nouveaux éch",
-          "source": {
-            "candidate_id": "194-p06-b000-0a37742b7a",
-            "date": "2026-11-24",
-            "page": 6,
             "report_number": 194,
             "source_sha256": "1c7b2387c1029d4477da9499f7eb8781de11503fc40ccc4eea8db9e398e49e83"
           }
@@ -16536,10 +16602,10 @@
       ]
     }
   ],
-  "generated_at": "2026-11-27T15:20:46.111034+00:00",
+  "generated_at": "2026-11-28T14:22:10.964855+00:00",
   "interpretation_limit": "Counts measure source text coverage and mention frequency, NOT outbreak event incidence, response effectiveness, or causal effects.",
   "methodology": "Lexical grouping by tags and mentioned province; repeated exact source-text hashes are not independent incidents.",
-  "reports_classified": 179,
+  "reports_classified": 180,
   "review_status": "REVIEW_REQUIRED",
   "schema_version": "bdbv-narrative-signals-v1"
 }
