@@ -192,6 +192,24 @@
       "tables": 18,
       "validation_flags": []
     },
+    "020:9c4b6f7d490ae7fea7fd99dd2d770109be7a19a4265af76ee8cc9c475a238b99": {
+      "checked_at": "2026-11-29T13:44:53.086612+00:00",
+      "pages": 9,
+      "provider": "INRB-GitHub",
+      "report_date": "2026-06-02",
+      "report_number": 20,
+      "sha256": "9c4b6f7d490ae7fea7fd99dd2d770109be7a19a4265af76ee8cc9c475a238b99",
+      "source_url": "https://media.githubusercontent.com/media/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/raw/SitRep_MVE_020-2026.pdf",
+      "status": "REVIEW_REQUIRED",
+      "tables": 18,
+      "validation_flags": [
+        {
+          "new_sha": "9c4b6f7d490ae7fea7fd99dd2d770109be7a19a4265af76ee8cc9c475a238b99",
+          "old_sha": "6f1c2cf12404cf5d3d6ed04dc01767a5688fab2efee5b4715764c25bd9b7d1ac",
+          "reason": "changed_pdf_sha_requires_revision_review"
+        }
+      ]
+    },
     "021:2a085f4451ee9222593c0938f21aa585d4027db607fea0275407ac4757363aec": {
       "checked_at": "2026-11-07T18:41:19.923271+00:00",
       "pages": 10,
@@ -252,6 +270,24 @@
       "tables": 17,
       "validation_flags": []
     },
+    "025:9970f24fc874d6c2f35a57bafb0b19556d21f3948ca7b4433b5a23c861c4747b": {
+      "checked_at": "2026-11-29T13:44:53.086612+00:00",
+      "pages": 11,
+      "provider": "INRB-GitHub",
+      "report_date": "2026-06-08",
+      "report_number": 25,
+      "sha256": "9970f24fc874d6c2f35a57bafb0b19556d21f3948ca7b4433b5a23c861c4747b",
+      "source_url": "https://media.githubusercontent.com/media/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/raw/SitRep_MVE_025_2026.pdf",
+      "status": "REVIEW_REQUIRED",
+      "tables": 17,
+      "validation_flags": [
+        {
+          "new_sha": "9970f24fc874d6c2f35a57bafb0b19556d21f3948ca7b4433b5a23c861c4747b",
+          "old_sha": "46768bbb0b7deba44ccb740cce2de37023f1ab39f3e78b37e8a6ad986dd36c81",
+          "reason": "changed_pdf_sha_requires_revision_review"
+        }
+      ]
+    },
     "026:cf674a59b2d59b4edb10f58d61eb8588991bbf1ca5e043a096b5f852c27677a6": {
       "checked_at": "2026-11-07T18:41:19.923271+00:00",
       "pages": 12,
@@ -287,6 +323,24 @@
       "status": "REVIEW_REQUIRED",
       "tables": 21,
       "validation_flags": []
+    },
+    "028:f391b03b5c952e6ecae3f6cde5d004d371dd7f899c31f576e9d07978cec6ec1a": {
+      "checked_at": "2026-11-29T13:44:53.086612+00:00",
+      "pages": 11,
+      "provider": "INRB-GitHub",
+      "report_date": "2026-06-11",
+      "report_number": 28,
+      "sha256": "f391b03b5c952e6ecae3f6cde5d004d371dd7f899c31f576e9d07978cec6ec1a",
+      "source_url": "https://media.githubusercontent.com/media/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/raw/SitRep_MVE_28_2026.pdf",
+      "status": "REVIEW_REQUIRED",
+      "tables": 21,
+      "validation_flags": [
+        {
+          "new_sha": "f391b03b5c952e6ecae3f6cde5d004d371dd7f899c31f576e9d07978cec6ec1a",
+          "old_sha": "b7d9261c860f5dd1ead43f4b59493ccb5668a754a8b1fa9a2ad7acb7589ad987",
+          "reason": "changed_pdf_sha_requires_revision_review"
+        }
+      ]
     },
     "030:8de93e5eebbf5e97263a18de2e4aaa635e6377832372e70c5c66ad14900f53aa": {
       "checked_at": "2026-11-07T18:41:19.923271+00:00",
@@ -1019,6 +1073,24 @@
       "status": "REVIEW_REQUIRED",
       "tables": 18,
       "validation_flags": []
+    },
+    "101:27b8bfa9c20e5f2dda415c3bb2a77d24e758a9a26bbaa1def1a2c5080201e2da": {
+      "checked_at": "2026-11-29T13:44:53.086612+00:00",
+      "pages": 10,
+      "provider": "INRB-GitHub",
+      "report_date": "2026-08-24",
+      "report_number": 101,
+      "sha256": "27b8bfa9c20e5f2dda415c3bb2a77d24e758a9a26bbaa1def1a2c5080201e2da",
+      "source_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/raw/SitRep_MVE_101_2026.pdf",
+      "status": "REVIEW_REQUIRED",
+      "tables": 16,
+      "validation_flags": [
+        {
+          "new_sha": "27b8bfa9c20e5f2dda415c3bb2a77d24e758a9a26bbaa1def1a2c5080201e2da",
+          "old_sha": "f089d52554a3e0d70973cb97d3581f316842be1c991b470a0dd8b01019ee89f1",
+          "reason": "changed_pdf_sha_requires_revision_review"
+        }
+      ]
     },
     "101:f089d52554a3e0d70973cb97d3581f316842be1c991b470a0dd8b01019ee89f1": {
       "checked_at": "2026-11-07T18:41:19.923271+00:00",
@@ -2165,12 +2237,24 @@
       "status": "REVIEW_REQUIRED",
       "tables": 22,
       "validation_flags": []
+    },
+    "197:5533df59ab860386e42692f14a15cc94d5086c220b30dfeabb7ef418d3b0eb77": {
+      "checked_at": "2026-11-29T13:44:53.086612+00:00",
+      "pages": 11,
+      "provider": "INSP-official",
+      "report_date": "2026-11-27",
+      "report_number": 197,
+      "sha256": "5533df59ab860386e42692f14a15cc94d5086c220b30dfeabb7ef418d3b0eb77",
+      "source_url": "https://insp.cd/wp-content/uploads/2026/11/SitRep_N197_27-11-2026_corrigee_VF.pdf",
+      "status": "REVIEW_REQUIRED",
+      "tables": 18,
+      "validation_flags": []
     }
   },
   "latest_by_report": {
     "1": "821ea26be20720b8ead7ae39f5f3b1df38970ee29198c6851d491882f39ecb39",
     "10": "6f7b3a684913da7ba9f4433a3a16dcc0b90a5b917c799c6bb19a9cb91d59f8e5",
-    "101": "f089d52554a3e0d70973cb97d3581f316842be1c991b470a0dd8b01019ee89f1",
+    "101": "27b8bfa9c20e5f2dda415c3bb2a77d24e758a9a26bbaa1def1a2c5080201e2da",
     "102": "834cde3d4d21870357ef6aa5ae5411c15ba13d17a0da7ab30a07444f28fb6bc2",
     "103": "1e0954bc4c987f245e5bca8028b34e62c5b35c9070b48d57aa11d922b71d580e",
     "104": "1505d6174f01a62b88b50d1ed825504a681c0aed3752ee0ceb474a817d755ad2",
@@ -2273,16 +2357,17 @@
     "194": "1c7b2387c1029d4477da9499f7eb8781de11503fc40ccc4eea8db9e398e49e83",
     "195": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d",
     "196": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642",
+    "197": "5533df59ab860386e42692f14a15cc94d5086c220b30dfeabb7ef418d3b0eb77",
     "2": "f44578a42496e5f7daa4afb206865e93fcefbe5ba108f1acf60aa2cf36074d3a",
-    "20": "6f1c2cf12404cf5d3d6ed04dc01767a5688fab2efee5b4715764c25bd9b7d1ac",
+    "20": "9c4b6f7d490ae7fea7fd99dd2d770109be7a19a4265af76ee8cc9c475a238b99",
     "21": "2a085f4451ee9222593c0938f21aa585d4027db607fea0275407ac4757363aec",
     "22": "fb012aa6ffb2e98643e1f0a532112b652b7ed94b31fe69273ef1419ecb085a0b",
     "23": "f0307be57a990c621746e22407e5977d0822e655195d59ac0d7ac23b1612aff8",
     "24": "3d5646b5f3e65764fd6b0bcf9a282a9a6a4f461bc4210ae2c152fe7350e460a9",
-    "25": "46768bbb0b7deba44ccb740cce2de37023f1ab39f3e78b37e8a6ad986dd36c81",
+    "25": "9970f24fc874d6c2f35a57bafb0b19556d21f3948ca7b4433b5a23c861c4747b",
     "26": "cf674a59b2d59b4edb10f58d61eb8588991bbf1ca5e043a096b5f852c27677a6",
     "27": "1b2af34d471dceda805615ea795a91f7d2b3b32773add7b2e6e785a0ece051f4",
-    "28": "b7d9261c860f5dd1ead43f4b59493ccb5668a754a8b1fa9a2ad7acb7589ad987",
+    "28": "f391b03b5c952e6ecae3f6cde5d004d371dd7f899c31f576e9d07978cec6ec1a",
     "30": "8de93e5eebbf5e97263a18de2e4aaa635e6377832372e70c5c66ad14900f53aa",
     "31": "5021541c0b26ce5fc8d172664d11e5ed300d128cf6ba006466bfc269d6f687bc",
     "32": "9c25ac85c6f6bf90b5a0965514a2452fd5abcee9f9760b9d0d68fba35fcc4dfb",

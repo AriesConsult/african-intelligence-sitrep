@@ -1,6 +1,23 @@
 {
   "all_reports": [
     {
+      "date": "2026-11-27",
+      "quality_flags_count": 3,
+      "report_number": 197,
+      "rows_by_table": {
+        "table_1": 8,
+        "table_2": 39,
+        "table_3": 7,
+        "table_4": 6,
+        "table_5": 0
+      },
+      "sha256": "5533df59ab860386e42692f14a15cc94d5086c220b30dfeabb7ef418d3b0eb77",
+      "snapshot_path": "tables/197_5533df59ab86.json",
+      "status": "PARTIAL_REVIEW_REQUIRED",
+      "tables_available": 5,
+      "tables_machine_validated": 2
+    },
+    {
       "date": "2026-11-26",
       "quality_flags_count": 4,
       "report_number": 196,
@@ -1494,6 +1511,19 @@
       "tables_machine_validated": 0
     },
     {
+      "date": "2026-08-24",
+      "quality_flags_count": 13,
+      "report_number": 101,
+      "rows_by_table": {
+        "table_1": 0
+      },
+      "sha256": "27b8bfa9c20e5f2dda415c3bb2a77d24e758a9a26bbaa1def1a2c5080201e2da",
+      "snapshot_path": "tables/101_27b8bfa9c20e.json",
+      "status": "REVISION_REQUIRES_REVIEW",
+      "tables_available": 1,
+      "tables_machine_validated": 0
+    },
+    {
       "date": "2026-08-23",
       "quality_flags_count": 12,
       "report_number": 101,
@@ -2311,6 +2341,20 @@
     },
     {
       "date": "2026-06-11",
+      "quality_flags_count": 6,
+      "report_number": 28,
+      "rows_by_table": {
+        "table_1": 0,
+        "table_5": 0
+      },
+      "sha256": "f391b03b5c952e6ecae3f6cde5d004d371dd7f899c31f576e9d07978cec6ec1a",
+      "snapshot_path": "tables/028_f391b03b5c95.json",
+      "status": "REVISION_REQUIRES_REVIEW",
+      "tables_available": 2,
+      "tables_machine_validated": 0
+    },
+    {
+      "date": "2026-06-11",
       "quality_flags_count": 5,
       "report_number": 28,
       "rows_by_table": {
@@ -2348,6 +2392,20 @@
       "sha256": "cf674a59b2d59b4edb10f58d61eb8588991bbf1ca5e043a096b5f852c27677a6",
       "snapshot_path": "tables/026_cf674a59b2d5.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
+      "tables_available": 2,
+      "tables_machine_validated": 0
+    },
+    {
+      "date": "2026-06-08",
+      "quality_flags_count": 8,
+      "report_number": 25,
+      "rows_by_table": {
+        "table_1": 0,
+        "table_5": 0
+      },
+      "sha256": "9970f24fc874d6c2f35a57bafb0b19556d21f3948ca7b4433b5a23c861c4747b",
+      "snapshot_path": "tables/025_9970f24fc874.json",
+      "status": "REVISION_REQUIRES_REVIEW",
       "tables_available": 2,
       "tables_machine_validated": 0
     },
@@ -2418,6 +2476,20 @@
       "sha256": "2a085f4451ee9222593c0938f21aa585d4027db607fea0275407ac4757363aec",
       "snapshot_path": "tables/021_2a085f4451ee.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
+      "tables_available": 2,
+      "tables_machine_validated": 0
+    },
+    {
+      "date": "2026-06-02",
+      "quality_flags_count": 6,
+      "report_number": 20,
+      "rows_by_table": {
+        "table_1": 0,
+        "table_4": 0
+      },
+      "sha256": "9c4b6f7d490ae7fea7fd99dd2d770109be7a19a4265af76ee8cc9c475a238b99",
+      "snapshot_path": "tables/020_9c4b6f7d490a.json",
+      "status": "REVISION_REQUIRES_REVIEW",
       "tables_available": 2,
       "tables_machine_validated": 0
     },
@@ -2613,6 +2685,23 @@
   "extract_errors": [],
   "methodology": "Parsed SitRep tables 1–5; validation status per table; unvalidated cells remain in review_queue.",
   "reports": [
+    {
+      "date": "2026-11-27",
+      "quality_flags_count": 3,
+      "report_number": 197,
+      "rows_by_table": {
+        "table_1": 8,
+        "table_2": 39,
+        "table_3": 7,
+        "table_4": 6,
+        "table_5": 0
+      },
+      "sha256": "5533df59ab860386e42692f14a15cc94d5086c220b30dfeabb7ef418d3b0eb77",
+      "snapshot_path": "tables/197_5533df59ab86.json",
+      "status": "PARTIAL_REVIEW_REQUIRED",
+      "tables_available": 5,
+      "tables_machine_validated": 2
+    },
     {
       "date": "2026-11-26",
       "quality_flags_count": 4,
@@ -4091,15 +4180,15 @@
       "tables_machine_validated": 0
     },
     {
-      "date": "2026-08-23",
-      "quality_flags_count": 12,
+      "date": "2026-08-24",
+      "quality_flags_count": 13,
       "report_number": 101,
       "rows_by_table": {
         "table_1": 0
       },
-      "sha256": "f089d52554a3e0d70973cb97d3581f316842be1c991b470a0dd8b01019ee89f1",
-      "snapshot_path": "tables/101_f089d52554a3.json",
-      "status": "PARTIAL_REVIEW_REQUIRED",
+      "sha256": "27b8bfa9c20e5f2dda415c3bb2a77d24e758a9a26bbaa1def1a2c5080201e2da",
+      "snapshot_path": "tables/101_27b8bfa9c20e.json",
+      "status": "REVISION_REQUIRES_REVIEW",
       "tables_available": 1,
       "tables_machine_validated": 0
     },
@@ -4908,15 +4997,15 @@
     },
     {
       "date": "2026-06-11",
-      "quality_flags_count": 5,
+      "quality_flags_count": 6,
       "report_number": 28,
       "rows_by_table": {
         "table_1": 0,
         "table_5": 0
       },
-      "sha256": "b7d9261c860f5dd1ead43f4b59493ccb5668a754a8b1fa9a2ad7acb7589ad987",
-      "snapshot_path": "tables/028_b7d9261c860f.json",
-      "status": "PARTIAL_REVIEW_REQUIRED",
+      "sha256": "f391b03b5c952e6ecae3f6cde5d004d371dd7f899c31f576e9d07978cec6ec1a",
+      "snapshot_path": "tables/028_f391b03b5c95.json",
+      "status": "REVISION_REQUIRES_REVIEW",
       "tables_available": 2,
       "tables_machine_validated": 0
     },
@@ -4950,15 +5039,15 @@
     },
     {
       "date": "2026-06-08",
-      "quality_flags_count": 7,
+      "quality_flags_count": 8,
       "report_number": 25,
       "rows_by_table": {
         "table_1": 0,
         "table_5": 0
       },
-      "sha256": "46768bbb0b7deba44ccb740cce2de37023f1ab39f3e78b37e8a6ad986dd36c81",
-      "snapshot_path": "tables/025_46768bbb0b7d.json",
-      "status": "PARTIAL_REVIEW_REQUIRED",
+      "sha256": "9970f24fc874d6c2f35a57bafb0b19556d21f3948ca7b4433b5a23c861c4747b",
+      "snapshot_path": "tables/025_9970f24fc874.json",
+      "status": "REVISION_REQUIRES_REVIEW",
       "tables_available": 2,
       "tables_machine_validated": 0
     },
@@ -5020,15 +5109,15 @@
     },
     {
       "date": "2026-06-02",
-      "quality_flags_count": 5,
+      "quality_flags_count": 6,
       "report_number": 20,
       "rows_by_table": {
         "table_1": 0,
         "table_4": 0
       },
-      "sha256": "6f1c2cf12404cf5d3d6ed04dc01767a5688fab2efee5b4715764c25bd9b7d1ac",
-      "snapshot_path": "tables/020_6f1c2cf12404.json",
-      "status": "PARTIAL_REVIEW_REQUIRED",
+      "sha256": "9c4b6f7d490ae7fea7fd99dd2d770109be7a19a4265af76ee8cc9c475a238b99",
+      "snapshot_path": "tables/020_9c4b6f7d490a.json",
+      "status": "REVISION_REQUIRES_REVIEW",
       "tables_available": 2,
       "tables_machine_validated": 0
     },
@@ -5207,8 +5296,8 @@
       "tables_machine_validated": 0
     }
   ],
-  "reports_processed": 180,
+  "reports_processed": 185,
   "schema_version": "bdbv-sitrep-tables-v1",
   "source_repository": "https://github.com/INRB-UMIE/BDBV2026-Data",
-  "unique_reports": 179
+  "unique_reports": 180
 }
