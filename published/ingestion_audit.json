@@ -1,6 +1,6 @@
 {
   "schema_version": "bdbv-ingestion-audit-v1",
-  "generated_at": "2026-11-29T13:51:11.086750+00:00",
+  "generated_at": "2026-11-29T14:25:39.698377+00:00",
   "assessment": "PARTIAL_VALIDATION",
   "collected": {
     "registry_documents": 185,
@@ -105,19 +105,13 @@
     "all_candidates_require_review": true
   },
   "original_pdf_archives": {
-    "status": "PARTIAL",
-    "archived_document_hashes": 180,
+    "status": "ALL_CATALOGUED_ORIGINALS_ARCHIVED",
+    "archived_document_hashes": 185,
     "latest_report_hashes": 180,
-    "remaining_latest_hashes": 5,
-    "unarchived_report_keys": [
-      "020:9c4b6f7d490ae7fea7fd99dd2d770109be7a19a4265af76ee8cc9c475a238b99",
-      "025:9970f24fc874d6c2f35a57bafb0b19556d21f3948ca7b4433b5a23c861c4747b",
-      "028:f391b03b5c952e6ecae3f6cde5d004d371dd7f899c31f576e9d07978cec6ec1a",
-      "101:27b8bfa9c20e5f2dda415c3bb2a77d24e758a9a26bbaa1def1a2c5080201e2da",
-      "197:5533df59ab860386e42692f14a15cc94d5086c220b30dfeabb7ef418d3b0eb77"
-    ],
+    "remaining_latest_hashes": 0,
+    "unarchived_report_keys": [],
     "malformed_archive_index_keys": [],
-    "release_count": 17,
+    "release_count": 18,
     "note": "Immutable GitHub Release inventory; archive asset checksums are in embedded manifests."
   }
 }
