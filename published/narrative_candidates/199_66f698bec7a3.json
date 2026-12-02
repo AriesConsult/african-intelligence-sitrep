@@ -1,0 +1,386 @@
+{
+  "candidates": [
+    {
+      "block_index": 30,
+      "candidate_id": "199-p04-b030-6fa2d69b7f",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "En date du 29 novembre 2026 3492 alertes ont été notifiées dans les sept provinces ayant transmis leurs données (Bas-Uélé, Nord-Ubangi, Ituri, Haut-Uélé, Sud-Ubangi, Nord-Kivu et Tshopo), dont 3436 alertes de personnes vivantes",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 4,
+      "province_mentions": [
+        "Bas-Uélé",
+        "Haut-Uélé",
+        "Ituri",
+        "Nord-Kivu",
+        "Nord-Ubangi",
+        "Sud-Ubangi",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "6fa2d69b7fc216ce2d05c4f8b58f3dd502181a7a5ea7ec467c22ef37f47e0204",
+      "topic_tags": [
+        "surveillance_and_alerts"
+      ]
+    },
+    {
+      "block_index": 0,
+      "candidate_id": "199-p05-b000-588a60fa6c",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "et 56 décès ; 3492 ont été vérifiées (100 %). Parmi elles, 342 (9,8 %) ont été validées comme cas suspects et 3150 (90,2 %) invalidées. Sur les 342 cas suspects investigués, 179 ont été transférés vers les CT/CTE",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 5,
+      "province_mentions": [],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "588a60fa6c2943db7ff130cf804071fb4bb84e8f7e83e0c85e69d977204337a0",
+      "topic_tags": [
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 12,
+      "candidate_id": "199-p05-b012-0ac68011bd",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "Le taux de suivi des contacts s’établit à 77,8 % dans les cinq provinces ayant des contacts en cours de suivi en hausse par rapport à la veille (74,4%) mais toujours inférieur au seuil de 95 %, avec le taux le plus faible au Nord-Kivu (71,5 %). 2.2. Point sur les activités de points de contrôle et points d’entrées (PoE/PoC) 2.2.1. Princip…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 5,
+      "province_mentions": [
+        "Bas-Uélé",
+        "Ituri",
+        "Nord-Kivu",
+        "Sud-Kivu",
+        "Sud-Ubangi",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "0ac68011bd71555fcf9b1884e9bf6fdeab93bbc213888b17e2e88380d41a4bbe",
+      "topic_tags": [
+        "border_screening",
+        "contact_tracing",
+        "surveillance_and_alerts",
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 0,
+      "candidate_id": "199-p06-b000-3f6345b022",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "Haut-Uélé : Complétude des rapports de 75 % (12/16) pour 75 577 voyageurs ; 99 % de screening et de lavage des mains, 100 % de sensibilisation. Période : 2 alertes notifiées (0 vivante validée), 2 corps sans vie interceptés mais non swabés ni sécurisés (0/2 écart critique de sécurité sanitaire à investiguer). Cumul : 25 alertes notifiées,…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 6,
+      "province_mentions": [
+        "Haut-Uélé"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "3f6345b022cb3844403302a46fbe75c7d9dfe06ddd224bf4053d1041a255341a",
+      "topic_tags": [
+        "border_screening",
+        "surveillance_and_alerts"
+      ]
+    },
+    {
+      "block_index": 2,
+      "candidate_id": "199-p06-b002-c664cdb705",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "resource_constraint",
+        "security_incident",
+        "service_disruption"
+      ],
+      "excerpt": "Sécurité : L'insécurité dans certaines zones restreint l'accès ou paralyse temporairement des points de contrôle stratégiques (ex. Avakubi, Iga-barrière, Butuhe). Connectivité et Logistique : La mauvaise couverture réseau dans plusieurs zones reculées retarde la transmission des données de surveillance. Des besoins en moyens de mobilité (…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 6,
+      "province_mentions": [],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "c664cdb705a71a635ecced25e051b2086c510630f011e1a4682486889cf1a146",
+      "topic_tags": [
+        "border_screening",
+        "community_engagement",
+        "logistics_and_supplies",
+        "security",
+        "surveillance_and_alerts"
+      ]
+    },
+    {
+      "block_index": 3,
+      "candidate_id": "199-p06-b003-af9f983bbe",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "activity_or_delivery"
+      ],
+      "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 218 échantillons reçus et 215 analysés (126 nouveaux avec une positivité de 13 %, 34 re prélèvements avec 15 % de positivité, et 55 décès avec 24 % de positivité) Tshopo : 32 échantillons prélevés et réceptionnés, incluant 16 nouveaux suspects prélevés et 16 cas négatifs réprélevés. …",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 6,
+      "province_mentions": [
+        "Ituri",
+        "Nord-Kivu",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "af9f983bbea705d391879d2c33c58c45d6c9c55534947ee034aeec6be3af6d2b",
+      "topic_tags": [
+        "laboratory"
+      ]
+    },
+    {
+      "block_index": 0,
+      "candidate_id": "199-p07-b000-2b4586662e",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "activity_or_delivery"
+      ],
+      "excerpt": "Haut-Uélé : 9 échantillons analysés (3 sangs totaux, 6 swabs) sur 3 laboratoires fonctionnels sur 13 (taux de couverture de 23,0 %) et 0 échantillon positif initial enregistré ce jour. Nord–Ubangi : 4 échantillons sanguins analysés, tous revenus négatifs. Bas-Uélé : 10 nouveaux échantillons reçus et analysés (10 sangs, 0 écouvillon), tous…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 7,
+      "province_mentions": [
+        "Bas-Uélé",
+        "Haut-Uélé",
+        "Ituri",
+        "Nord-Kivu",
+        "Nord-Ubangi",
+        "Sud-Ubangi",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "2b4586662e2265a5a37fcc7d3a9a07815465a6be7c7945acb3b23fd7785acef9",
+      "topic_tags": [
+        "community_engagement",
+        "ipc_and_burials",
+        "laboratory",
+        "logistics_and_supplies",
+        "psychosocial_support",
+        "surveillance_and_alerts",
+        "treatment_capacity",
+        "vaccination"
+      ]
+    },
+    {
+      "block_index": 1,
+      "candidate_id": "199-p07-b001-befa20669e",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "Ituri : 367 patients hospitalisés (138 cas confirmés et 229 cas suspects), affichant un taux d'occupation global des lits de 34 %, 9 nouvelles admissions, 61 sorties de patients déclarés non-cas, et 11 décès du jour (dont 7 confirmés) et 46 sur 349 patients ont bénéficié de repas chauds (99 %), avec une prise en charge spécifique des nour…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 7,
+      "province_mentions": [
+        "Ituri"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "befa20669e5f0268d7c8c0ca0dc446f34bf7a5a62a3b21666b3427e9dc350349",
+      "topic_tags": [
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 2,
+      "candidate_id": "199-p07-b002-3a39c50d0a",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "resource_constraint"
+      ],
+      "excerpt": "Haut-Uélé : 53 patients aux lits (35 confirmés, 18 suspects). 14 nouvelles admissions, 0 sortie, 0 décès du jour et Taux global de 43 % (45 % pour les suspects, 41 % pour les confirmés) et 74 patients, 77 PPL et 51 accompagnants ont reçu 3 repas chauds dans les ZS de Boma Mangbetu, Wamba, Pawa, Isiro et Watsa. Des besoins en nutriments po…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 7,
+      "province_mentions": [
+        "Haut-Uélé"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "3a39c50d0ac510378a1222ab1f719ab0cc9ba2477279e81d2a1661b1031d1937",
+      "topic_tags": [
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 3,
+      "candidate_id": "199-p07-b003-d9396cb866",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "Bas-Uélé : 47 patients placés en isolement (tous des cas suspects, aucun cas confirmé alité) et 9 sorties déclarées comme « non cas » après analyse biologique (dont 8 pour la ZS d'Ango et 1 pour Viadana)",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 7,
+      "province_mentions": [
+        "Bas-Uélé"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "d9396cb86647dc04ab66f941d9adfa5e34c9a8850fae9ad0ba71f11701b162dd",
+      "topic_tags": [
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 4,
+      "candidate_id": "199-p07-b004-cfdd0b9c2d",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "Tshopo : 22 patients pris en charge aux lits (22 cas suspects et 0 confirmés alités), avec un cumul de 56 guéris et 100 % des cas confirmés, suspects et PPL bénéficient d'un soutien alimentaire et nutritionnel. Un cumul de 828 personnes a reçu un traitement préventif (PEP)",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 7,
+      "province_mentions": [
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "cfdd0b9c2d3bc828cd60c586d583b382d7cf953b1e39a6d40ab08b556a8042cf",
+      "topic_tags": [
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 0,
+      "candidate_id": "199-p08-b000-1718119ed4",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "Nord-Ubangi : 32 patients hospitalisés sous surveillance dans les CTE (18 à Yakoma et 14 à Wapinda), tous catégorisés comme cas suspects (aucun cas confirmé alité ni en isolement actif). Le taux d'occupation des lits pour suspects est de 94,7 % à Yakoma et de 107,7 % à Wapinda.",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 8,
+      "province_mentions": [
+        "Nord-Ubangi"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "1718119ed48e9fffc381d50af5d5da3c18b39e8036729a40d495fb4c51d66650",
+      "topic_tags": [
+        "surveillance_and_alerts",
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 1,
+      "candidate_id": "199-p08-b001-14fc08eb1a",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "resource_constraint"
+      ],
+      "excerpt": "4. Vaccination 4.2.1. Principales actions Nord-Kivu : 6 personnes vaccinées ce jour (contacts à haut risque dans l'AS Kasanga, ZS Beni). Cumul de 6 800 personnes vaccinées (dont 5 981 PPL et 819 contacts) à travers 7 zones déclarantes (Beni, Oicha, Mabalako, Kalunguta, Mutwanga, Butembo, Katwa). Stock actuel : 699 doses restantes. Haut-Ué…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 8,
+      "province_mentions": [
+        "Bas-Uélé",
+        "Haut-Uélé",
+        "Ituri",
+        "Nord-Kivu",
+        "Nord-Ubangi",
+        "Sud-Ubangi",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "14fc08eb1a0c460131508ab5be019588dd79d781719a5a8f1a99c17097407656",
+      "topic_tags": [
+        "community_engagement",
+        "contact_tracing",
+        "logistics_and_supplies",
+        "psychosocial_support",
+        "service_continuity",
+        "surveillance_and_alerts",
+        "vaccination"
+      ]
+    },
+    {
+      "block_index": 0,
+      "candidate_id": "199-p09-b000-2df828a036",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "Ituri : Couverture psychosociale assurée dans 15 zones de santé, englobant l'accompagnement de 26/30 nouveaux cas confirmés, le soutien aux enfants séparés/orphelins, et l'organisation de groupes de parole pour les familles endeuillées à Bunia. Haut-Uélé : 77 patients suivis (34 confirmés, 43 suspects), ainsi que 40 accompagnants, 40 PPL …",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 9,
+      "province_mentions": [
+        "Haut-Uélé",
+        "Ituri",
+        "Sud-Ubangi"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "2df828a036115accfbecbf16670972e97e59cd1e2f7ccc32ed8c70cfae00ae15",
+      "topic_tags": [
+        "ipc_and_burials",
+        "logistics_and_supplies",
+        "psychosocial_support",
+        "surveillance_and_alerts",
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 2,
+      "candidate_id": "199-p09-b002-6b511357e8",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "6.2.3. Principales actions Bas-Uélé : Sécurisation continue des équipes de terrain, des enterrements dignes et sécurisés (EDS), ainsi que du processus de paie des intervenants.",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 9,
+      "province_mentions": [
+        "Bas-Uélé"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "6b511357e80ab257d85ffb1d8922a007383738d938b0b5dd1afd47533fac3345",
+      "topic_tags": [
+        "ipc_and_burials"
+      ]
+    },
+    {
+      "block_index": 3,
+      "candidate_id": "199-p09-b003-d6c6de939c",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "security_incident"
+      ],
+      "excerpt": "Nord-Kivu : Actes de vandalisme avec tentative d'incendie du centre de santé de Ngongolyo (ZS Beni) par des jeunes, maîtrisés par l'équipe de sécurité et la CREC.",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 9,
+      "province_mentions": [
+        "Nord-Kivu"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "d6c6de939cf966aee9d68ba102b6fe96a96f52f1ef38970f7f5354162c95512b",
+      "topic_tags": [
+        "community_engagement"
+      ]
+    }
+  ],
+  "candidates_count": 16,
+  "date": "2026-11-29",
+  "event_type_counts": {
+    "activity_or_delivery": 2,
+    "resource_constraint": 3,
+    "security_incident": 2,
+    "service_disruption": 1
+  },
+  "interpretation_policy": "Lexical categories and place names are leads, not verified findings; original PDF required for context.",
+  "narrative_blocks_examined": 18,
+  "pages": 10,
+  "pymupdf_version": "1.28.2",
+  "report_number": 199,
+  "schema_version": "bdbv-sitrep-narratives-v1",
+  "source_sha256": "66f698bec7a36271f63044426f02aca3006b82ca73e0ab81914d49ab258dd40e",
+  "source_url": "https://insp.cd/wp-content/uploads/2026/11/SitRep_N199_29-11-2026_corrige_VF.pdf",
+  "status": "CANDIDATE_EXTRACTION_REVIEW_REQUIRED",
+  "topics_counts": {
+    "border_screening": 3,
+    "community_engagement": 4,
+    "contact_tracing": 2,
+    "ipc_and_burials": 3,
+    "laboratory": 2,
+    "logistics_and_supplies": 4,
+    "psychosocial_support": 3,
+    "security": 1,
+    "service_continuity": 1,
+    "surveillance_and_alerts": 8,
+    "treatment_capacity": 9,
+    "vaccination": 2
+  }
+}

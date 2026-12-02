@@ -1,15 +1,15 @@
 {
   "schema_version": "bdbv-publication-gate-v1",
-  "generated_at": "2026-11-30T17:09:59.267783+00:00",
+  "generated_at": "2026-12-02T00:03:19.863035+00:00",
   "pass": true,
   "numerical_archive_completeness": "PARTIAL_VALIDATION",
   "narrative_coverage": "ALL_CATALOGUED_REPORTS_CLASSIFIED",
-  "original_pdf_archive_coverage": "ALL_CATALOGUED_ORIGINALS_ARCHIVED",
+  "original_pdf_archive_coverage": "PARTIAL",
   "counters": {
-    "observations_checked": 101,
-    "machine_observations_reconciled": 101,
-    "narrative_reports_checked": 185,
-    "narrative_candidate_blocks_checked": 5063
+    "observations_checked": 109,
+    "machine_observations_reconciled": 109,
+    "narrative_reports_checked": 187,
+    "narrative_candidate_blocks_checked": 5099
   },
   "errors": [],
   "interpretation": "PASS certifies published-record consistency, not historical completeness or independent source verification."
