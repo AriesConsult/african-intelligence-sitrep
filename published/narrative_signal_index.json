@@ -1,5 +1,5 @@
 {
-  "candidate_blocks_checked": 5099,
+  "candidate_blocks_checked": 5110,
   "daily_topic_mentions": [
     {
       "candidate_blocks": 3,
@@ -12300,19 +12300,111 @@
       "date": "2026-11-29",
       "mentioning_reports": 1,
       "topic": "vaccination"
+    },
+    {
+      "candidate_blocks": 1,
+      "date": "2026-11-30",
+      "mentioning_reports": 1,
+      "topic": "border_screening"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-11-30",
+      "mentioning_reports": 1,
+      "topic": "community_engagement"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-11-30",
+      "mentioning_reports": 1,
+      "topic": "contact_tracing"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-11-30",
+      "mentioning_reports": 1,
+      "topic": "ipc_and_burials"
+    },
+    {
+      "candidate_blocks": 1,
+      "date": "2026-11-30",
+      "mentioning_reports": 1,
+      "topic": "laboratory"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-11-30",
+      "mentioning_reports": 1,
+      "topic": "logistics_and_supplies"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-11-30",
+      "mentioning_reports": 1,
+      "topic": "psychosocial_support"
+    },
+    {
+      "candidate_blocks": 1,
+      "date": "2026-11-30",
+      "mentioning_reports": 1,
+      "topic": "security"
+    },
+    {
+      "candidate_blocks": 1,
+      "date": "2026-11-30",
+      "mentioning_reports": 1,
+      "topic": "service_continuity"
+    },
+    {
+      "candidate_blocks": 3,
+      "date": "2026-11-30",
+      "mentioning_reports": 1,
+      "topic": "surveillance_and_alerts"
+    },
+    {
+      "candidate_blocks": 9,
+      "date": "2026-11-30",
+      "mentioning_reports": 1,
+      "topic": "treatment_capacity"
+    },
+    {
+      "candidate_blocks": 1,
+      "date": "2026-11-30",
+      "mentioning_reports": 1,
+      "topic": "vaccination"
     }
   ],
   "event_type_province_clusters": [
     {
-      "candidate_passages": 342,
+      "candidate_passages": 344,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 96,
+      "distinct_reporting_sitreps": 97,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-07-26",
-      "last_report_date": "2026-11-29",
+      "last_report_date": "2026-11-30",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
         {
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Sur 246 échantillons reçus, 245 ont été analysés : 139 nouveaux (10 % de positivité), 57 reprélèvements (23 % de positivité) et 49 décès (33 % d",
+          "source": {
+            "candidate_id": "200-p06-b002-bd6da7ad5f",
+            "date": "2026-11-30",
+            "page": 6,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
+        {
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "source": {
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
+        {
           "excerpt": "Haut-Uélé : 9 échantillons analysés (3 sangs totaux, 6 swabs) sur 3 laboratoires fonctionnels sur 13 (taux de couverture de 23,0 %) et 0 échantillon positif initial enregistré ce jour. Nord–Ubangi : 4",
           "source": {
             "candidate_id": "199-p07-b000-2b4586662e",
@@ -12321,165 +12413,165 @@
             "report_number": 199,
             "source_sha256": "66f698bec7a36271f63044426f02aca3006b82ca73e0ab81914d49ab258dd40e"
           }
-        },
-        {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 243 échantillons reçus et analysés (0 en cours), affichant un taux de positivité de 22 % pour les nouveaux échantillons. Tshopo : 8 échantillons",
-          "source": {
-            "candidate_id": "198-p06-b002-192efaa3d7",
-            "date": "2026-11-28",
-            "page": 6,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
-          }
-        },
-        {
-          "excerpt": "post-lavage et Mentorat et briefings de renforcement des mesures PCI menés dans plusieurs structures (Centres Médicaux Alpha, Bi Forel et Shekina). Nord-Ubangi : Poursuite de la formation de 20 hygién",
-          "source": {
-            "candidate_id": "198-p07-b000-79f05871f2",
-            "date": "2026-11-28",
-            "page": 7,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 360,
+      "candidate_passages": 363,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 113,
+      "distinct_reporting_sitreps": 114,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-06-30",
-      "last_report_date": "2026-11-29",
+      "last_report_date": "2026-11-30",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
-          "excerpt": "Haut-Uélé : 9 échantillons analysés (3 sangs totaux, 6 swabs) sur 3 laboratoires fonctionnels sur 13 (taux de couverture de 23,0 %) et 0 échantillon positif initial enregistré ce jour. Nord–Ubangi : 4",
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Sur 246 échantillons reçus, 245 ont été analysés : 139 nouveaux (10 % de positivité), 57 reprélèvements (23 % de positivité) et 49 décès (33 % d",
           "source": {
-            "candidate_id": "199-p07-b000-2b4586662e",
-            "date": "2026-11-29",
-            "page": 7,
-            "report_number": 199,
-            "source_sha256": "66f698bec7a36271f63044426f02aca3006b82ca73e0ab81914d49ab258dd40e"
-          }
-        },
-        {
-          "excerpt": "Le taux de suivi des contacts s’établit à 74,4 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (77,6%) mais toujours inférieur au seuil de 95 %, avec l",
-          "source": {
-            "candidate_id": "198-p05-b012-9964c1656b",
-            "date": "2026-11-28",
-            "page": 5,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
-          }
-        },
-        {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 243 échantillons reçus et analysés (0 en cours), affichant un taux de positivité de 22 % pour les nouveaux échantillons. Tshopo : 8 échantillons",
-          "source": {
-            "candidate_id": "198-p06-b002-192efaa3d7",
-            "date": "2026-11-28",
+            "candidate_id": "200-p06-b002-bd6da7ad5f",
+            "date": "2026-11-30",
             "page": 6,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
+        {
+          "excerpt": "Enterrements dignes et sécurisés (EDS) Nord-Kivu : 77 alertes reçues, menant à la réalisation de 74 EDS (avec 69 corps swabés). Ituri : 85 alertes EDS enregistrées, 60/85 réalisées (71 %), 65/75 swabs",
+          "source": {
+            "candidate_id": "200-p07-b000-bed3e1cac8",
+            "date": "2026-11-30",
+            "page": 7,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
+        {
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "source": {
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 606,
+      "candidate_passages": 609,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 172,
+      "distinct_reporting_sitreps": 173,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-05-19",
-      "last_report_date": "2026-11-29",
+      "last_report_date": "2026-11-30",
       "province_mention": "Ituri",
       "recent_examples": [
         {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 218 échantillons reçus et 215 analysés (126 nouveaux avec une positivité de 13 %, 34 re prélèvements avec 15 % de positivité, et 55 décès avec 2",
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Sur 246 échantillons reçus, 245 ont été analysés : 139 nouveaux (10 % de positivité), 57 reprélèvements (23 % de positivité) et 49 décès (33 % d",
           "source": {
-            "candidate_id": "199-p06-b003-af9f983bbe",
-            "date": "2026-11-29",
+            "candidate_id": "200-p06-b002-bd6da7ad5f",
+            "date": "2026-11-30",
             "page": 6,
-            "report_number": 199,
-            "source_sha256": "66f698bec7a36271f63044426f02aca3006b82ca73e0ab81914d49ab258dd40e"
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
           }
         },
         {
-          "excerpt": "Haut-Uélé : 9 échantillons analysés (3 sangs totaux, 6 swabs) sur 3 laboratoires fonctionnels sur 13 (taux de couverture de 23,0 %) et 0 échantillon positif initial enregistré ce jour. Nord–Ubangi : 4",
+          "excerpt": "Enterrements dignes et sécurisés (EDS) Nord-Kivu : 77 alertes reçues, menant à la réalisation de 74 EDS (avec 69 corps swabés). Ituri : 85 alertes EDS enregistrées, 60/85 réalisées (71 %), 65/75 swabs",
           "source": {
-            "candidate_id": "199-p07-b000-2b4586662e",
-            "date": "2026-11-29",
+            "candidate_id": "200-p07-b000-bed3e1cac8",
+            "date": "2026-11-30",
             "page": 7,
-            "report_number": 199,
-            "source_sha256": "66f698bec7a36271f63044426f02aca3006b82ca73e0ab81914d49ab258dd40e"
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
           }
         },
         {
-          "excerpt": "Le taux de suivi des contacts s’établit à 74,4 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (77,6%) mais toujours inférieur au seuil de 95 %, avec l",
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
           "source": {
-            "candidate_id": "198-p05-b012-9964c1656b",
-            "date": "2026-11-28",
-            "page": 5,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 596,
+      "candidate_passages": 599,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 162,
+      "distinct_reporting_sitreps": 163,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-05-27",
-      "last_report_date": "2026-11-29",
+      "last_report_date": "2026-11-30",
       "province_mention": "Nord-Kivu",
       "recent_examples": [
         {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 218 échantillons reçus et 215 analysés (126 nouveaux avec une positivité de 13 %, 34 re prélèvements avec 15 % de positivité, et 55 décès avec 2",
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Sur 246 échantillons reçus, 245 ont été analysés : 139 nouveaux (10 % de positivité), 57 reprélèvements (23 % de positivité) et 49 décès (33 % d",
           "source": {
-            "candidate_id": "199-p06-b003-af9f983bbe",
-            "date": "2026-11-29",
+            "candidate_id": "200-p06-b002-bd6da7ad5f",
+            "date": "2026-11-30",
             "page": 6,
-            "report_number": 199,
-            "source_sha256": "66f698bec7a36271f63044426f02aca3006b82ca73e0ab81914d49ab258dd40e"
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
           }
         },
         {
-          "excerpt": "Haut-Uélé : 9 échantillons analysés (3 sangs totaux, 6 swabs) sur 3 laboratoires fonctionnels sur 13 (taux de couverture de 23,0 %) et 0 échantillon positif initial enregistré ce jour. Nord–Ubangi : 4",
+          "excerpt": "Enterrements dignes et sécurisés (EDS) Nord-Kivu : 77 alertes reçues, menant à la réalisation de 74 EDS (avec 69 corps swabés). Ituri : 85 alertes EDS enregistrées, 60/85 réalisées (71 %), 65/75 swabs",
           "source": {
-            "candidate_id": "199-p07-b000-2b4586662e",
-            "date": "2026-11-29",
+            "candidate_id": "200-p07-b000-bed3e1cac8",
+            "date": "2026-11-30",
             "page": 7,
-            "report_number": 199,
-            "source_sha256": "66f698bec7a36271f63044426f02aca3006b82ca73e0ab81914d49ab258dd40e"
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
           }
         },
         {
-          "excerpt": "Le taux de suivi des contacts s’établit à 74,4 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (77,6%) mais toujours inférieur au seuil de 95 %, avec l",
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
           "source": {
-            "candidate_id": "198-p05-b012-9964c1656b",
-            "date": "2026-11-28",
-            "page": 5,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 82,
+      "candidate_passages": 84,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 26,
+      "distinct_reporting_sitreps": 27,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-10-19",
-      "last_report_date": "2026-11-29",
+      "last_report_date": "2026-11-30",
       "province_mention": "Nord-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Sur 246 échantillons reçus, 245 ont été analysés : 139 nouveaux (10 % de positivité), 57 reprélèvements (23 % de positivité) et 49 décès (33 % d",
+          "source": {
+            "candidate_id": "200-p06-b002-bd6da7ad5f",
+            "date": "2026-11-30",
+            "page": 6,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
+        {
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "source": {
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
         {
           "excerpt": "Haut-Uélé : 9 échantillons analysés (3 sangs totaux, 6 swabs) sur 3 laboratoires fonctionnels sur 13 (taux de couverture de 23,0 %) et 0 échantillon positif initial enregistré ce jour. Nord–Ubangi : 4",
           "source": {
@@ -12488,26 +12580,6 @@
             "page": 7,
             "report_number": 199,
             "source_sha256": "66f698bec7a36271f63044426f02aca3006b82ca73e0ab81914d49ab258dd40e"
-          }
-        },
-        {
-          "excerpt": "post-lavage et Mentorat et briefings de renforcement des mesures PCI menés dans plusieurs structures (Centres Médicaux Alpha, Bi Forel et Shekina). Nord-Ubangi : Poursuite de la formation de 20 hygién",
-          "source": {
-            "candidate_id": "198-p07-b000-79f05871f2",
-            "date": "2026-11-28",
-            "page": 7,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
-          }
-        },
-        {
-          "excerpt": "Nord-Ubangi : 37 lits sont montés au total, répartis en 32 lits pour les suspects (19 à Yakoma et 13 à Wapinda) et 5 lits pour les confirmés (2 à Yakoma et 3 à Wapinda). Concernant les mouvements des ",
-          "source": {
-            "candidate_id": "198-p07-b006-a258cf1400",
-            "date": "2026-11-28",
-            "page": 7,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
           }
         }
       ],
@@ -12556,14 +12628,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 68,
+      "candidate_passages": 69,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 35,
+      "distinct_reporting_sitreps": 36,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-09-11",
-      "last_report_date": "2026-11-29",
+      "last_report_date": "2026-11-30",
       "province_mention": "Sud-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "source": {
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
         {
           "excerpt": "Haut-Uélé : 9 échantillons analysés (3 sangs totaux, 6 swabs) sur 3 laboratoires fonctionnels sur 13 (taux de couverture de 23,0 %) et 0 échantillon positif initial enregistré ce jour. Nord–Ubangi : 4",
           "source": {
@@ -12583,29 +12665,39 @@
             "report_number": 198,
             "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
           }
-        },
-        {
-          "excerpt": "2.3.2. Prévention et Contrôle de l'Infection (PCI/EDS) 2.3.3. Principales actions Nord-Kivu : 28 Ring ont été ouverts sur 54 (51,9 %), 22 établissements de soins de santé (ESS) ont été décontaminés su",
-          "source": {
-            "candidate_id": "197-p07-b000-830043af1c",
-            "date": "2026-11-27",
-            "page": 7,
-            "report_number": 197,
-            "source_sha256": "5533df59ab860386e42692f14a15cc94d5086c220b30dfeabb7ef418d3b0eb77"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 451,
+      "candidate_passages": 453,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 126,
+      "distinct_reporting_sitreps": 127,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-06-30",
-      "last_report_date": "2026-11-29",
+      "last_report_date": "2026-11-30",
       "province_mention": "Tshopo",
       "recent_examples": [
+        {
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Sur 246 échantillons reçus, 245 ont été analysés : 139 nouveaux (10 % de positivité), 57 reprélèvements (23 % de positivité) et 49 décès (33 % d",
+          "source": {
+            "candidate_id": "200-p06-b002-bd6da7ad5f",
+            "date": "2026-11-30",
+            "page": 6,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
+        {
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "source": {
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
         {
           "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 218 échantillons reçus et 215 analysés (126 nouveaux avec une positivité de 13 %, 34 re prélèvements avec 15 % de positivité, et 55 décès avec 2",
           "source": {
@@ -12614,26 +12706,6 @@
             "page": 6,
             "report_number": 199,
             "source_sha256": "66f698bec7a36271f63044426f02aca3006b82ca73e0ab81914d49ab258dd40e"
-          }
-        },
-        {
-          "excerpt": "Haut-Uélé : 9 échantillons analysés (3 sangs totaux, 6 swabs) sur 3 laboratoires fonctionnels sur 13 (taux de couverture de 23,0 %) et 0 échantillon positif initial enregistré ce jour. Nord–Ubangi : 4",
-          "source": {
-            "candidate_id": "199-p07-b000-2b4586662e",
-            "date": "2026-11-29",
-            "page": 7,
-            "report_number": 199,
-            "source_sha256": "66f698bec7a36271f63044426f02aca3006b82ca73e0ab81914d49ab258dd40e"
-          }
-        },
-        {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 243 échantillons reçus et analysés (0 en cours), affichant un taux de positivité de 22 % pour les nouveaux échantillons. Tshopo : 8 échantillons",
-          "source": {
-            "candidate_id": "198-p06-b002-192efaa3d7",
-            "date": "2026-11-28",
-            "page": 6,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
           }
         }
       ],
@@ -12724,14 +12796,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 316,
+      "candidate_passages": 317,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 113,
+      "distinct_reporting_sitreps": 114,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-07-02",
-      "last_report_date": "2026-11-29",
+      "last_report_date": "2026-11-30",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
+        {
+          "excerpt": "Haut-Uélé : 18 patients hospitalisés (11 suspects et 7 confirmés), avec 14 nouvelles admissions, 0 sortie et 0 décès pour la journée. Le taux d'occupation global des lits est de 43 % (45 % pour les su",
+          "source": {
+            "candidate_id": "200-p07-b002-eb80b3a4f9",
+            "date": "2026-11-30",
+            "page": 7,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
         {
           "excerpt": "Haut-Uélé : 53 patients aux lits (35 confirmés, 18 suspects). 14 nouvelles admissions, 0 sortie, 0 décès du jour et Taux global de 43 % (45 % pour les suspects, 41 % pour les confirmés) et 74 patients",
           "source": {
@@ -12750,16 +12832,6 @@
             "page": 8,
             "report_number": 199,
             "source_sha256": "66f698bec7a36271f63044426f02aca3006b82ca73e0ab81914d49ab258dd40e"
-          }
-        },
-        {
-          "excerpt": "Haut-Uélé : 74 patients aux lits (dont 34 confirmés et 40 suspects). 14 nouvelles admissions, 0 sortie et 0 décès du jour, Taux d'occupation global de 41 % (47 % pour les suspects et 35 % pour les con",
-          "source": {
-            "candidate_id": "198-p07-b002-21da35a82f",
-            "date": "2026-11-28",
-            "page": 7,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
           }
         }
       ],
@@ -13060,14 +13132,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 74,
+      "candidate_passages": 75,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 43,
+      "distinct_reporting_sitreps": 44,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-08-19",
-      "last_report_date": "2026-11-27",
+      "last_report_date": "2026-11-30",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
+        {
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "source": {
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
         {
           "excerpt": "Le taux de suivi des contacts s’établit à 77,6 % dans les six provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (79,2%) mais toujours inférieur au seuil de 95 %, avec le",
           "source": {
@@ -13087,71 +13169,29 @@
             "report_number": 194,
             "source_sha256": "1c7b2387c1029d4477da9499f7eb8781de11503fc40ccc4eea8db9e398e49e83"
           }
-        },
-        {
-          "excerpt": "Le taux de suivi des contacts s’établit à 77,6 % dans les cinq provinces ayant des contacts en cours de suivi en hausse par rapport à la veille (75,7%) mais toujours inférieur au seuil de 95 %, avec l",
-          "source": {
-            "candidate_id": "193-p05-b012-ba457aa2b0",
-            "date": "2026-11-23",
-            "page": 5,
-            "report_number": 193,
-            "source_sha256": "9273c10a5c6e905254a1f223a118ed6919e41437ff1299739f6dfebb1ef6f719"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 104,
+      "candidate_passages": 105,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 68,
+      "distinct_reporting_sitreps": 69,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-07-30",
-      "last_report_date": "2026-11-28",
+      "last_report_date": "2026-11-30",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
-          "excerpt": "Le taux de suivi des contacts s’établit à 74,4 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (77,6%) mais toujours inférieur au seuil de 95 %, avec l",
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
           "source": {
-            "candidate_id": "198-p05-b012-9964c1656b",
-            "date": "2026-11-28",
-            "page": 5,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
           }
         },
-        {
-          "excerpt": "Le taux de suivi des contacts s’établit à 77,6 % dans les six provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (79,2%) mais toujours inférieur au seuil de 95 %, avec le",
-          "source": {
-            "candidate_id": "197-p05-b012-1b0f11cb0d",
-            "date": "2026-11-27",
-            "page": 5,
-            "report_number": 197,
-            "source_sha256": "5533df59ab860386e42692f14a15cc94d5086c220b30dfeabb7ef418d3b0eb77"
-          }
-        },
-        {
-          "excerpt": "Le taux de suivi des contacts s’établit à 82,1 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (85,1%) mais toujours inférieur au seuil de 95 %, avec l",
-          "source": {
-            "candidate_id": "195-p05-b014-a0af9399a0",
-            "date": "2026-11-25",
-            "page": 5,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
-        }
-      ],
-      "review_status": "UNVERIFIED_THEME_CLUSTER"
-    },
-    {
-      "candidate_passages": 153,
-      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 91,
-      "event_type_candidate": "security_incident",
-      "first_report_date": "2026-05-24",
-      "last_report_date": "2026-11-28",
-      "province_mention": "Ituri",
-      "recent_examples": [
         {
           "excerpt": "Le taux de suivi des contacts s’établit à 74,4 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (77,6%) mais toujours inférieur au seuil de 95 %, avec l",
           "source": {
@@ -13171,29 +13211,71 @@
             "report_number": 197,
             "source_sha256": "5533df59ab860386e42692f14a15cc94d5086c220b30dfeabb7ef418d3b0eb77"
           }
-        },
-        {
-          "excerpt": "Le taux de suivi des contacts s’établit à 82,1 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (85,1%) mais toujours inférieur au seuil de 95 %, avec l",
-          "source": {
-            "candidate_id": "195-p05-b014-a0af9399a0",
-            "date": "2026-11-25",
-            "page": 5,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 143,
+      "candidate_passages": 154,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
       "distinct_reporting_sitreps": 92,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-05-24",
-      "last_report_date": "2026-11-29",
+      "last_report_date": "2026-11-30",
+      "province_mention": "Ituri",
+      "recent_examples": [
+        {
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "source": {
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
+        {
+          "excerpt": "Le taux de suivi des contacts s’établit à 74,4 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (77,6%) mais toujours inférieur au seuil de 95 %, avec l",
+          "source": {
+            "candidate_id": "198-p05-b012-9964c1656b",
+            "date": "2026-11-28",
+            "page": 5,
+            "report_number": 198,
+            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
+          }
+        },
+        {
+          "excerpt": "Le taux de suivi des contacts s’établit à 77,6 % dans les six provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (79,2%) mais toujours inférieur au seuil de 95 %, avec le",
+          "source": {
+            "candidate_id": "197-p05-b012-1b0f11cb0d",
+            "date": "2026-11-27",
+            "page": 5,
+            "report_number": 197,
+            "source_sha256": "5533df59ab860386e42692f14a15cc94d5086c220b30dfeabb7ef418d3b0eb77"
+          }
+        }
+      ],
+      "review_status": "UNVERIFIED_THEME_CLUSTER"
+    },
+    {
+      "candidate_passages": 144,
+      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
+      "distinct_reporting_sitreps": 93,
+      "event_type_candidate": "security_incident",
+      "first_report_date": "2026-05-24",
+      "last_report_date": "2026-11-30",
       "province_mention": "Nord-Kivu",
       "recent_examples": [
+        {
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "source": {
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
         {
           "excerpt": "Nord-Kivu : Actes de vandalisme avec tentative d'incendie du centre de santé de Ngongolyo (ZS Beni) par des jeunes, maîtrisés par l'équipe de sécurité et la CREC.",
           "source": {
@@ -13213,29 +13295,29 @@
             "report_number": 198,
             "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
           }
-        },
-        {
-          "excerpt": "Le taux de suivi des contacts s’établit à 77,6 % dans les six provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (79,2%) mais toujours inférieur au seuil de 95 %, avec le",
-          "source": {
-            "candidate_id": "197-p05-b012-1b0f11cb0d",
-            "date": "2026-11-27",
-            "page": 5,
-            "report_number": 197,
-            "source_sha256": "5533df59ab860386e42692f14a15cc94d5086c220b30dfeabb7ef418d3b0eb77"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 11,
+      "candidate_passages": 12,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 7,
+      "distinct_reporting_sitreps": 8,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-10-30",
-      "last_report_date": "2026-11-22",
+      "last_report_date": "2026-11-30",
       "province_mention": "Nord-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "source": {
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
         {
           "excerpt": "cumulés tout en renforçant la PSEA et l'accompagnement sécuritaire des équipes, tandis que la Tshopo (109 cas cumulés) fait face à l'insécurité et à une suspension temporaire des activités à Bafwasend",
           "source": {
@@ -13254,16 +13336,6 @@
             "page": 10,
             "report_number": 192,
             "source_sha256": "d65ba155cf508b1c756fce9bdfaf5b710ca4678ca9207fc2cd7a83a29370434e"
-          }
-        },
-        {
-          "excerpt": "Tshopo : Réalisation de 241 activités communautaires (visites à domicile, causeries éducatives, sensibilisations de masse) touchant 1 636 personnes et Des rumeurs et infodémies persistent (ex: \"le whi",
-          "source": {
-            "candidate_id": "191-p10-b000-933413e549",
-            "date": "2026-11-21",
-            "page": 10,
-            "report_number": 191,
-            "source_sha256": "46205fc5d8e79fb6827915065c9237ac65ea19db19eee9a5e0c5f601acdfe9e5"
           }
         }
       ],
@@ -13312,14 +13384,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 21,
+      "candidate_passages": 22,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 15,
+      "distinct_reporting_sitreps": 16,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-10-28",
-      "last_report_date": "2026-11-27",
+      "last_report_date": "2026-11-30",
       "province_mention": "Sud-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "source": {
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
         {
           "excerpt": "Le taux de suivi des contacts s’établit à 77,6 % dans les six provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (79,2%) mais toujours inférieur au seuil de 95 %, avec le",
           "source": {
@@ -13339,29 +13421,29 @@
             "report_number": 193,
             "source_sha256": "9273c10a5c6e905254a1f223a118ed6919e41437ff1299739f6dfebb1ef6f719"
           }
-        },
-        {
-          "excerpt": "cumulés tout en renforçant la PSEA et l'accompagnement sécuritaire des équipes, tandis que la Tshopo (109 cas cumulés) fait face à l'insécurité et à une suspension temporaire des activités à Bafwasend",
-          "source": {
-            "candidate_id": "192-p05-b000-3a813d9bae",
-            "date": "2026-11-22",
-            "page": 5,
-            "report_number": 192,
-            "source_sha256": "d65ba155cf508b1c756fce9bdfaf5b710ca4678ca9207fc2cd7a83a29370434e"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 111,
+      "candidate_passages": 112,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 68,
+      "distinct_reporting_sitreps": 69,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-07-14",
-      "last_report_date": "2026-11-27",
+      "last_report_date": "2026-11-30",
       "province_mention": "Tshopo",
       "recent_examples": [
+        {
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "source": {
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
         {
           "excerpt": "Le taux de suivi des contacts s’établit à 77,6 % dans les six provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (79,2%) mais toujours inférieur au seuil de 95 %, avec le",
           "source": {
@@ -13378,16 +13460,6 @@
             "candidate_id": "194-p05-b012-1bf23a78aa",
             "date": "2026-11-24",
             "page": 5,
-            "report_number": 194,
-            "source_sha256": "1c7b2387c1029d4477da9499f7eb8781de11503fc40ccc4eea8db9e398e49e83"
-          }
-        },
-        {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Le réseau des laboratoires a reçu 251 échantillons, en a analysé 241 (10 en cours). La positivité globale s'établit à 13 % pour les nouveaux éch",
-          "source": {
-            "candidate_id": "194-p06-b000-0a37742b7a",
-            "date": "2026-11-24",
-            "page": 6,
             "report_number": 194,
             "source_sha256": "1c7b2387c1029d4477da9499f7eb8781de11503fc40ccc4eea8db9e398e49e83"
           }
@@ -13438,106 +13510,22 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 140,
+      "candidate_passages": 141,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 68,
+      "distinct_reporting_sitreps": 69,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-08-20",
-      "last_report_date": "2026-11-28",
+      "last_report_date": "2026-11-30",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
         {
-          "excerpt": "4.3. Communication sur les risques et engagement communautaire (CREC) 4.3.1. Principales actions Nord-Kivu : Tenue d'un atelier de réflexion avec les autorités locales à Beni, recommandant notamment l",
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
           "source": {
-            "candidate_id": "198-p08-b002-da0fc70883",
-            "date": "2026-11-28",
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
             "page": 8,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
-          }
-        },
-        {
-          "excerpt": "Le taux de suivi des contacts s’établit à 77,6 % dans les six provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (79,2%) mais toujours inférieur au seuil de 95 %, avec le",
-          "source": {
-            "candidate_id": "197-p05-b012-1b0f11cb0d",
-            "date": "2026-11-27",
-            "page": 5,
-            "report_number": 197,
-            "source_sha256": "5533df59ab860386e42692f14a15cc94d5086c220b30dfeabb7ef418d3b0eb77"
-          }
-        },
-        {
-          "excerpt": "Tshopo : 25 215 voyageurs passés aux différents PoC (dont l'Aéroport de Bangboka, Onatra, Kisangani) et lancement du 1er jour de briefing des prestataires du fleuve (« Fleuve sans Ebola ») organisé pa",
-          "source": {
-            "candidate_id": "196-p06-b001-157d6555e4",
-            "date": "2026-11-26",
-            "page": 6,
-            "report_number": 196,
-            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
-          }
-        }
-      ],
-      "review_status": "UNVERIFIED_THEME_CLUSTER"
-    },
-    {
-      "candidate_passages": 146,
-      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 80,
-      "event_type_candidate": "service_disruption",
-      "first_report_date": "2026-08-07",
-      "last_report_date": "2026-11-28",
-      "province_mention": "Haut-Uélé",
-      "recent_examples": [
-        {
-          "excerpt": "Le taux de suivi des contacts s’établit à 74,4 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (77,6%) mais toujours inférieur au seuil de 95 %, avec l",
-          "source": {
-            "candidate_id": "198-p05-b012-9964c1656b",
-            "date": "2026-11-28",
-            "page": 5,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
-          }
-        },
-        {
-          "excerpt": "4.3. Communication sur les risques et engagement communautaire (CREC) 4.3.1. Principales actions Nord-Kivu : Tenue d'un atelier de réflexion avec les autorités locales à Beni, recommandant notamment l",
-          "source": {
-            "candidate_id": "198-p08-b002-da0fc70883",
-            "date": "2026-11-28",
-            "page": 8,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
-          }
-        },
-        {
-          "excerpt": "Le taux de suivi des contacts s’établit à 77,6 % dans les six provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (79,2%) mais toujours inférieur au seuil de 95 %, avec le",
-          "source": {
-            "candidate_id": "197-p05-b012-1b0f11cb0d",
-            "date": "2026-11-27",
-            "page": 5,
-            "report_number": 197,
-            "source_sha256": "5533df59ab860386e42692f14a15cc94d5086c220b30dfeabb7ef418d3b0eb77"
-          }
-        }
-      ],
-      "review_status": "UNVERIFIED_THEME_CLUSTER"
-    },
-    {
-      "candidate_passages": 213,
-      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 116,
-      "event_type_candidate": "service_disruption",
-      "first_report_date": "2026-07-06",
-      "last_report_date": "2026-11-28",
-      "province_mention": "Ituri",
-      "recent_examples": [
-        {
-          "excerpt": "Le taux de suivi des contacts s’établit à 74,4 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (77,6%) mais toujours inférieur au seuil de 95 %, avec l",
-          "source": {
-            "candidate_id": "198-p05-b012-9964c1656b",
-            "date": "2026-11-28",
-            "page": 5,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
           }
         },
         {
@@ -13566,12 +13554,22 @@
     {
       "candidate_passages": 147,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 82,
+      "distinct_reporting_sitreps": 81,
       "event_type_candidate": "service_disruption",
-      "first_report_date": "2026-06-02",
-      "last_report_date": "2026-11-28",
-      "province_mention": "Nord-Kivu",
+      "first_report_date": "2026-08-07",
+      "last_report_date": "2026-11-30",
+      "province_mention": "Haut-Uélé",
       "recent_examples": [
+        {
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "source": {
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
         {
           "excerpt": "Le taux de suivi des contacts s’établit à 74,4 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (77,6%) mais toujours inférieur au seuil de 95 %, avec l",
           "source": {
@@ -13591,29 +13589,113 @@
             "report_number": 198,
             "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
           }
+        }
+      ],
+      "review_status": "UNVERIFIED_THEME_CLUSTER"
+    },
+    {
+      "candidate_passages": 214,
+      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
+      "distinct_reporting_sitreps": 117,
+      "event_type_candidate": "service_disruption",
+      "first_report_date": "2026-07-06",
+      "last_report_date": "2026-11-30",
+      "province_mention": "Ituri",
+      "recent_examples": [
+        {
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "source": {
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
         },
         {
-          "excerpt": "Le taux de suivi des contacts s’établit à 77,6 % dans les six provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (79,2%) mais toujours inférieur au seuil de 95 %, avec le",
+          "excerpt": "Le taux de suivi des contacts s’établit à 74,4 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (77,6%) mais toujours inférieur au seuil de 95 %, avec l",
           "source": {
-            "candidate_id": "197-p05-b012-1b0f11cb0d",
-            "date": "2026-11-27",
+            "candidate_id": "198-p05-b012-9964c1656b",
+            "date": "2026-11-28",
             "page": 5,
-            "report_number": 197,
-            "source_sha256": "5533df59ab860386e42692f14a15cc94d5086c220b30dfeabb7ef418d3b0eb77"
+            "report_number": 198,
+            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
+          }
+        },
+        {
+          "excerpt": "4.3. Communication sur les risques et engagement communautaire (CREC) 4.3.1. Principales actions Nord-Kivu : Tenue d'un atelier de réflexion avec les autorités locales à Beni, recommandant notamment l",
+          "source": {
+            "candidate_id": "198-p08-b002-da0fc70883",
+            "date": "2026-11-28",
+            "page": 8,
+            "report_number": 198,
+            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 32,
+      "candidate_passages": 148,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 17,
+      "distinct_reporting_sitreps": 83,
+      "event_type_candidate": "service_disruption",
+      "first_report_date": "2026-06-02",
+      "last_report_date": "2026-11-30",
+      "province_mention": "Nord-Kivu",
+      "recent_examples": [
+        {
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "source": {
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
+        {
+          "excerpt": "Le taux de suivi des contacts s’établit à 74,4 % dans les cinq provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (77,6%) mais toujours inférieur au seuil de 95 %, avec l",
+          "source": {
+            "candidate_id": "198-p05-b012-9964c1656b",
+            "date": "2026-11-28",
+            "page": 5,
+            "report_number": 198,
+            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
+          }
+        },
+        {
+          "excerpt": "4.3. Communication sur les risques et engagement communautaire (CREC) 4.3.1. Principales actions Nord-Kivu : Tenue d'un atelier de réflexion avec les autorités locales à Beni, recommandant notamment l",
+          "source": {
+            "candidate_id": "198-p08-b002-da0fc70883",
+            "date": "2026-11-28",
+            "page": 8,
+            "report_number": 198,
+            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
+          }
+        }
+      ],
+      "review_status": "UNVERIFIED_THEME_CLUSTER"
+    },
+    {
+      "candidate_passages": 33,
+      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
+      "distinct_reporting_sitreps": 18,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-10-30",
-      "last_report_date": "2026-11-28",
+      "last_report_date": "2026-11-30",
       "province_mention": "Nord-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "source": {
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
         {
           "excerpt": "4.3. Communication sur les risques et engagement communautaire (CREC) 4.3.1. Principales actions Nord-Kivu : Tenue d'un atelier de réflexion avec les autorités locales à Beni, recommandant notamment l",
           "source": {
@@ -13632,16 +13714,6 @@
             "page": 7,
             "report_number": 195,
             "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
-        },
-        {
-          "excerpt": "de couverture de 86,7 % réparti dans 7 zones de santé (ZS) : Isiro, Pawa, Wamba, Boma Mangbetu, Rungu, Watsa et Gombari ; par ailleurs, la gestion des stocks affiche un bilan exact sans aucune perte s",
-          "source": {
-            "candidate_id": "192-p09-b000-653457781c",
-            "date": "2026-11-22",
-            "page": 9,
-            "report_number": 192,
-            "source_sha256": "d65ba155cf508b1c756fce9bdfaf5b710ca4678ca9207fc2cd7a83a29370434e"
           }
         }
       ],
@@ -13690,14 +13762,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 38,
+      "candidate_passages": 39,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 23,
+      "distinct_reporting_sitreps": 24,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-10-29",
-      "last_report_date": "2026-11-27",
+      "last_report_date": "2026-11-30",
       "province_mention": "Sud-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "source": {
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
         {
           "excerpt": "Le taux de suivi des contacts s’établit à 77,6 % dans les six provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (79,2%) mais toujours inférieur au seuil de 95 %, avec le",
           "source": {
@@ -13717,29 +13799,29 @@
             "report_number": 196,
             "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
           }
-        },
-        {
-          "excerpt": "Bas-Uélé : Arrivée de l'équipe conjointe PNHF et OIM. Un incident de destruction de dispositifs de lavage des mains a été enregistré au PoC PK12 Isiro lors d'une grève de motards. Sud-Ubangi : Mission",
-          "source": {
-            "candidate_id": "195-p06-b001-5719867381",
-            "date": "2026-11-25",
-            "page": 6,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 176,
+      "candidate_passages": 177,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 91,
+      "distinct_reporting_sitreps": 92,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-07-16",
-      "last_report_date": "2026-11-28",
+      "last_report_date": "2026-11-30",
       "province_mention": "Tshopo",
       "recent_examples": [
+        {
+          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "source": {
+            "candidate_id": "200-p08-b000-4b9a7f2721",
+            "date": "2026-11-30",
+            "page": 8,
+            "report_number": 200,
+            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+          }
+        },
         {
           "excerpt": "4.3. Communication sur les risques et engagement communautaire (CREC) 4.3.1. Principales actions Nord-Kivu : Tenue d'un atelier de réflexion avec les autorités locales à Beni, recommandant notamment l",
           "source": {
@@ -13758,16 +13840,6 @@
             "page": 5,
             "report_number": 197,
             "source_sha256": "5533df59ab860386e42692f14a15cc94d5086c220b30dfeabb7ef418d3b0eb77"
-          }
-        },
-        {
-          "excerpt": "Tshopo : 25 215 voyageurs passés aux différents PoC (dont l'Aéroport de Bangboka, Onatra, Kisangani) et lancement du 1er jour de briefing des prestataires du fleuve (« Fleuve sans Ebola ») organisé pa",
-          "source": {
-            "candidate_id": "196-p06-b001-157d6555e4",
-            "date": "2026-11-26",
-            "page": 6,
-            "report_number": 196,
-            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
           }
         }
       ],
@@ -16893,10 +16965,10 @@
       ]
     }
   ],
-  "generated_at": "2026-12-02T00:03:13.842873+00:00",
+  "generated_at": "2026-12-03T05:19:53.652102+00:00",
   "interpretation_limit": "Counts measure source text coverage and mention frequency, NOT outbreak event incidence, response effectiveness, or causal effects.",
   "methodology": "Lexical grouping by tags and mentioned province; repeated exact source-text hashes are not independent incidents.",
-  "reports_classified": 187,
+  "reports_classified": 188,
   "review_status": "REVIEW_REQUIRED",
   "schema_version": "bdbv-narrative-signals-v1"
 }
