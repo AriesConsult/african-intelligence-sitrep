@@ -2285,6 +2285,18 @@
       "status": "REVIEW_REQUIRED",
       "tables": 18,
       "validation_flags": []
+    },
+    "201:cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf": {
+      "checked_at": "2026-12-04T06:07:34.835105+00:00",
+      "pages": 10,
+      "provider": "INSP-official",
+      "report_date": "2026-12-01",
+      "report_number": 201,
+      "sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf",
+      "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N201_01-12-2026_PEC_corrigee_VF.pdf",
+      "status": "REVIEW_REQUIRED",
+      "tables": 19,
+      "validation_flags": []
     }
   },
   "latest_by_report": {
@@ -2399,6 +2411,7 @@
     "2": "f44578a42496e5f7daa4afb206865e93fcefbe5ba108f1acf60aa2cf36074d3a",
     "20": "9c4b6f7d490ae7fea7fd99dd2d770109be7a19a4265af76ee8cc9c475a238b99",
     "200": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7",
+    "201": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf",
     "21": "2a085f4451ee9222593c0938f21aa585d4027db607fea0275407ac4757363aec",
     "22": "fb012aa6ffb2e98643e1f0a532112b652b7ed94b31fe69273ef1419ecb085a0b",
     "23": "f0307be57a990c621746e22407e5977d0822e655195d59ac0d7ac23b1612aff8",

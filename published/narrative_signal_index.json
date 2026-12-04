@@ -1,5 +1,5 @@
 {
-  "candidate_blocks_checked": 5110,
+  "candidate_blocks_checked": 5122,
   "daily_topic_mentions": [
     {
       "candidate_blocks": 3,
@@ -12372,186 +12372,272 @@
       "date": "2026-11-30",
       "mentioning_reports": 1,
       "topic": "vaccination"
+    },
+    {
+      "candidate_blocks": 1,
+      "date": "2026-12-01",
+      "mentioning_reports": 1,
+      "topic": "border_screening"
+    },
+    {
+      "candidate_blocks": 4,
+      "date": "2026-12-01",
+      "mentioning_reports": 1,
+      "topic": "community_engagement"
+    },
+    {
+      "candidate_blocks": 3,
+      "date": "2026-12-01",
+      "mentioning_reports": 1,
+      "topic": "contact_tracing"
+    },
+    {
+      "candidate_blocks": 3,
+      "date": "2026-12-01",
+      "mentioning_reports": 1,
+      "topic": "ipc_and_burials"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-12-01",
+      "mentioning_reports": 1,
+      "topic": "laboratory"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-12-01",
+      "mentioning_reports": 1,
+      "topic": "logistics_and_supplies"
+    },
+    {
+      "candidate_blocks": 3,
+      "date": "2026-12-01",
+      "mentioning_reports": 1,
+      "topic": "psychosocial_support"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-12-01",
+      "mentioning_reports": 1,
+      "topic": "service_continuity"
+    },
+    {
+      "candidate_blocks": 4,
+      "date": "2026-12-01",
+      "mentioning_reports": 1,
+      "topic": "surveillance_and_alerts"
+    },
+    {
+      "candidate_blocks": 11,
+      "date": "2026-12-01",
+      "mentioning_reports": 1,
+      "topic": "treatment_capacity"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-12-01",
+      "mentioning_reports": 1,
+      "topic": "vaccination"
     }
   ],
   "event_type_province_clusters": [
     {
-      "candidate_passages": 344,
+      "candidate_passages": 347,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 97,
+      "distinct_reporting_sitreps": 98,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-07-26",
-      "last_report_date": "2026-11-30",
+      "last_report_date": "2026-12-01",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
         {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Sur 246 échantillons reçus, 245 ont été analysés : 139 nouveaux (10 % de positivité), 57 reprélèvements (23 % de positivité) et 49 décès (33 % d",
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 273 échantillons reçus et 271 analysés. Positivité de 10 % pour les nouveaux échantillons, 19 % pour les prélèvements de répétition et 28 % pour",
           "source": {
-            "candidate_id": "200-p06-b002-bd6da7ad5f",
-            "date": "2026-11-30",
+            "candidate_id": "201-p06-b002-bd8c7375e8",
+            "date": "2026-12-01",
             "page": 6,
-            "report_number": 200,
-            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
           }
         },
         {
-          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "excerpt": "Bas-Uélé : Suivi de 17 ESS dans 3 ZS (Buta, Viadana et Ganga) et briefing de 38 prestataires de soins et 9 hygiénistes (100 %) sur l'hygiène hospitalière et les précautions standards et déficits majeu",
           "source": {
-            "candidate_id": "200-p08-b000-4b9a7f2721",
-            "date": "2026-11-30",
-            "page": 8,
-            "report_number": 200,
-            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
-          }
-        },
-        {
-          "excerpt": "Haut-Uélé : 9 échantillons analysés (3 sangs totaux, 6 swabs) sur 3 laboratoires fonctionnels sur 13 (taux de couverture de 23,0 %) et 0 échantillon positif initial enregistré ce jour. Nord–Ubangi : 4",
-          "source": {
-            "candidate_id": "199-p07-b000-2b4586662e",
-            "date": "2026-11-29",
+            "candidate_id": "201-p07-b000-1d913059a6",
+            "date": "2026-12-01",
             "page": 7,
-            "report_number": 199,
-            "source_sha256": "66f698bec7a36271f63044426f02aca3006b82ca73e0ab81914d49ab258dd40e"
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
+          }
+        },
+        {
+          "excerpt": "Nord-Ubangi : Soutien psychosocial apporté à 8 contacts et 12 patients hospitalisés au CTE et visite à la Division Provinciale du Genre, Famille et Enfants du Nord-Ubangi (avec l'appui technique de l'",
+          "source": {
+            "candidate_id": "201-p09-b000-e00c1b4a87",
+            "date": "2026-12-01",
+            "page": 9,
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 363,
+      "candidate_passages": 366,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 114,
+      "distinct_reporting_sitreps": 115,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-06-30",
-      "last_report_date": "2026-11-30",
+      "last_report_date": "2026-12-01",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Sur 246 échantillons reçus, 245 ont été analysés : 139 nouveaux (10 % de positivité), 57 reprélèvements (23 % de positivité) et 49 décès (33 % d",
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 273 échantillons reçus et 271 analysés. Positivité de 10 % pour les nouveaux échantillons, 19 % pour les prélèvements de répétition et 28 % pour",
           "source": {
-            "candidate_id": "200-p06-b002-bd6da7ad5f",
-            "date": "2026-11-30",
+            "candidate_id": "201-p06-b002-bd8c7375e8",
+            "date": "2026-12-01",
             "page": 6,
-            "report_number": 200,
-            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
           }
         },
         {
-          "excerpt": "Enterrements dignes et sécurisés (EDS) Nord-Kivu : 77 alertes reçues, menant à la réalisation de 74 EDS (avec 69 corps swabés). Ituri : 85 alertes EDS enregistrées, 60/85 réalisées (71 %), 65/75 swabs",
+          "excerpt": "Bas-Uélé : Suivi de 17 ESS dans 3 ZS (Buta, Viadana et Ganga) et briefing de 38 prestataires de soins et 9 hygiénistes (100 %) sur l'hygiène hospitalière et les précautions standards et déficits majeu",
           "source": {
-            "candidate_id": "200-p07-b000-bed3e1cac8",
-            "date": "2026-11-30",
+            "candidate_id": "201-p07-b000-1d913059a6",
+            "date": "2026-12-01",
             "page": 7,
-            "report_number": 200,
-            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
           }
         },
         {
-          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "excerpt": "Nord-Ubangi : Soutien psychosocial apporté à 8 contacts et 12 patients hospitalisés au CTE et visite à la Division Provinciale du Genre, Famille et Enfants du Nord-Ubangi (avec l'appui technique de l'",
           "source": {
-            "candidate_id": "200-p08-b000-4b9a7f2721",
-            "date": "2026-11-30",
-            "page": 8,
-            "report_number": 200,
-            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+            "candidate_id": "201-p09-b000-e00c1b4a87",
+            "date": "2026-12-01",
+            "page": 9,
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 609,
+      "candidate_passages": 612,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 173,
+      "distinct_reporting_sitreps": 174,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-05-19",
-      "last_report_date": "2026-11-30",
+      "last_report_date": "2026-12-01",
       "province_mention": "Ituri",
       "recent_examples": [
         {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Sur 246 échantillons reçus, 245 ont été analysés : 139 nouveaux (10 % de positivité), 57 reprélèvements (23 % de positivité) et 49 décès (33 % d",
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 273 échantillons reçus et 271 analysés. Positivité de 10 % pour les nouveaux échantillons, 19 % pour les prélèvements de répétition et 28 % pour",
           "source": {
-            "candidate_id": "200-p06-b002-bd6da7ad5f",
-            "date": "2026-11-30",
+            "candidate_id": "201-p06-b002-bd8c7375e8",
+            "date": "2026-12-01",
             "page": 6,
-            "report_number": 200,
-            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
           }
         },
         {
-          "excerpt": "Enterrements dignes et sécurisés (EDS) Nord-Kivu : 77 alertes reçues, menant à la réalisation de 74 EDS (avec 69 corps swabés). Ituri : 85 alertes EDS enregistrées, 60/85 réalisées (71 %), 65/75 swabs",
+          "excerpt": "Bas-Uélé : Suivi de 17 ESS dans 3 ZS (Buta, Viadana et Ganga) et briefing de 38 prestataires de soins et 9 hygiénistes (100 %) sur l'hygiène hospitalière et les précautions standards et déficits majeu",
           "source": {
-            "candidate_id": "200-p07-b000-bed3e1cac8",
-            "date": "2026-11-30",
+            "candidate_id": "201-p07-b000-1d913059a6",
+            "date": "2026-12-01",
             "page": 7,
-            "report_number": 200,
-            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
           }
         },
         {
-          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "excerpt": "Nord-Ubangi : Soutien psychosocial apporté à 8 contacts et 12 patients hospitalisés au CTE et visite à la Division Provinciale du Genre, Famille et Enfants du Nord-Ubangi (avec l'appui technique de l'",
           "source": {
-            "candidate_id": "200-p08-b000-4b9a7f2721",
-            "date": "2026-11-30",
-            "page": 8,
-            "report_number": 200,
-            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+            "candidate_id": "201-p09-b000-e00c1b4a87",
+            "date": "2026-12-01",
+            "page": 9,
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 599,
+      "candidate_passages": 602,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 163,
+      "distinct_reporting_sitreps": 164,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-05-27",
-      "last_report_date": "2026-11-30",
+      "last_report_date": "2026-12-01",
       "province_mention": "Nord-Kivu",
       "recent_examples": [
         {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Sur 246 échantillons reçus, 245 ont été analysés : 139 nouveaux (10 % de positivité), 57 reprélèvements (23 % de positivité) et 49 décès (33 % d",
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 273 échantillons reçus et 271 analysés. Positivité de 10 % pour les nouveaux échantillons, 19 % pour les prélèvements de répétition et 28 % pour",
           "source": {
-            "candidate_id": "200-p06-b002-bd6da7ad5f",
-            "date": "2026-11-30",
+            "candidate_id": "201-p06-b002-bd8c7375e8",
+            "date": "2026-12-01",
             "page": 6,
-            "report_number": 200,
-            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
           }
         },
         {
-          "excerpt": "Enterrements dignes et sécurisés (EDS) Nord-Kivu : 77 alertes reçues, menant à la réalisation de 74 EDS (avec 69 corps swabés). Ituri : 85 alertes EDS enregistrées, 60/85 réalisées (71 %), 65/75 swabs",
+          "excerpt": "Bas-Uélé : Suivi de 17 ESS dans 3 ZS (Buta, Viadana et Ganga) et briefing de 38 prestataires de soins et 9 hygiénistes (100 %) sur l'hygiène hospitalière et les précautions standards et déficits majeu",
           "source": {
-            "candidate_id": "200-p07-b000-bed3e1cac8",
-            "date": "2026-11-30",
+            "candidate_id": "201-p07-b000-1d913059a6",
+            "date": "2026-12-01",
             "page": 7,
-            "report_number": 200,
-            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
           }
         },
         {
-          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
+          "excerpt": "Nord-Ubangi : Soutien psychosocial apporté à 8 contacts et 12 patients hospitalisés au CTE et visite à la Division Provinciale du Genre, Famille et Enfants du Nord-Ubangi (avec l'appui technique de l'",
           "source": {
-            "candidate_id": "200-p08-b000-4b9a7f2721",
-            "date": "2026-11-30",
-            "page": 8,
-            "report_number": 200,
-            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
+            "candidate_id": "201-p09-b000-e00c1b4a87",
+            "date": "2026-12-01",
+            "page": 9,
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 84,
+      "candidate_passages": 86,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 27,
+      "distinct_reporting_sitreps": 28,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-10-19",
-      "last_report_date": "2026-11-30",
+      "last_report_date": "2026-12-01",
       "province_mention": "Nord-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 273 échantillons reçus et 271 analysés. Positivité de 10 % pour les nouveaux échantillons, 19 % pour les prélèvements de répétition et 28 % pour",
+          "source": {
+            "candidate_id": "201-p06-b002-bd8c7375e8",
+            "date": "2026-12-01",
+            "page": 6,
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
+          }
+        },
+        {
+          "excerpt": "Nord-Ubangi : Soutien psychosocial apporté à 8 contacts et 12 patients hospitalisés au CTE et visite à la Division Provinciale du Genre, Famille et Enfants du Nord-Ubangi (avec l'appui technique de l'",
+          "source": {
+            "candidate_id": "201-p09-b000-e00c1b4a87",
+            "date": "2026-12-01",
+            "page": 9,
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
+          }
+        },
         {
           "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Sur 246 échantillons reçus, 245 ont été analysés : 139 nouveaux (10 % de positivité), 57 reprélèvements (23 % de positivité) et 49 décès (33 % d",
           "source": {
@@ -12560,26 +12646,6 @@
             "page": 6,
             "report_number": 200,
             "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
-          }
-        },
-        {
-          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
-          "source": {
-            "candidate_id": "200-p08-b000-4b9a7f2721",
-            "date": "2026-11-30",
-            "page": 8,
-            "report_number": 200,
-            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
-          }
-        },
-        {
-          "excerpt": "Haut-Uélé : 9 échantillons analysés (3 sangs totaux, 6 swabs) sur 3 laboratoires fonctionnels sur 13 (taux de couverture de 23,0 %) et 0 échantillon positif initial enregistré ce jour. Nord–Ubangi : 4",
-          "source": {
-            "candidate_id": "199-p07-b000-2b4586662e",
-            "date": "2026-11-29",
-            "page": 7,
-            "report_number": 199,
-            "source_sha256": "66f698bec7a36271f63044426f02aca3006b82ca73e0ab81914d49ab258dd40e"
           }
         }
       ],
@@ -12628,14 +12694,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 69,
+      "candidate_passages": 70,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 36,
+      "distinct_reporting_sitreps": 37,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-09-11",
-      "last_report_date": "2026-11-30",
+      "last_report_date": "2026-12-01",
       "province_mention": "Sud-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "Bas-Uélé : Suivi de 17 ESS dans 3 ZS (Buta, Viadana et Ganga) et briefing de 38 prestataires de soins et 9 hygiénistes (100 %) sur l'hygiène hospitalière et les précautions standards et déficits majeu",
+          "source": {
+            "candidate_id": "201-p07-b000-1d913059a6",
+            "date": "2026-12-01",
+            "page": 7,
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
+          }
+        },
         {
           "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
           "source": {
@@ -12655,29 +12731,39 @@
             "report_number": 199,
             "source_sha256": "66f698bec7a36271f63044426f02aca3006b82ca73e0ab81914d49ab258dd40e"
           }
-        },
-        {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 243 échantillons reçus et analysés (0 en cours), affichant un taux de positivité de 22 % pour les nouveaux échantillons. Tshopo : 8 échantillons",
-          "source": {
-            "candidate_id": "198-p06-b002-192efaa3d7",
-            "date": "2026-11-28",
-            "page": 6,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 453,
+      "candidate_passages": 455,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 127,
+      "distinct_reporting_sitreps": 128,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-06-30",
-      "last_report_date": "2026-11-30",
+      "last_report_date": "2026-12-01",
       "province_mention": "Tshopo",
       "recent_examples": [
+        {
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 273 échantillons reçus et 271 analysés. Positivité de 10 % pour les nouveaux échantillons, 19 % pour les prélèvements de répétition et 28 % pour",
+          "source": {
+            "candidate_id": "201-p06-b002-bd8c7375e8",
+            "date": "2026-12-01",
+            "page": 6,
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
+          }
+        },
+        {
+          "excerpt": "Bas-Uélé : Suivi de 17 ESS dans 3 ZS (Buta, Viadana et Ganga) et briefing de 38 prestataires de soins et 9 hygiénistes (100 %) sur l'hygiène hospitalière et les précautions standards et déficits majeu",
+          "source": {
+            "candidate_id": "201-p07-b000-1d913059a6",
+            "date": "2026-12-01",
+            "page": 7,
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
+          }
+        },
         {
           "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Sur 246 échantillons reçus, 245 ont été analysés : 139 nouveaux (10 % de positivité), 57 reprélèvements (23 % de positivité) et 49 décès (33 % d",
           "source": {
@@ -12686,26 +12772,6 @@
             "page": 6,
             "report_number": 200,
             "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
-          }
-        },
-        {
-          "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
-          "source": {
-            "candidate_id": "200-p08-b000-4b9a7f2721",
-            "date": "2026-11-30",
-            "page": 8,
-            "report_number": 200,
-            "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
-          }
-        },
-        {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 218 échantillons reçus et 215 analysés (126 nouveaux avec une positivité de 13 %, 34 re prélèvements avec 15 % de positivité, et 55 décès avec 2",
-          "source": {
-            "candidate_id": "199-p06-b003-af9f983bbe",
-            "date": "2026-11-29",
-            "page": 6,
-            "report_number": 199,
-            "source_sha256": "66f698bec7a36271f63044426f02aca3006b82ca73e0ab81914d49ab258dd40e"
           }
         }
       ],
@@ -12754,14 +12820,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 283,
+      "candidate_passages": 284,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 98,
+      "distinct_reporting_sitreps": 99,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-08-12",
-      "last_report_date": "2026-11-29",
+      "last_report_date": "2026-12-01",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
+        {
+          "excerpt": "Bas-Uélé : Suivi de 17 ESS dans 3 ZS (Buta, Viadana et Ganga) et briefing de 38 prestataires de soins et 9 hygiénistes (100 %) sur l'hygiène hospitalière et les précautions standards et déficits majeu",
+          "source": {
+            "candidate_id": "201-p07-b000-1d913059a6",
+            "date": "2026-12-01",
+            "page": 7,
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
+          }
+        },
         {
           "excerpt": "4. Vaccination 4.2.1. Principales actions Nord-Kivu : 6 personnes vaccinées ce jour (contacts à haut risque dans l'AS Kasanga, ZS Beni). Cumul de 6 800 personnes vaccinées (dont 5 981 PPL et 819 conta",
           "source": {
@@ -12781,29 +12857,39 @@
             "report_number": 196,
             "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
           }
-        },
-        {
-          "excerpt": "Ituri : 13 laboratoires sur 15 ont fonctionné (86,7 %), les laboratoires de la Maladie à Virus Ebola (MVE) des zones de santé de Nizi et Lita ayant été suspendus en raison de la situation sécuritaire ",
-          "source": {
-            "candidate_id": "195-p07-b000-607f442fa9",
-            "date": "2026-11-25",
-            "page": 7,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 317,
+      "candidate_passages": 319,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 114,
+      "distinct_reporting_sitreps": 115,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-07-02",
-      "last_report_date": "2026-11-30",
+      "last_report_date": "2026-12-01",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
+        {
+          "excerpt": "Bas-Uélé : Suivi de 17 ESS dans 3 ZS (Buta, Viadana et Ganga) et briefing de 38 prestataires de soins et 9 hygiénistes (100 %) sur l'hygiène hospitalière et les précautions standards et déficits majeu",
+          "source": {
+            "candidate_id": "201-p07-b000-1d913059a6",
+            "date": "2026-12-01",
+            "page": 7,
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
+          }
+        },
+        {
+          "excerpt": "Haut-Uélé : 77 patients aux lits (36 confirmés et 41 suspects), 18 nouvelles admissions (17 suspects et 1 confirmé), 10 sorties (3 guéris et 7 non-cas) et 0 décès, avec un taux d'occupation global de ",
+          "source": {
+            "candidate_id": "201-p07-b003-b875e17ad2",
+            "date": "2026-12-01",
+            "page": 7,
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
+          }
+        },
         {
           "excerpt": "Haut-Uélé : 18 patients hospitalisés (11 suspects et 7 confirmés), avec 14 nouvelles admissions, 0 sortie et 0 décès pour la journée. Le taux d'occupation global des lits est de 43 % (45 % pour les su",
           "source": {
@@ -12813,40 +12899,30 @@
             "report_number": 200,
             "source_sha256": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7"
           }
-        },
-        {
-          "excerpt": "Haut-Uélé : 53 patients aux lits (35 confirmés, 18 suspects). 14 nouvelles admissions, 0 sortie, 0 décès du jour et Taux global de 43 % (45 % pour les suspects, 41 % pour les confirmés) et 74 patients",
-          "source": {
-            "candidate_id": "199-p07-b002-3a39c50d0a",
-            "date": "2026-11-29",
-            "page": 7,
-            "report_number": 199,
-            "source_sha256": "66f698bec7a36271f63044426f02aca3006b82ca73e0ab81914d49ab258dd40e"
-          }
-        },
-        {
-          "excerpt": "4. Vaccination 4.2.1. Principales actions Nord-Kivu : 6 personnes vaccinées ce jour (contacts à haut risque dans l'AS Kasanga, ZS Beni). Cumul de 6 800 personnes vaccinées (dont 5 981 PPL et 819 conta",
-          "source": {
-            "candidate_id": "199-p08-b001-14fc08eb1a",
-            "date": "2026-11-29",
-            "page": 8,
-            "report_number": 199,
-            "source_sha256": "66f698bec7a36271f63044426f02aca3006b82ca73e0ab81914d49ab258dd40e"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 482,
+      "candidate_passages": 483,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 146,
+      "distinct_reporting_sitreps": 147,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-05-24",
-      "last_report_date": "2026-11-29",
+      "last_report_date": "2026-12-01",
       "province_mention": "Ituri",
       "recent_examples": [
         {
+          "excerpt": "Bas-Uélé : Suivi de 17 ESS dans 3 ZS (Buta, Viadana et Ganga) et briefing de 38 prestataires de soins et 9 hygiénistes (100 %) sur l'hygiène hospitalière et les précautions standards et déficits majeu",
+          "source": {
+            "candidate_id": "201-p07-b000-1d913059a6",
+            "date": "2026-12-01",
+            "page": 7,
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
+          }
+        },
+        {
           "excerpt": "4. Vaccination 4.2.1. Principales actions Nord-Kivu : 6 personnes vaccinées ce jour (contacts à haut risque dans l'AS Kasanga, ZS Beni). Cumul de 6 800 personnes vaccinées (dont 5 981 PPL et 819 conta",
           "source": {
             "candidate_id": "199-p08-b001-14fc08eb1a",
@@ -12862,16 +12938,6 @@
             "candidate_id": "196-p08-b008-b8b399d368",
             "date": "2026-11-26",
             "page": 8,
-            "report_number": 196,
-            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
-          }
-        },
-        {
-          "excerpt": "7. Sécurité 7.2.1. Principales actions Nord-Kivu : Manque de dispositifs d'isolement et de matériel de base (thermoflashs, chlore, EPI, réservoirs d'eau) dans plusieurs PoC du Sud-Kivu (Kavimvira, Kal",
-          "source": {
-            "candidate_id": "196-p10-b000-b805c9c681",
-            "date": "2026-11-26",
-            "page": 10,
             "report_number": 196,
             "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
           }
@@ -12880,14 +12946,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 416,
+      "candidate_passages": 417,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 150,
+      "distinct_reporting_sitreps": 151,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-05-20",
-      "last_report_date": "2026-11-29",
+      "last_report_date": "2026-12-01",
       "province_mention": "Nord-Kivu",
       "recent_examples": [
+        {
+          "excerpt": "Bas-Uélé : Suivi de 17 ESS dans 3 ZS (Buta, Viadana et Ganga) et briefing de 38 prestataires de soins et 9 hygiénistes (100 %) sur l'hygiène hospitalière et les précautions standards et déficits majeu",
+          "source": {
+            "candidate_id": "201-p07-b000-1d913059a6",
+            "date": "2026-12-01",
+            "page": 7,
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
+          }
+        },
         {
           "excerpt": "4. Vaccination 4.2.1. Principales actions Nord-Kivu : 6 personnes vaccinées ce jour (contacts à haut risque dans l'AS Kasanga, ZS Beni). Cumul de 6 800 personnes vaccinées (dont 5 981 PPL et 819 conta",
           "source": {
@@ -12904,16 +12980,6 @@
             "candidate_id": "196-p08-b008-b8b399d368",
             "date": "2026-11-26",
             "page": 8,
-            "report_number": 196,
-            "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
-          }
-        },
-        {
-          "excerpt": "7. Sécurité 7.2.1. Principales actions Nord-Kivu : Manque de dispositifs d'isolement et de matériel de base (thermoflashs, chlore, EPI, réservoirs d'eau) dans plusieurs PoC du Sud-Kivu (Kavimvira, Kal",
-          "source": {
-            "candidate_id": "196-p10-b000-b805c9c681",
-            "date": "2026-11-26",
-            "page": 10,
             "report_number": 196,
             "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
           }
@@ -13006,14 +13072,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 47,
+      "candidate_passages": 48,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 28,
+      "distinct_reporting_sitreps": 29,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-10-03",
-      "last_report_date": "2026-11-29",
+      "last_report_date": "2026-12-01",
       "province_mention": "Sud-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "Bas-Uélé : Suivi de 17 ESS dans 3 ZS (Buta, Viadana et Ganga) et briefing de 38 prestataires de soins et 9 hygiénistes (100 %) sur l'hygiène hospitalière et les précautions standards et déficits majeu",
+          "source": {
+            "candidate_id": "201-p07-b000-1d913059a6",
+            "date": "2026-12-01",
+            "page": 7,
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
+          }
+        },
         {
           "excerpt": "4. Vaccination 4.2.1. Principales actions Nord-Kivu : 6 personnes vaccinées ce jour (contacts à haut risque dans l'AS Kasanga, ZS Beni). Cumul de 6 800 personnes vaccinées (dont 5 981 PPL et 819 conta",
           "source": {
@@ -13033,29 +13109,29 @@
             "report_number": 195,
             "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
           }
-        },
-        {
-          "excerpt": "Haut-Uélé : 6 100 doses reçues, 5 097 doses utilisées (couverture de 84 %), laissant un reliquat de 1 003 doses à travers les ZS éligibles. 5. Continuité des Soins 5.2.1. Principales actions Ituri : É",
-          "source": {
-            "candidate_id": "195-p09-b000-7f10eed5f9",
-            "date": "2026-11-25",
-            "page": 9,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 374,
+      "candidate_passages": 375,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 121,
+      "distinct_reporting_sitreps": 122,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-07-02",
-      "last_report_date": "2026-11-29",
+      "last_report_date": "2026-12-01",
       "province_mention": "Tshopo",
       "recent_examples": [
+        {
+          "excerpt": "Bas-Uélé : Suivi de 17 ESS dans 3 ZS (Buta, Viadana et Ganga) et briefing de 38 prestataires de soins et 9 hygiénistes (100 %) sur l'hygiène hospitalière et les précautions standards et déficits majeu",
+          "source": {
+            "candidate_id": "201-p07-b000-1d913059a6",
+            "date": "2026-12-01",
+            "page": 7,
+            "report_number": 201,
+            "source_sha256": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf"
+          }
+        },
         {
           "excerpt": "4. Vaccination 4.2.1. Principales actions Nord-Kivu : 6 personnes vaccinées ce jour (contacts à haut risque dans l'AS Kasanga, ZS Beni). Cumul de 6 800 personnes vaccinées (dont 5 981 PPL et 819 conta",
           "source": {
@@ -13074,16 +13150,6 @@
             "page": 8,
             "report_number": 196,
             "source_sha256": "bb8a8cb7d3ef7ea0b11e634240094f5018744eeeaa6b46e06f49b2d606304642"
-          }
-        },
-        {
-          "excerpt": "Ituri : 13 laboratoires sur 15 ont fonctionné (86,7 %), les laboratoires de la Maladie à Virus Ebola (MVE) des zones de santé de Nizi et Lita ayant été suspendus en raison de la situation sécuritaire ",
-          "source": {
-            "candidate_id": "195-p07-b000-607f442fa9",
-            "date": "2026-11-25",
-            "page": 7,
-            "report_number": 195,
-            "source_sha256": "e412d950e073bdb1c3ecd03dabc02865906547b715622c8044b8896310e3f40d"
           }
         }
       ],
@@ -16965,10 +17031,10 @@
       ]
     }
   ],
-  "generated_at": "2026-12-03T05:19:53.652102+00:00",
+  "generated_at": "2026-12-04T06:08:41.597690+00:00",
   "interpretation_limit": "Counts measure source text coverage and mention frequency, NOT outbreak event incidence, response effectiveness, or causal effects.",
   "methodology": "Lexical grouping by tags and mentioned province; repeated exact source-text hashes are not independent incidents.",
-  "reports_classified": 188,
+  "reports_classified": 189,
   "review_status": "REVIEW_REQUIRED",
   "schema_version": "bdbv-narrative-signals-v1"
 }
