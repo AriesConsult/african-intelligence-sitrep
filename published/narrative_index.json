@@ -1,13 +1,29 @@
 {
-  "cached_this_run": 11,
-  "candidates_total": 5122,
+  "cached_this_run": 10,
+  "candidates_total": 5143,
   "failures_this_run": [],
-  "generated_at": "2026-12-04T06:08:41.249430+00:00",
+  "generated_at": "2026-12-05T14:31:50.560594+00:00",
   "index_read_errors": [],
-  "new_processed_this_run": 1,
+  "new_processed_this_run": 2,
   "publication_policy": "REVIEW_ONLY: lexical tags must not be treated as independently verified events or causal interpretations.",
-  "registry_reports": 184,
+  "registry_reports": 186,
   "reports": [
+    {
+      "candidate_count": 11,
+      "date": "2026-12-03",
+      "report_number": 203,
+      "snapshot_path": "narrative_candidates/203_3913254382ac.json",
+      "source_sha256": "3913254382acfe9a9d93aaf59f346b935dbdbeec3023ca58d8c12937143da7ae",
+      "status": "CANDIDATE_EXTRACTION_REVIEW_REQUIRED"
+    },
+    {
+      "candidate_count": 10,
+      "date": "2026-12-02",
+      "report_number": 202,
+      "snapshot_path": "narrative_candidates/202_9820f445c238.json",
+      "source_sha256": "9820f445c238a9069f24a6785002952f5c621965e24ec2426292a0db9b94a14e",
+      "status": "CANDIDATE_EXTRACTION_REVIEW_REQUIRED"
+    },
     {
       "candidate_count": 12,
       "date": "2026-12-01",
@@ -1521,6 +1537,6 @@
       "status": "CANDIDATE_EXTRACTION_REVIEW_REQUIRED"
     }
   ],
-  "reports_with_narrative_candidates": 189,
+  "reports_with_narrative_candidates": 191,
   "schema_version": "bdbv-narrative-index-v1"
 }

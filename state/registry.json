@@ -2297,6 +2297,30 @@
       "status": "REVIEW_REQUIRED",
       "tables": 19,
       "validation_flags": []
+    },
+    "202:9820f445c238a9069f24a6785002952f5c621965e24ec2426292a0db9b94a14e": {
+      "checked_at": "2026-12-05T14:30:50.661598+00:00",
+      "pages": 10,
+      "provider": "INSP-official",
+      "report_date": "2026-12-02",
+      "report_number": 202,
+      "sha256": "9820f445c238a9069f24a6785002952f5c621965e24ec2426292a0db9b94a14e",
+      "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N202_02-12-2026_corrige_sources-1.pdf",
+      "status": "REVIEW_REQUIRED",
+      "tables": 16,
+      "validation_flags": []
+    },
+    "203:3913254382acfe9a9d93aaf59f346b935dbdbeec3023ca58d8c12937143da7ae": {
+      "checked_at": "2026-12-05T14:30:50.661598+00:00",
+      "pages": 10,
+      "provider": "INSP-official",
+      "report_date": "2026-12-03",
+      "report_number": 203,
+      "sha256": "3913254382acfe9a9d93aaf59f346b935dbdbeec3023ca58d8c12937143da7ae",
+      "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N203_03-12-2026_corrige.pdf",
+      "status": "REVIEW_REQUIRED",
+      "tables": 16,
+      "validation_flags": []
     }
   },
   "latest_by_report": {
@@ -2412,6 +2436,8 @@
     "20": "9c4b6f7d490ae7fea7fd99dd2d770109be7a19a4265af76ee8cc9c475a238b99",
     "200": "c40699bc1da5bf600509d06a6da129bf9e67490020bd72a495f3ba3fe1ea5ff7",
     "201": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf",
+    "202": "9820f445c238a9069f24a6785002952f5c621965e24ec2426292a0db9b94a14e",
+    "203": "3913254382acfe9a9d93aaf59f346b935dbdbeec3023ca58d8c12937143da7ae",
     "21": "2a085f4451ee9222593c0938f21aa585d4027db607fea0275407ac4757363aec",
     "22": "fb012aa6ffb2e98643e1f0a532112b652b7ed94b31fe69273ef1419ecb085a0b",
     "23": "f0307be57a990c621746e22407e5977d0822e655195d59ac0d7ac23b1612aff8",
