@@ -2321,6 +2321,18 @@
       "status": "REVIEW_REQUIRED",
       "tables": 16,
       "validation_flags": []
+    },
+    "204:d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a": {
+      "checked_at": "2026-12-06T13:55:06.999529+00:00",
+      "pages": 11,
+      "provider": "INSP-official",
+      "report_date": "2026-12-04",
+      "report_number": 204,
+      "sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a",
+      "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N204_04-12-2026_corrige_VF.pdf",
+      "status": "REVIEW_REQUIRED",
+      "tables": 17,
+      "validation_flags": []
     }
   },
   "latest_by_report": {
@@ -2438,6 +2450,7 @@
     "201": "cf589802726bfaf33f0f9474f53bb7cb16b635d90deb03107969334548f1f5bf",
     "202": "9820f445c238a9069f24a6785002952f5c621965e24ec2426292a0db9b94a14e",
     "203": "3913254382acfe9a9d93aaf59f346b935dbdbeec3023ca58d8c12937143da7ae",
+    "204": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a",
     "21": "2a085f4451ee9222593c0938f21aa585d4027db607fea0275407ac4757363aec",
     "22": "fb012aa6ffb2e98643e1f0a532112b652b7ed94b31fe69273ef1419ecb085a0b",
     "23": "f0307be57a990c621746e22407e5977d0822e655195d59ac0d7ac23b1612aff8",
