@@ -1,5 +1,5 @@
 {
-  "candidate_blocks_checked": 5154,
+  "candidate_blocks_checked": 5168,
   "daily_topic_mentions": [
     {
       "candidate_blocks": 3,
@@ -12642,19 +12642,105 @@
       "date": "2026-12-04",
       "mentioning_reports": 1,
       "topic": "vaccination"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-12-05",
+      "mentioning_reports": 1,
+      "topic": "border_screening"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-12-05",
+      "mentioning_reports": 1,
+      "topic": "community_engagement"
+    },
+    {
+      "candidate_blocks": 1,
+      "date": "2026-12-05",
+      "mentioning_reports": 1,
+      "topic": "contact_tracing"
+    },
+    {
+      "candidate_blocks": 5,
+      "date": "2026-12-05",
+      "mentioning_reports": 1,
+      "topic": "ipc_and_burials"
+    },
+    {
+      "candidate_blocks": 4,
+      "date": "2026-12-05",
+      "mentioning_reports": 1,
+      "topic": "laboratory"
+    },
+    {
+      "candidate_blocks": 4,
+      "date": "2026-12-05",
+      "mentioning_reports": 1,
+      "topic": "logistics_and_supplies"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-12-05",
+      "mentioning_reports": 1,
+      "topic": "psychosocial_support"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-12-05",
+      "mentioning_reports": 1,
+      "topic": "service_continuity"
+    },
+    {
+      "candidate_blocks": 4,
+      "date": "2026-12-05",
+      "mentioning_reports": 1,
+      "topic": "surveillance_and_alerts"
+    },
+    {
+      "candidate_blocks": 13,
+      "date": "2026-12-05",
+      "mentioning_reports": 1,
+      "topic": "treatment_capacity"
+    },
+    {
+      "candidate_blocks": 1,
+      "date": "2026-12-05",
+      "mentioning_reports": 1,
+      "topic": "vaccination"
     }
   ],
   "event_type_province_clusters": [
     {
-      "candidate_passages": 356,
+      "candidate_passages": 358,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 101,
+      "distinct_reporting_sitreps": 102,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-07-26",
-      "last_report_date": "2026-12-04",
+      "last_report_date": "2026-12-05",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
         {
+          "excerpt": "ont été traités. Par ailleurs, la formation de 7 équipes d'enterrement et de contrôle des unités mobiles de riposte (ECUMR) a été lancée dans la zone de santé de Beni avec l'appui de l'OMS, 6 évaluati",
+          "source": {
+            "candidate_id": "205-p07-b000-5fe3edc046",
+            "date": "2026-12-05",
+            "page": 7,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
+        {
+          "excerpt": "4. Vaccination 4.2.1. Principales actions Haut-Uélé : 7 011 personnes (3 842 hommes, 3 169 femmes) et Personnes vaccinées : 6 099 (3 323 hommes, 2 776 femmes), soit une couverture de 87 %. Logistique ",
+          "source": {
+            "candidate_id": "205-p08-b003-58d9dc5fb3",
+            "date": "2026-12-05",
+            "page": 8,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
+        {
           "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 269 échantillons reçus au total, dont 263 analysés et 6 en cours et 13 % de positivité pour les nouveaux échantillons (19/151), 33 % pour les pr",
           "source": {
             "candidate_id": "204-p06-b001-c624682050",
@@ -12663,193 +12749,173 @@
             "report_number": 204,
             "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
           }
-        },
-        {
-          "excerpt": "Sud-Ubangi : Évaluation des formations sanitaires privées (ESS) révélant un score global extrêmement faible de 6 %, traduisant des insuffisances majeures et un risque élevé d'infections associées aux ",
-          "source": {
-            "candidate_id": "204-p07-b000-d95ec60318",
-            "date": "2026-12-04",
-            "page": 7,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
-          }
-        },
-        {
-          "excerpt": "Haut-Uélé : 7 011 personnes pré-enregistrées, dont 6 099 vaccinées, soit une couverture vaccinale de 87 %. Tshopo : Le programme de vaccination progresse avec un total de 15 617 personnes vaccinées (9",
-          "source": {
-            "candidate_id": "204-p08-b000-6935ab12d9",
-            "date": "2026-12-04",
-            "page": 8,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 379,
+      "candidate_passages": 383,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 118,
+      "distinct_reporting_sitreps": 119,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-06-30",
-      "last_report_date": "2026-12-04",
+      "last_report_date": "2026-12-05",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
-          "excerpt": "Le taux de suivi des contacts s’établit à 82,4 % dans les cinq provinces ayant des contacts en cours de suivi en diminution par rapport à la veille (82,6%) mais toujours inférieur au seuil de 95 %, av",
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 294 échantillons reçus, dont 291 analysés et 3 en cours, taux de positivité : 13 % pour les 191 nouveaux échantillons, 20 % pour les 45 re prélè",
           "source": {
-            "candidate_id": "204-p05-b010-fce49c7800",
-            "date": "2026-12-04",
-            "page": 5,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
-          }
-        },
-        {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 269 échantillons reçus au total, dont 263 analysés et 6 en cours et 13 % de positivité pour les nouveaux échantillons (19/151), 33 % pour les pr",
-          "source": {
-            "candidate_id": "204-p06-b001-c624682050",
-            "date": "2026-12-04",
+            "candidate_id": "205-p06-b002-e2ac09e148",
+            "date": "2026-12-05",
             "page": 6,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
           }
         },
         {
-          "excerpt": "Sud-Ubangi : Évaluation des formations sanitaires privées (ESS) révélant un score global extrêmement faible de 6 %, traduisant des insuffisances majeures et un risque élevé d'infections associées aux ",
+          "excerpt": "Haut-Uélé : Activités : Décontamination de 2 ESS (dans la ZS de Watsa) ; 1 ring ouvert sur 3 (33 %) et 0 ménage décontaminé sur 3. Cumul des PPLs infectés : 57. Ituri : 9/9 rings ouverts, 15/19 ménage",
           "source": {
-            "candidate_id": "204-p07-b000-d95ec60318",
-            "date": "2026-12-04",
+            "candidate_id": "205-p07-b001-4d80115222",
+            "date": "2026-12-05",
             "page": 7,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
+        {
+          "excerpt": "4. Vaccination 4.2.1. Principales actions Haut-Uélé : 7 011 personnes (3 842 hommes, 3 169 femmes) et Personnes vaccinées : 6 099 (3 323 hommes, 2 776 femmes), soit une couverture de 87 %. Logistique ",
+          "source": {
+            "candidate_id": "205-p08-b003-58d9dc5fb3",
+            "date": "2026-12-05",
+            "page": 8,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 627,
+      "candidate_passages": 631,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 177,
+      "distinct_reporting_sitreps": 178,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-05-19",
-      "last_report_date": "2026-12-04",
+      "last_report_date": "2026-12-05",
       "province_mention": "Ituri",
       "recent_examples": [
         {
-          "excerpt": "Le taux de suivi des contacts s’établit à 82,4 % dans les cinq provinces ayant des contacts en cours de suivi en diminution par rapport à la veille (82,6%) mais toujours inférieur au seuil de 95 %, av",
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 294 échantillons reçus, dont 291 analysés et 3 en cours, taux de positivité : 13 % pour les 191 nouveaux échantillons, 20 % pour les 45 re prélè",
           "source": {
-            "candidate_id": "204-p05-b010-fce49c7800",
-            "date": "2026-12-04",
-            "page": 5,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
-          }
-        },
-        {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 269 échantillons reçus au total, dont 263 analysés et 6 en cours et 13 % de positivité pour les nouveaux échantillons (19/151), 33 % pour les pr",
-          "source": {
-            "candidate_id": "204-p06-b001-c624682050",
-            "date": "2026-12-04",
+            "candidate_id": "205-p06-b002-e2ac09e148",
+            "date": "2026-12-05",
             "page": 6,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
           }
         },
         {
-          "excerpt": "Sud-Ubangi : Évaluation des formations sanitaires privées (ESS) révélant un score global extrêmement faible de 6 %, traduisant des insuffisances majeures et un risque élevé d'infections associées aux ",
+          "excerpt": "Haut-Uélé : Activités : Décontamination de 2 ESS (dans la ZS de Watsa) ; 1 ring ouvert sur 3 (33 %) et 0 ménage décontaminé sur 3. Cumul des PPLs infectés : 57. Ituri : 9/9 rings ouverts, 15/19 ménage",
           "source": {
-            "candidate_id": "204-p07-b000-d95ec60318",
-            "date": "2026-12-04",
+            "candidate_id": "205-p07-b001-4d80115222",
+            "date": "2026-12-05",
             "page": 7,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
+        {
+          "excerpt": "4. Vaccination 4.2.1. Principales actions Haut-Uélé : 7 011 personnes (3 842 hommes, 3 169 femmes) et Personnes vaccinées : 6 099 (3 323 hommes, 2 776 femmes), soit une couverture de 87 %. Logistique ",
+          "source": {
+            "candidate_id": "205-p08-b003-58d9dc5fb3",
+            "date": "2026-12-05",
+            "page": 8,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 615,
+      "candidate_passages": 619,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 167,
+      "distinct_reporting_sitreps": 168,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-05-27",
-      "last_report_date": "2026-12-04",
+      "last_report_date": "2026-12-05",
       "province_mention": "Nord-Kivu",
       "recent_examples": [
         {
-          "excerpt": "Le taux de suivi des contacts s’établit à 82,4 % dans les cinq provinces ayant des contacts en cours de suivi en diminution par rapport à la veille (82,6%) mais toujours inférieur au seuil de 95 %, av",
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 294 échantillons reçus, dont 291 analysés et 3 en cours, taux de positivité : 13 % pour les 191 nouveaux échantillons, 20 % pour les 45 re prélè",
           "source": {
-            "candidate_id": "204-p05-b010-fce49c7800",
-            "date": "2026-12-04",
-            "page": 5,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
-          }
-        },
-        {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 269 échantillons reçus au total, dont 263 analysés et 6 en cours et 13 % de positivité pour les nouveaux échantillons (19/151), 33 % pour les pr",
-          "source": {
-            "candidate_id": "204-p06-b001-c624682050",
-            "date": "2026-12-04",
+            "candidate_id": "205-p06-b002-e2ac09e148",
+            "date": "2026-12-05",
             "page": 6,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
           }
         },
         {
-          "excerpt": "Sud-Ubangi : Évaluation des formations sanitaires privées (ESS) révélant un score global extrêmement faible de 6 %, traduisant des insuffisances majeures et un risque élevé d'infections associées aux ",
+          "excerpt": "Haut-Uélé : Activités : Décontamination de 2 ESS (dans la ZS de Watsa) ; 1 ring ouvert sur 3 (33 %) et 0 ménage décontaminé sur 3. Cumul des PPLs infectés : 57. Ituri : 9/9 rings ouverts, 15/19 ménage",
           "source": {
-            "candidate_id": "204-p07-b000-d95ec60318",
-            "date": "2026-12-04",
+            "candidate_id": "205-p07-b001-4d80115222",
+            "date": "2026-12-05",
             "page": 7,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
+        {
+          "excerpt": "4. Vaccination 4.2.1. Principales actions Haut-Uélé : 7 011 personnes (3 842 hommes, 3 169 femmes) et Personnes vaccinées : 6 099 (3 323 hommes, 2 776 femmes), soit une couverture de 87 %. Logistique ",
+          "source": {
+            "candidate_id": "205-p08-b003-58d9dc5fb3",
+            "date": "2026-12-05",
+            "page": 8,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 96,
+      "candidate_passages": 99,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 31,
+      "distinct_reporting_sitreps": 32,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-10-19",
-      "last_report_date": "2026-12-04",
+      "last_report_date": "2026-12-05",
       "province_mention": "Nord-Ubangi",
       "recent_examples": [
         {
-          "excerpt": "Le taux de suivi des contacts s’établit à 82,4 % dans les cinq provinces ayant des contacts en cours de suivi en diminution par rapport à la veille (82,6%) mais toujours inférieur au seuil de 95 %, av",
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 294 échantillons reçus, dont 291 analysés et 3 en cours, taux de positivité : 13 % pour les 191 nouveaux échantillons, 20 % pour les 45 re prélè",
           "source": {
-            "candidate_id": "204-p05-b010-fce49c7800",
-            "date": "2026-12-04",
-            "page": 5,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
-          }
-        },
-        {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 269 échantillons reçus au total, dont 263 analysés et 6 en cours et 13 % de positivité pour les nouveaux échantillons (19/151), 33 % pour les pr",
-          "source": {
-            "candidate_id": "204-p06-b001-c624682050",
-            "date": "2026-12-04",
+            "candidate_id": "205-p06-b002-e2ac09e148",
+            "date": "2026-12-05",
             "page": 6,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
           }
         },
         {
-          "excerpt": "Sud-Ubangi : Évaluation des formations sanitaires privées (ESS) révélant un score global extrêmement faible de 6 %, traduisant des insuffisances majeures et un risque élevé d'infections associées aux ",
+          "excerpt": "ont été traités. Par ailleurs, la formation de 7 équipes d'enterrement et de contrôle des unités mobiles de riposte (ECUMR) a été lancée dans la zone de santé de Beni avec l'appui de l'OMS, 6 évaluati",
           "source": {
-            "candidate_id": "204-p07-b000-d95ec60318",
-            "date": "2026-12-04",
+            "candidate_id": "205-p07-b000-5fe3edc046",
+            "date": "2026-12-05",
             "page": 7,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
+        {
+          "excerpt": "4. Vaccination 4.2.1. Principales actions Haut-Uélé : 7 011 personnes (3 842 hommes, 3 169 femmes) et Personnes vaccinées : 6 099 (3 323 hommes, 2 776 femmes), soit une couverture de 87 %. Logistique ",
+          "source": {
+            "candidate_id": "205-p08-b003-58d9dc5fb3",
+            "date": "2026-12-05",
+            "page": 8,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
           }
         }
       ],
@@ -12940,42 +13006,42 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 466,
+      "candidate_passages": 470,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 131,
+      "distinct_reporting_sitreps": 132,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-06-30",
-      "last_report_date": "2026-12-04",
+      "last_report_date": "2026-12-05",
       "province_mention": "Tshopo",
       "recent_examples": [
         {
-          "excerpt": "Le taux de suivi des contacts s’établit à 82,4 % dans les cinq provinces ayant des contacts en cours de suivi en diminution par rapport à la veille (82,6%) mais toujours inférieur au seuil de 95 %, av",
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 294 échantillons reçus, dont 291 analysés et 3 en cours, taux de positivité : 13 % pour les 191 nouveaux échantillons, 20 % pour les 45 re prélè",
           "source": {
-            "candidate_id": "204-p05-b010-fce49c7800",
-            "date": "2026-12-04",
-            "page": 5,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
-          }
-        },
-        {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 269 échantillons reçus au total, dont 263 analysés et 6 en cours et 13 % de positivité pour les nouveaux échantillons (19/151), 33 % pour les pr",
-          "source": {
-            "candidate_id": "204-p06-b001-c624682050",
-            "date": "2026-12-04",
+            "candidate_id": "205-p06-b002-e2ac09e148",
+            "date": "2026-12-05",
             "page": 6,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
           }
         },
         {
-          "excerpt": "Sud-Ubangi : Évaluation des formations sanitaires privées (ESS) révélant un score global extrêmement faible de 6 %, traduisant des insuffisances majeures et un risque élevé d'infections associées aux ",
+          "excerpt": "Haut-Uélé : Activités : Décontamination de 2 ESS (dans la ZS de Watsa) ; 1 ring ouvert sur 3 (33 %) et 0 ménage décontaminé sur 3. Cumul des PPLs infectés : 57. Ituri : 9/9 rings ouverts, 15/19 ménage",
           "source": {
-            "candidate_id": "204-p07-b000-d95ec60318",
-            "date": "2026-12-04",
+            "candidate_id": "205-p07-b001-4d80115222",
+            "date": "2026-12-05",
             "page": 7,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
+        {
+          "excerpt": "4. Vaccination 4.2.1. Principales actions Haut-Uélé : 7 011 personnes (3 842 hommes, 3 169 femmes) et Personnes vaccinées : 6 099 (3 323 hommes, 2 776 femmes), soit une couverture de 87 %. Logistique ",
+          "source": {
+            "candidate_id": "205-p08-b003-58d9dc5fb3",
+            "date": "2026-12-05",
+            "page": 8,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
           }
         }
       ],
@@ -13066,15 +13132,35 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 323,
+      "candidate_passages": 325,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 116,
+      "distinct_reporting_sitreps": 117,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-07-02",
-      "last_report_date": "2026-12-04",
+      "last_report_date": "2026-12-05",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
+          "excerpt": "Haut-Uélé : Activités : Décontamination de 2 ESS (dans la ZS de Watsa) ; 1 ring ouvert sur 3 (33 %) et 0 ménage décontaminé sur 3. Cumul des PPLs infectés : 57. Ituri : 9/9 rings ouverts, 15/19 ménage",
+          "source": {
+            "candidate_id": "205-p07-b001-4d80115222",
+            "date": "2026-12-05",
+            "page": 7,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
+        {
+          "excerpt": "Haut-Uélé : Taux d'occupation global des lits : 15 % (lits suspects : 16 %, lits confirmés : 15 %), 7 nouvelles admissions (4 suspects et 3 confirmés), 21 sorties (6 guéris, 14 non-cas et 1 décès), 1 ",
+          "source": {
+            "candidate_id": "205-p07-b003-de046f0c34",
+            "date": "2026-12-05",
+            "page": 7,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
+        {
           "excerpt": "Le taux de suivi des contacts s’établit à 82,4 % dans les cinq provinces ayant des contacts en cours de suivi en diminution par rapport à la veille (82,6%) mais toujours inférieur au seuil de 95 %, av",
           "source": {
             "candidate_id": "204-p05-b010-fce49c7800",
@@ -13083,40 +13169,30 @@
             "report_number": 204,
             "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
           }
-        },
-        {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : 269 échantillons reçus au total, dont 263 analysés et 6 en cours et 13 % de positivité pour les nouveaux échantillons (19/151), 33 % pour les pr",
-          "source": {
-            "candidate_id": "204-p06-b001-c624682050",
-            "date": "2026-12-04",
-            "page": 6,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
-          }
-        },
-        {
-          "excerpt": "Sud-Ubangi : Évaluation des formations sanitaires privées (ESS) révélant un score global extrêmement faible de 6 %, traduisant des insuffisances majeures et un risque élevé d'infections associées aux ",
-          "source": {
-            "candidate_id": "204-p07-b000-d95ec60318",
-            "date": "2026-12-04",
-            "page": 7,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 487,
+      "candidate_passages": 488,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 148,
+      "distinct_reporting_sitreps": 149,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-05-24",
-      "last_report_date": "2026-12-04",
+      "last_report_date": "2026-12-05",
       "province_mention": "Ituri",
       "recent_examples": [
         {
+          "excerpt": "Haut-Uélé : Activités : Décontamination de 2 ESS (dans la ZS de Watsa) ; 1 ring ouvert sur 3 (33 %) et 0 ménage décontaminé sur 3. Cumul des PPLs infectés : 57. Ituri : 9/9 rings ouverts, 15/19 ménage",
+          "source": {
+            "candidate_id": "205-p07-b001-4d80115222",
+            "date": "2026-12-05",
+            "page": 7,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
+        {
           "excerpt": "Le taux de suivi des contacts s’établit à 82,4 % dans les cinq provinces ayant des contacts en cours de suivi en diminution par rapport à la veille (82,6%) mais toujours inférieur au seuil de 95 %, av",
           "source": {
             "candidate_id": "204-p05-b010-fce49c7800",
@@ -13132,16 +13208,6 @@
             "candidate_id": "204-p06-b001-c624682050",
             "date": "2026-12-04",
             "page": 6,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
-          }
-        },
-        {
-          "excerpt": "Sud-Ubangi : Évaluation des formations sanitaires privées (ESS) révélant un score global extrêmement faible de 6 %, traduisant des insuffisances majeures et un risque élevé d'infections associées aux ",
-          "source": {
-            "candidate_id": "204-p07-b000-d95ec60318",
-            "date": "2026-12-04",
-            "page": 7,
             "report_number": 204,
             "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
           }
@@ -13150,14 +13216,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 421,
+      "candidate_passages": 422,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 152,
+      "distinct_reporting_sitreps": 153,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-05-20",
-      "last_report_date": "2026-12-04",
+      "last_report_date": "2026-12-05",
       "province_mention": "Nord-Kivu",
       "recent_examples": [
+        {
+          "excerpt": "Haut-Uélé : Activités : Décontamination de 2 ESS (dans la ZS de Watsa) ; 1 ring ouvert sur 3 (33 %) et 0 ménage décontaminé sur 3. Cumul des PPLs infectés : 57. Ituri : 9/9 rings ouverts, 15/19 ménage",
+          "source": {
+            "candidate_id": "205-p07-b001-4d80115222",
+            "date": "2026-12-05",
+            "page": 7,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
         {
           "excerpt": "Le taux de suivi des contacts s’établit à 82,4 % dans les cinq provinces ayant des contacts en cours de suivi en diminution par rapport à la veille (82,6%) mais toujours inférieur au seuil de 95 %, av",
           "source": {
@@ -13174,16 +13250,6 @@
             "candidate_id": "204-p06-b001-c624682050",
             "date": "2026-12-04",
             "page": 6,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
-          }
-        },
-        {
-          "excerpt": "Sud-Ubangi : Évaluation des formations sanitaires privées (ESS) révélant un score global extrêmement faible de 6 %, traduisant des insuffisances majeures et un risque élevé d'infections associées aux ",
-          "source": {
-            "candidate_id": "204-p07-b000-d95ec60318",
-            "date": "2026-12-04",
-            "page": 7,
             "report_number": 204,
             "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
           }
@@ -13318,14 +13384,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 380,
+      "candidate_passages": 381,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 123,
+      "distinct_reporting_sitreps": 124,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-07-02",
-      "last_report_date": "2026-12-04",
+      "last_report_date": "2026-12-05",
       "province_mention": "Tshopo",
       "recent_examples": [
+        {
+          "excerpt": "Haut-Uélé : Activités : Décontamination de 2 ESS (dans la ZS de Watsa) ; 1 ring ouvert sur 3 (33 %) et 0 ménage décontaminé sur 3. Cumul des PPLs infectés : 57. Ituri : 9/9 rings ouverts, 15/19 ménage",
+          "source": {
+            "candidate_id": "205-p07-b001-4d80115222",
+            "date": "2026-12-05",
+            "page": 7,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
         {
           "excerpt": "Le taux de suivi des contacts s’établit à 82,4 % dans les cinq provinces ayant des contacts en cours de suivi en diminution par rapport à la veille (82,6%) mais toujours inférieur au seuil de 95 %, av",
           "source": {
@@ -13345,29 +13421,29 @@
             "report_number": 204,
             "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
           }
-        },
-        {
-          "excerpt": "Sud-Ubangi : Évaluation des formations sanitaires privées (ESS) révélant un score global extrêmement faible de 6 %, traduisant des insuffisances majeures et un risque élevé d'infections associées aux ",
-          "source": {
-            "candidate_id": "204-p07-b000-d95ec60318",
-            "date": "2026-12-04",
-            "page": 7,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 190,
+      "candidate_passages": 191,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 95,
+      "distinct_reporting_sitreps": 96,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-05-14",
-      "last_report_date": "2026-11-29",
+      "last_report_date": "2026-12-05",
       "province_mention": "geography_not_explicit",
       "recent_examples": [
+        {
+          "excerpt": "Logistique et Intrants : Insuffisance des moyens de mobilité (motos, véhicules de supervision, ambulances opérationnelles pour l'évacuation des cas suspects), manque de matériel de communication (créd",
+          "source": {
+            "candidate_id": "205-p06-b001-bc605247f5",
+            "date": "2026-12-05",
+            "page": 6,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
         {
           "excerpt": "Sécurité : L'insécurité dans certaines zones restreint l'accès ou paralyse temporairement des points de contrôle stratégiques (ex. Avakubi, Iga-barrière, Butuhe). Connectivité et Logistique : La mauva",
           "source": {
@@ -13384,16 +13460,6 @@
             "candidate_id": "191-p05-b001-b77286dc3e",
             "date": "2026-11-21",
             "page": 5,
-            "report_number": 191,
-            "source_sha256": "58c4e49b27191ef5a43dd0f9aeefbc4e6d10ff3a2b72e298ac4b04da3a4efca8"
-          }
-        },
-        {
-          "excerpt": "notifiée au cours de la journée, le principal défi opérationnel demeure l'insuffisance en matériels de surveillance, de prévention et contrôle des infections (PCI) ainsi que de communication sur les r",
-          "source": {
-            "candidate_id": "191-p07-b001-fc1400c353",
-            "date": "2026-11-21",
-            "page": 7,
             "report_number": 191,
             "source_sha256": "58c4e49b27191ef5a43dd0f9aeefbc4e6d10ff3a2b72e298ac4b04da3a4efca8"
           }
@@ -13444,82 +13510,40 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 109,
+      "candidate_passages": 110,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 71,
+      "distinct_reporting_sitreps": 72,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-07-30",
-      "last_report_date": "2026-12-04",
+      "last_report_date": "2026-12-05",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
-          "excerpt": "Le taux de suivi des contacts s’établit à 82,4 % dans les cinq provinces ayant des contacts en cours de suivi en diminution par rapport à la veille (82,6%) mais toujours inférieur au seuil de 95 %, av",
+          "excerpt": "Tshopo : Activités de psychoéducation menées auprès des cas confirmés et suspects au CTE Météo, des familles pour la préparation aux enterrements dignes et sécurisés (EDS), ainsi qu'auprès des groupes",
           "source": {
-            "candidate_id": "204-p05-b010-fce49c7800",
-            "date": "2026-12-04",
-            "page": 5,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
-          }
-        },
-        {
-          "excerpt": "Haut-Uélé : 7 011 personnes pré-enregistrées, dont 6 099 vaccinées, soit une couverture vaccinale de 87 %. Tshopo : Le programme de vaccination progresse avec un total de 15 617 personnes vaccinées (9",
-          "source": {
-            "candidate_id": "204-p08-b000-6935ab12d9",
-            "date": "2026-12-04",
-            "page": 8,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
-          }
-        },
-        {
-          "excerpt": "Le taux de suivi des contacts s’établit à 82,6 % dans les cinq provinces ayant des contacts en cours de suivi en augmentation par rapport à la veille (80,3%) mais toujours inférieur au seuil de 95 %, ",
-          "source": {
-            "candidate_id": "203-p05-b010-de01d8d0af",
-            "date": "2026-12-03",
-            "page": 5,
-            "report_number": 203,
-            "source_sha256": "3913254382acfe9a9d93aaf59f346b935dbdbeec3023ca58d8c12937143da7ae"
-          }
-        }
-      ],
-      "review_status": "UNVERIFIED_THEME_CLUSTER"
-    },
-    {
-      "candidate_passages": 159,
-      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 94,
-      "event_type_candidate": "security_incident",
-      "first_report_date": "2026-05-24",
-      "last_report_date": "2026-12-04",
-      "province_mention": "Ituri",
-      "recent_examples": [
-        {
-          "excerpt": "Le taux de suivi des contacts s’établit à 82,4 % dans les cinq provinces ayant des contacts en cours de suivi en diminution par rapport à la veille (82,6%) mais toujours inférieur au seuil de 95 %, av",
-          "source": {
-            "candidate_id": "204-p05-b010-fce49c7800",
-            "date": "2026-12-04",
-            "page": 5,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
-          }
-        },
-        {
-          "excerpt": "Haut-Uélé : 7 011 personnes pré-enregistrées, dont 6 099 vaccinées, soit une couverture vaccinale de 87 %. Tshopo : Le programme de vaccination progresse avec un total de 15 617 personnes vaccinées (9",
-          "source": {
-            "candidate_id": "204-p08-b000-6935ab12d9",
-            "date": "2026-12-04",
-            "page": 8,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
-          }
-        },
-        {
-          "excerpt": "7.2.1. Principales actions Bas-Uélé : Globalement calme, malgré une incursion armée signalée les 1er et 2 décembre dans la chefferie Sasa (ZS d'Ango) par des groupes armés, sans qu'il n'y ait eu de pi",
-          "source": {
-            "candidate_id": "204-p09-b000-f1d2cc90c9",
-            "date": "2026-12-04",
+            "candidate_id": "205-p09-b001-7469856260",
+            "date": "2026-12-05",
             "page": 9,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
+        {
+          "excerpt": "Le taux de suivi des contacts s’établit à 82,4 % dans les cinq provinces ayant des contacts en cours de suivi en diminution par rapport à la veille (82,6%) mais toujours inférieur au seuil de 95 %, av",
+          "source": {
+            "candidate_id": "204-p05-b010-fce49c7800",
+            "date": "2026-12-04",
+            "page": 5,
+            "report_number": 204,
+            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
+          }
+        },
+        {
+          "excerpt": "Haut-Uélé : 7 011 personnes pré-enregistrées, dont 6 099 vaccinées, soit une couverture vaccinale de 87 %. Tshopo : Le programme de vaccination progresse avec un total de 15 617 personnes vaccinées (9",
+          "source": {
+            "candidate_id": "204-p08-b000-6935ab12d9",
+            "date": "2026-12-04",
+            "page": 8,
             "report_number": 204,
             "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
           }
@@ -13528,14 +13552,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 149,
+      "candidate_passages": 160,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
       "distinct_reporting_sitreps": 95,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-05-24",
-      "last_report_date": "2026-12-04",
-      "province_mention": "Nord-Kivu",
+      "last_report_date": "2026-12-05",
+      "province_mention": "Ituri",
       "recent_examples": [
+        {
+          "excerpt": "Tshopo : Activités de psychoéducation menées auprès des cas confirmés et suspects au CTE Météo, des familles pour la préparation aux enterrements dignes et sécurisés (EDS), ainsi qu'auprès des groupes",
+          "source": {
+            "candidate_id": "205-p09-b001-7469856260",
+            "date": "2026-12-05",
+            "page": 9,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
         {
           "excerpt": "Le taux de suivi des contacts s’établit à 82,4 % dans les cinq provinces ayant des contacts en cours de suivi en diminution par rapport à la veille (82,6%) mais toujours inférieur au seuil de 95 %, av",
           "source": {
@@ -13555,13 +13589,45 @@
             "report_number": 204,
             "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
           }
+        }
+      ],
+      "review_status": "UNVERIFIED_THEME_CLUSTER"
+    },
+    {
+      "candidate_passages": 150,
+      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
+      "distinct_reporting_sitreps": 96,
+      "event_type_candidate": "security_incident",
+      "first_report_date": "2026-05-24",
+      "last_report_date": "2026-12-05",
+      "province_mention": "Nord-Kivu",
+      "recent_examples": [
+        {
+          "excerpt": "Tshopo : Activités de psychoéducation menées auprès des cas confirmés et suspects au CTE Météo, des familles pour la préparation aux enterrements dignes et sécurisés (EDS), ainsi qu'auprès des groupes",
+          "source": {
+            "candidate_id": "205-p09-b001-7469856260",
+            "date": "2026-12-05",
+            "page": 9,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
         },
         {
-          "excerpt": "7.2.1. Principales actions Bas-Uélé : Globalement calme, malgré une incursion armée signalée les 1er et 2 décembre dans la chefferie Sasa (ZS d'Ango) par des groupes armés, sans qu'il n'y ait eu de pi",
+          "excerpt": "Le taux de suivi des contacts s’établit à 82,4 % dans les cinq provinces ayant des contacts en cours de suivi en diminution par rapport à la veille (82,6%) mais toujours inférieur au seuil de 95 %, av",
           "source": {
-            "candidate_id": "204-p09-b000-f1d2cc90c9",
+            "candidate_id": "204-p05-b010-fce49c7800",
             "date": "2026-12-04",
-            "page": 9,
+            "page": 5,
+            "report_number": 204,
+            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
+          }
+        },
+        {
+          "excerpt": "Haut-Uélé : 7 011 personnes pré-enregistrées, dont 6 099 vaccinées, soit une couverture vaccinale de 87 %. Tshopo : Le programme de vaccination progresse avec un total de 15 617 personnes vaccinées (9",
+          "source": {
+            "candidate_id": "204-p08-b000-6935ab12d9",
+            "date": "2026-12-04",
+            "page": 8,
             "report_number": 204,
             "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
           }
@@ -13696,14 +13762,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 117,
+      "candidate_passages": 118,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 71,
+      "distinct_reporting_sitreps": 72,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-07-14",
-      "last_report_date": "2026-12-04",
+      "last_report_date": "2026-12-05",
       "province_mention": "Tshopo",
       "recent_examples": [
+        {
+          "excerpt": "Tshopo : Activités de psychoéducation menées auprès des cas confirmés et suspects au CTE Météo, des familles pour la préparation aux enterrements dignes et sécurisés (EDS), ainsi qu'auprès des groupes",
+          "source": {
+            "candidate_id": "205-p09-b001-7469856260",
+            "date": "2026-12-05",
+            "page": 9,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
         {
           "excerpt": "Le taux de suivi des contacts s’établit à 82,4 % dans les cinq provinces ayant des contacts en cours de suivi en diminution par rapport à la veille (82,6%) mais toujours inférieur au seuil de 95 %, av",
           "source": {
@@ -13723,29 +13799,29 @@
             "report_number": 204,
             "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
           }
-        },
-        {
-          "excerpt": "7.2.1. Principales actions Bas-Uélé : Globalement calme, malgré une incursion armée signalée les 1er et 2 décembre dans la chefferie Sasa (ZS d'Ango) par des groupes armés, sans qu'il n'y ait eu de pi",
-          "source": {
-            "candidate_id": "204-p09-b000-f1d2cc90c9",
-            "date": "2026-12-04",
-            "page": 9,
-            "report_number": 204,
-            "source_sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 55,
+      "candidate_passages": 56,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 36,
+      "distinct_reporting_sitreps": 37,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-05-19",
-      "last_report_date": "2026-11-29",
+      "last_report_date": "2026-12-05",
       "province_mention": "geography_not_explicit",
       "recent_examples": [
+        {
+          "excerpt": "Logistique et Intrants : Insuffisance des moyens de mobilité (motos, véhicules de supervision, ambulances opérationnelles pour l'évacuation des cas suspects), manque de matériel de communication (créd",
+          "source": {
+            "candidate_id": "205-p06-b001-bc605247f5",
+            "date": "2026-12-05",
+            "page": 6,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
         {
           "excerpt": "Sécurité : L'insécurité dans certaines zones restreint l'accès ou paralyse temporairement des points de contrôle stratégiques (ex. Avakubi, Iga-barrière, Butuhe). Connectivité et Logistique : La mauva",
           "source": {
@@ -13764,16 +13840,6 @@
             "page": 9,
             "report_number": 133,
             "source_sha256": "b9c2fec259f7fc9d2af901538c5f11393e17ca9351cc2e5b2c0423acab163aae"
-          }
-        },
-        {
-          "excerpt": "manque d’ordinateur et besoin de formation des prestataires et des hygiénistes ; refus de swab par certaines familles et menaces à l’encontre des équipes de riposte à Isiro.",
-          "source": {
-            "candidate_id": "127-p07-b000-36debcd14a",
-            "date": "2026-09-18",
-            "page": 7,
-            "report_number": 127,
-            "source_sha256": "904dcfe25e5607e945d95e6ea649f5143125a458a1fe90fae61828cd48f4c86d"
           }
         }
       ],
@@ -13822,15 +13888,25 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 147,
+      "candidate_passages": 148,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 81,
+      "distinct_reporting_sitreps": 82,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-08-07",
-      "last_report_date": "2026-11-30",
+      "last_report_date": "2026-12-05",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
+          "excerpt": "Haut-Uélé : Activités : Décontamination de 2 ESS (dans la ZS de Watsa) ; 1 ring ouvert sur 3 (33 %) et 0 ménage décontaminé sur 3. Cumul des PPLs infectés : 57. Ituri : 9/9 rings ouverts, 15/19 ménage",
+          "source": {
+            "candidate_id": "205-p07-b001-4d80115222",
+            "date": "2026-12-05",
+            "page": 7,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
+        {
           "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
           "source": {
             "candidate_id": "200-p08-b000-4b9a7f2721",
@@ -13849,30 +13925,30 @@
             "report_number": 198,
             "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
           }
-        },
-        {
-          "excerpt": "4.3. Communication sur les risques et engagement communautaire (CREC) 4.3.1. Principales actions Nord-Kivu : Tenue d'un atelier de réflexion avec les autorités locales à Beni, recommandant notamment l",
-          "source": {
-            "candidate_id": "198-p08-b002-da0fc70883",
-            "date": "2026-11-28",
-            "page": 8,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 214,
+      "candidate_passages": 215,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 117,
+      "distinct_reporting_sitreps": 118,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-07-06",
-      "last_report_date": "2026-11-30",
+      "last_report_date": "2026-12-05",
       "province_mention": "Ituri",
       "recent_examples": [
         {
+          "excerpt": "Haut-Uélé : Activités : Décontamination de 2 ESS (dans la ZS de Watsa) ; 1 ring ouvert sur 3 (33 %) et 0 ménage décontaminé sur 3. Cumul des PPLs infectés : 57. Ituri : 9/9 rings ouverts, 15/19 ménage",
+          "source": {
+            "candidate_id": "205-p07-b001-4d80115222",
+            "date": "2026-12-05",
+            "page": 7,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
+        {
           "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
           "source": {
             "candidate_id": "200-p08-b000-4b9a7f2721",
@@ -13888,16 +13964,6 @@
             "candidate_id": "198-p05-b012-9964c1656b",
             "date": "2026-11-28",
             "page": 5,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
-          }
-        },
-        {
-          "excerpt": "4.3. Communication sur les risques et engagement communautaire (CREC) 4.3.1. Principales actions Nord-Kivu : Tenue d'un atelier de réflexion avec les autorités locales à Beni, recommandant notamment l",
-          "source": {
-            "candidate_id": "198-p08-b002-da0fc70883",
-            "date": "2026-11-28",
-            "page": 8,
             "report_number": 198,
             "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
           }
@@ -13906,14 +13972,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 148,
+      "candidate_passages": 149,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 83,
+      "distinct_reporting_sitreps": 84,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-06-02",
-      "last_report_date": "2026-11-30",
+      "last_report_date": "2026-12-05",
       "province_mention": "Nord-Kivu",
       "recent_examples": [
+        {
+          "excerpt": "Haut-Uélé : Activités : Décontamination de 2 ESS (dans la ZS de Watsa) ; 1 ring ouvert sur 3 (33 %) et 0 ménage décontaminé sur 3. Cumul des PPLs infectés : 57. Ituri : 9/9 rings ouverts, 15/19 ménage",
+          "source": {
+            "candidate_id": "205-p07-b001-4d80115222",
+            "date": "2026-12-05",
+            "page": 7,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
         {
           "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
           "source": {
@@ -13930,16 +14006,6 @@
             "candidate_id": "198-p05-b012-9964c1656b",
             "date": "2026-11-28",
             "page": 5,
-            "report_number": 198,
-            "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
-          }
-        },
-        {
-          "excerpt": "4.3. Communication sur les risques et engagement communautaire (CREC) 4.3.1. Principales actions Nord-Kivu : Tenue d'un atelier de réflexion avec les autorités locales à Beni, recommandant notamment l",
-          "source": {
-            "candidate_id": "198-p08-b002-da0fc70883",
-            "date": "2026-11-28",
-            "page": 8,
             "report_number": 198,
             "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
           }
@@ -14074,14 +14140,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 177,
+      "candidate_passages": 178,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 92,
+      "distinct_reporting_sitreps": 93,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-07-16",
-      "last_report_date": "2026-11-30",
+      "last_report_date": "2026-12-05",
       "province_mention": "Tshopo",
       "recent_examples": [
+        {
+          "excerpt": "Haut-Uélé : Activités : Décontamination de 2 ESS (dans la ZS de Watsa) ; 1 ring ouvert sur 3 (33 %) et 0 ménage décontaminé sur 3. Cumul des PPLs infectés : 57. Ituri : 9/9 rings ouverts, 15/19 ménage",
+          "source": {
+            "candidate_id": "205-p07-b001-4d80115222",
+            "date": "2026-12-05",
+            "page": 7,
+            "report_number": 205,
+            "source_sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+          }
+        },
         {
           "excerpt": "5.3. Communication sur les risques et engagement communautaire (CREC) 5.3.1. Principales actions Nord-Kivu : 6 360 visites à domicile menées (touchant 228 398 personnes), 148 causeries éducatives (159",
           "source": {
@@ -14100,16 +14176,6 @@
             "page": 8,
             "report_number": 198,
             "source_sha256": "7a4173d728eef6ea93d100982b389be706a6a79ed9ca2c97ab5ccdf6674230a6"
-          }
-        },
-        {
-          "excerpt": "Le taux de suivi des contacts s’établit à 77,6 % dans les six provinces ayant des contacts en cours de suivi en baisse par rapport à la veille (79,2%) mais toujours inférieur au seuil de 95 %, avec le",
-          "source": {
-            "candidate_id": "197-p05-b012-1b0f11cb0d",
-            "date": "2026-11-27",
-            "page": 5,
-            "report_number": 197,
-            "source_sha256": "5533df59ab860386e42692f14a15cc94d5086c220b30dfeabb7ef418d3b0eb77"
           }
         }
       ],
@@ -17235,10 +17301,10 @@
       ]
     }
   ],
-  "generated_at": "2026-12-06T14:33:30.185042+00:00",
+  "generated_at": "2026-12-07T17:18:28.849368+00:00",
   "interpretation_limit": "Counts measure source text coverage and mention frequency, NOT outbreak event incidence, response effectiveness, or causal effects.",
   "methodology": "Lexical grouping by tags and mentioned province; repeated exact source-text hashes are not independent incidents.",
-  "reports_classified": 192,
+  "reports_classified": 193,
   "review_status": "REVIEW_REQUIRED",
   "schema_version": "bdbv-narrative-signals-v1"
 }

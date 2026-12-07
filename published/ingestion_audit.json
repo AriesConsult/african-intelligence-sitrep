@@ -1,12 +1,12 @@
 {
   "schema_version": "bdbv-ingestion-audit-v1",
-  "generated_at": "2026-12-06T14:33:30.416270+00:00",
+  "generated_at": "2026-12-07T17:18:29.184112+00:00",
   "assessment": "PARTIAL_VALIDATION",
   "collected": {
-    "registry_documents": 192,
-    "queue_documents_verified": 192,
-    "unique_report_numbers": 187,
-    "highest_report_number": 204,
+    "registry_documents": 193,
+    "queue_documents_verified": 193,
+    "unique_report_numbers": 188,
+    "highest_report_number": 205,
     "numbering_gaps_not_equivalent_to_missing_publications": [
       3,
       7,
@@ -28,9 +28,9 @@
     ]
   },
   "tables": {
-    "indexed_reports": 187,
+    "indexed_reports": 188,
     "validation_distribution": {
-      "0": 120,
+      "0": 121,
       "1": 33,
       "2": 21,
       "3": 9,
@@ -46,11 +46,11 @@
     },
     "rows_recovered": {
       "table_1": {
-        "records_with_rows": 99,
+        "records_with_rows": 100,
         "status_unavailable_from_index": true
       },
       "table_2": {
-        "records_with_rows": 97,
+        "records_with_rows": 98,
         "status_unavailable_from_index": true
       },
       "table_3": {
@@ -67,7 +67,7 @@
       }
     },
     "status_distribution": {
-      "PARTIAL_REVIEW_REQUIRED": 182,
+      "PARTIAL_REVIEW_REQUIRED": 183,
       "VALIDATED_WHERE_RECONCILED": 1,
       "REVISION_REQUIRES_REVIEW": 4
     }
@@ -98,18 +98,20 @@
   ],
   "narratives": {
     "status": "ALL_CATALOGUED_REPORTS_CLASSIFIED",
-    "reports_with_candidates": 192,
-    "candidate_blocks_for_review": 5154,
+    "reports_with_candidates": 193,
+    "candidate_blocks_for_review": 5168,
     "unclassified_report_numbers": [],
     "last_run_failures": [],
     "all_candidates_require_review": true
   },
   "original_pdf_archives": {
-    "status": "ALL_CATALOGUED_ORIGINALS_ARCHIVED",
+    "status": "PARTIAL",
     "archived_document_hashes": 192,
-    "latest_report_hashes": 187,
-    "remaining_latest_hashes": 0,
-    "unarchived_report_keys": [],
+    "latest_report_hashes": 188,
+    "remaining_latest_hashes": 1,
+    "unarchived_report_keys": [
+      "205:e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491"
+    ],
     "malformed_archive_index_keys": [],
     "release_count": 23,
     "note": "Immutable GitHub Release inventory; archive asset checksums are in embedded manifests."
