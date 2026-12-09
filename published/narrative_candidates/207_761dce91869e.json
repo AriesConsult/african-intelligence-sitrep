@@ -1,0 +1,397 @@
+{
+  "candidates": [
+    {
+      "block_index": 0,
+      "candidate_id": "207-p05-b000-cb21b49bae",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "activity_or_delivery",
+        "resource_constraint",
+        "service_disruption"
+      ],
+      "excerpt": "Réunions du SGI et réorganisation des piliers : tenue et participation aux réunions de coordination du Système de Gestion de l’Incident (SGI) et de la riposte MVE, accompagnées de réunions de réorganisation des piliers (notamment Laboratoire) en application des recommandations du SGI ; Coordination zonale et briefings multisectoriels : or…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 5,
+      "province_mentions": [],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "cb21b49bae53acb3ad8aa34f1d8d10a2a2107e15eebb4a669e006c4426178b1a",
+      "topic_tags": [
+        "contact_tracing",
+        "ipc_and_burials",
+        "laboratory",
+        "logistics_and_supplies",
+        "service_continuity",
+        "surveillance_and_alerts",
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 26,
+      "candidate_id": "207-p05-b026-b1ead0e4bf",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "En date du 7 décembre 2026, 4400 alertes ont été notifiées dans les sept provinces ayant transmis leurs données (Bas-Uélé, Nord-Ubangi, Ituri, Haut-Uélé, Nord-Kivu, Sud-Ubangi et Tshopo), dont 4262 alertes de personnes vivantes",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 5,
+      "province_mentions": [
+        "Bas-Uélé",
+        "Haut-Uélé",
+        "Ituri",
+        "Nord-Kivu",
+        "Nord-Ubangi",
+        "Sud-Ubangi",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "b1ead0e4bfbba99d9e7e285c72e2eb889b201935ef79f2f3b6ee6e6800b70ffe",
+      "topic_tags": [
+        "surveillance_and_alerts"
+      ]
+    },
+    {
+      "block_index": 0,
+      "candidate_id": "207-p06-b000-b5ff814b71",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "et 138 décès ; 4400 ont été vérifiées (100 %). Parmi elles, 499 (11,3%) ont été validées comme cas suspects et 3901 (88,7 %) invalidées. Sur les 499 cas suspects investigués, 262 ont été transférés vers les CT/CTE.",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 6,
+      "province_mentions": [],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "b5ff814b71a3740781da69fbea63933d6908cadeecd8a61078983eeb438fed0c",
+      "topic_tags": [
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 11,
+      "candidate_id": "207-p06-b011-1ab471f711",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "resource_constraint",
+        "security_incident",
+        "service_disruption"
+      ],
+      "excerpt": "Total 31 581 25 659 81,2% Le taux de suivi des contacts s’établit à 81,2 % dans les quatre provinces ayant des contacts en cours de suivi en hausse par rapport à la veille (75,0 %) mais toujours inférieur au seuil de 95 %, avec le taux le plus faible au Nord-Kivu (76,8 %). 2.1.2. Défi majeur Améliorer le suivi des contacts, dont le taux a…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 6,
+      "province_mentions": [
+        "Haut-Uélé",
+        "Ituri",
+        "Nord-Kivu",
+        "Sud-Kivu",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "1ab471f7112596247f6c8078c964b9936549b857f52dcad73daaf0c96614977b",
+      "topic_tags": [
+        "border_screening",
+        "community_engagement",
+        "contact_tracing",
+        "laboratory",
+        "security",
+        "surveillance_and_alerts",
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 12,
+      "candidate_id": "207-p06-b012-9d41aaec22",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "activity_or_delivery"
+      ],
+      "excerpt": "Bas-Uélé : 6 982 voyageurs enregistrés (complétude 81,8 % / 18/22 PoC), avec 98,7 % screenés, 99 % de lavage des mains, 84 % (ou 88,2 % au total) sensibilisés et 1 alerte notifiée au PoC Sukisa (invalidée après vérification) ; 4 PoC n'ont pas rapporté (Viadana 2, Mainika, Aéroport sans vol, Gare Dingila sans bus), tandis que des briefings…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 6,
+      "province_mentions": [
+        "Bas-Uélé"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "9d41aaec22d9d6047117646108962a6cf26ac55a4adb2d9a0b6c9434eb59fc97",
+      "topic_tags": [
+        "border_screening",
+        "logistics_and_supplies",
+        "surveillance_and_alerts"
+      ]
+    },
+    {
+      "block_index": 13,
+      "candidate_id": "207-p06-b013-5aa1f987fe",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "Nord-Ubangi : 46 voyageurs enregistrés avec 100 % de complétude (10/10), 100 % de screening, 100 % de lavage des mains, 100 % de sensibilisation et 0 alerte ; les activités se concentrent sur le rapportage, la supervision et la planification des briefings et rapports périodiques.",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 6,
+      "province_mentions": [
+        "Nord-Ubangi"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "5aa1f987fe236d579fb4bf51005c2c990e83e248e891eb21c9fe21730652ba7d",
+      "topic_tags": [
+        "border_screening",
+        "surveillance_and_alerts"
+      ]
+    },
+    {
+      "block_index": 0,
+      "candidate_id": "207-p07-b000-a8d22d9fdd",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "Sud-Ubangi : 3 802 voyageurs enregistrés (complétude 80 %, soit 4/5), avec 96 % screenés, 96 % de lavage des mains, 100 % sensibilisés et 0 alerte ; une descente des superviseurs nationaux a eu lieu au point de contrôle d'Akula pour briefer les agents sur les signes évocateurs de la MVE 17, avant une mission prévue à Zongo.",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 7,
+      "province_mentions": [
+        "Sud-Ubangi"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "a8d22d9fdd0506a302121c87b1e75ff969d6f6465bed69e52c914b8715144648",
+      "topic_tags": [
+        "border_screening",
+        "surveillance_and_alerts"
+      ]
+    },
+    {
+      "block_index": 1,
+      "candidate_id": "207-p07-b001-884e211adb",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "activity_or_delivery",
+        "resource_constraint"
+      ],
+      "excerpt": "2.2.2. Défi majeur Le pilier PoE/PoC est confronté à des retards ou absences de paiement des primes/salaires des prestataires, à l'insuffisance d'équipements, d'infrastructures normées (isolement, abris, eau, ambulances, communication) et d'appuis partenaires, ainsi qu'à des contraintes sécuritaires, de connectivité et de renforcement des…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 7,
+      "province_mentions": [
+        "Bas-Uélé",
+        "Haut-Uélé",
+        "Ituri",
+        "Nord-Kivu",
+        "Nord-Ubangi",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "884e211adb3bfca9a5662fc37191f0e01280ad055a4a368fbaa7309f1269e765",
+      "topic_tags": [
+        "border_screening",
+        "ipc_and_burials",
+        "laboratory",
+        "logistics_and_supplies",
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 2,
+      "candidate_id": "207-p07-b002-47b1be2621",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "activity_or_delivery"
+      ],
+      "excerpt": "Nord-Kivu : 87 alertes en report de la veille, 84 nouveaux décès notifiés, 69 EDS réalisés, 77 corps swabés (0 échec de prélèvement) et 99 reports au jour suivant ; répartition des décès : 18 dans la communauté (21,4 %), 56 dans les ESS (66,7 %) et 10 dans les CTE/CT (11,9 %); Ituri : 54 alertes EDS (dont 7 reports de la veille), 39 EDS r…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 7,
+      "province_mentions": [
+        "Haut-Uélé",
+        "Ituri",
+        "Nord-Kivu",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "47b1be2621e3c9e1f71098b71300f296452b1e0b654ddec8ba7657fb74a1d5f8",
+      "topic_tags": [
+        "ipc_and_burials",
+        "laboratory",
+        "surveillance_and_alerts",
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 0,
+      "candidate_id": "207-p08-b000-b32927d378",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "activity_or_delivery",
+        "resource_constraint",
+        "service_disruption"
+      ],
+      "excerpt": "Bas-Uélé : 3 alertes EDS signalées, 0 EDS réalisé et 0 corps swabé (2 à Buta, 1 à Poko). 2.4.2. Défi majeur PCI/EDS : Le pilier réalise l’ouverture des rings, la décontamination des ménages, lieux publics et structures sanitaires, l’évaluation des ESS, le briefing des prestataires et les enterrements dignes et sécurisés (EDS), mais se heu…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 8,
+      "province_mentions": [
+        "Bas-Uélé",
+        "Haut-Uélé",
+        "Ituri",
+        "Nord-Kivu",
+        "Nord-Ubangi",
+        "Sud-Ubangi",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "b32927d378f203a3aad4a72136482052e2e9616c14bcad5581ef3dcb6e2f02fc",
+      "topic_tags": [
+        "community_engagement",
+        "ipc_and_burials",
+        "logistics_and_supplies",
+        "service_continuity",
+        "surveillance_and_alerts",
+        "treatment_capacity",
+        "vaccination"
+      ]
+    },
+    {
+      "block_index": 0,
+      "candidate_id": "207-p09-b000-c0565afc7f",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "activity_or_delivery",
+        "resource_constraint",
+        "security_incident"
+      ],
+      "excerpt": "Bas-Uélé : activités de VAD, causeries, sensibilisation de masse et émissions radios (dont 67 000 personnes touchées par radio à Titule), mais faible complétude des rapports CREC des ZS (5/13); Nord-Ubangi : 164 ménages visités et 984 personnes vues lors des visites à domicile (VAD), 88 personnes touchées par 7 causeries éducatives, 420 é…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 9,
+      "province_mentions": [
+        "Bas-Uélé",
+        "Haut-Uélé",
+        "Ituri",
+        "Nord-Kivu",
+        "Nord-Ubangi",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "c0565afc7fed6bce61349048563bd2bb45e7d654a6fc1cc0f7fb4fb127c17705",
+      "topic_tags": [
+        "community_engagement",
+        "contact_tracing",
+        "ipc_and_burials",
+        "logistics_and_supplies",
+        "psychosocial_support",
+        "surveillance_and_alerts",
+        "treatment_capacity",
+        "vaccination"
+      ]
+    },
+    {
+      "block_index": 0,
+      "candidate_id": "207-p10-b000-faee0e9d8d",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "Affichage de messages et distribution de dépliants de sensibilisation sur le code de conduite et les mécanismes de signalement. 2.14.2. Défi majeur Le pilier mène des actions de sensibilisation communautaire sur la protection contre l’exploitation et les abus sexuels, mais reste marqué par une très faible couverture du rapportage des part…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 10,
+      "province_mentions": [],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "faee0e9d8d89f890566ed36b5a85ef84450886575f483462c85919d817a4b245",
+      "topic_tags": [
+        "community_engagement"
+      ]
+    },
+    {
+      "block_index": 6,
+      "candidate_id": "207-p10-b006-2279a6cc70",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "Les 32 décès confirmés, dont 15 communautaires et 17 intra-CTE, représentent une baisse de 38,5 % par rapport à la veille.",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 10,
+      "province_mentions": [],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "2279a6cc70e8b8a7f9293a04f342e7f741862c970899477da68fac3c0fdd6196",
+      "topic_tags": [
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 7,
+      "candidate_id": "207-p10-b007-a25f7bfabc",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "activity_or_delivery"
+      ],
+      "excerpt": "Entre le 17 et le 18 mai 2026, les autorités nationales, avec l'appui des partenaires, ont renforcé la riposte par la déclaration de l'urgence de santé publique de portée nationale puis continentale, accompagnée de la mobilisation des fonds.",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 10,
+      "province_mentions": [],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "a25f7bfabc283e35867afe9a50db326310ed8edaf300ce33f5e9e194d93be4dc",
+      "topic_tags": []
+    },
+    {
+      "block_index": 8,
+      "candidate_id": "207-p10-b008-d30b42b492",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "Le taux de suivi des contacts s’établit à 81,2 % (25 659 / 31 581), contre 75,0 % la veille. Il demeure inférieur au seuil de 95 %, particulièrement au NordKivu (76,8 %).",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 10,
+      "province_mentions": [],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "d30b42b492a37aebde812eede8cb612e8bc9193002315b33995d6b4f8e06f734",
+      "topic_tags": [
+        "contact_tracing"
+      ]
+    },
+    {
+      "block_index": 9,
+      "candidate_id": "207-p10-b009-91c3ebdb7c",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "La priorité demeure l’intensification des interventions dans les foyers actifs, l’amélioration du suivi des contacts et la réduction des décès communautaires.",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 10,
+      "province_mentions": [],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "91c3ebdb7cd736bb2bcc5e49318aced4456e16369c14f46b4b0bf676dcddc3bb",
+      "topic_tags": [
+        "contact_tracing"
+      ]
+    }
+  ],
+  "candidates_count": 16,
+  "date": "2026-12-07",
+  "event_type_counts": {
+    "activity_or_delivery": 7,
+    "resource_constraint": 5,
+    "security_incident": 2,
+    "service_disruption": 3
+  },
+  "interpretation_policy": "Lexical categories and place names are leads, not verified findings; original PDF required for context.",
+  "narrative_blocks_examined": 19,
+  "pages": 11,
+  "pymupdf_version": "1.28.2",
+  "report_number": 207,
+  "schema_version": "bdbv-sitrep-narratives-v1",
+  "source_sha256": "761dce91869eee402f3b5d7a0a0ffa16f5a1ce25c6949b39185b13fda27ab856",
+  "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N207_07-12-2026_VF.pdf",
+  "status": "CANDIDATE_EXTRACTION_REVIEW_REQUIRED",
+  "topics_counts": {
+    "border_screening": 5,
+    "community_engagement": 4,
+    "contact_tracing": 5,
+    "ipc_and_burials": 5,
+    "laboratory": 4,
+    "logistics_and_supplies": 5,
+    "psychosocial_support": 1,
+    "security": 1,
+    "service_continuity": 2,
+    "surveillance_and_alerts": 9,
+    "treatment_capacity": 8,
+    "vaccination": 2
+  }
+}
