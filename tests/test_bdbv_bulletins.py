@@ -1,6 +1,8 @@
 import csv,json
 from pathlib import Path
-from generate_bdbv_bulletins import build,aggregate,FROZEN
+import pytest
+from generate_bdbv_bulletins import (build,aggregate,FROZEN,weekly_national_ledger,
+                                    validate_weekly_national_ledger)
 
 def test_qualified_bulletin_excludes_restricted_and_does_not_infer_incidence(tmp_path):
     accepted=tmp_path/'accepted.csv'
@@ -27,10 +29,41 @@ def test_qualified_bulletin_excludes_restricted_and_does_not_infer_incidence(tmp
     assert contacts['days']['2026-05-18']['contacts_seen']['reported_sum']==7
     assert '2026-05-21' not in contacts['days']
     weekly=json.loads((public/'weekly_national_public.json').read_text())
-    assert 'not epi onset incidence' in weekly['note']
+    assert weekly['weeks'][0]['status']=='opening_totals'
+    assert weekly['weeks'][1]['changes']=={
+        'cases net cumulative change':56,'deaths net cumulative change':2,
+    }
     catalog=json.loads((public/'bulletins_public.json').read_text())
     assert catalog['publication_mode']=='automated_unreviewed_no_ai'
     assert len(catalog['bulletins'])==result['edition_counts']['daily']+result['edition_counts']['weekly']+result['edition_counts']['monthly']
+
+def test_weekly_ledger_keeps_mixed_source_changes_and_downward_revisions():
+    latest = 'new_inrb_unverified'
+    ledger = weekly_national_ledger({
+        '2026-11-01':{'cases':10532,'deaths':5126,'source':'historical_qualified'},
+        '2026-11-08':{'cases':10990,'deaths':5354,'source':latest},
+        '2026-11-14':{'cases':10980,'deaths':5354,'source':latest},
+        '2026-11-29':{'cases':12366,'deaths':6082,'source':latest},
+        '2026-12-06':{'cases':12840,'deaths':6384,'source':latest},
+        '2026-12-07':{'cases':12888,'deaths':6416,'source':latest},
+    }, '2026-12-10', 'test-pin')
+    validate_weekly_national_ledger(ledger)
+    rows=ledger['weeks']
+    assert [row['status'] for row in rows]==[
+        'opening_totals','reported_change','reported_change',
+        'missing_current_snapshot','missing_previous_snapshot','reported_change',
+    ]
+    assert rows[1]['baseline_source_date']=='2026-11-01'
+    assert rows[1]['source_commit']=='test-pin'
+    assert rows[1]['changes']=={'cases net cumulative change':458,'deaths net cumulative change':228}
+    assert rows[2]['source_date']=='2026-11-14'
+    assert rows[2]['changes']=={'cases net cumulative change':-10,'deaths net cumulative change':0}
+    assert rows[-1]['period_end']=='2026-12-06'
+    assert rows[-1]['changes']=={'cases net cumulative change':474,'deaths net cumulative change':302}
+    rows[-1]['changes']={}
+    with pytest.raises(ValueError,match='missing or inconsistent weekly change'):
+        validate_weekly_national_ledger(ledger)
+
 
 def test_zone_aggregation_is_not_a_followup_percentage():
     nat,contacts=aggregate([dict(day='2026-06-01',metric='contacts_seen',

@@ -14,6 +14,7 @@ NATIONAL={'national_cumulative_confirmed_cases':'cases','national_cumulative_con
 CONTACTS=['contacts_seen','new_contacts_listed','new_contacts_isolated','cumulative_contacts_traced','cumulative_contacts_isolated']
 ALLOWED={'A_PDF_VERBATIM_CONCORDANT','B_DUAL_TRANSCRIPTION_CONCORDANCE','C_PINNED_CURATED_INRB_ONLY'}
 SCANS={'2026-05-21','2026-05-22','2026-05-23'}
+WEEKLY_METRICS=('cases','deaths')
 
 def parse_date(s):
     try:
@@ -90,6 +91,96 @@ def completed_periods(dates,as_of):
     for frequency,start,end in periods(dates):
         if end<=as_of:
             yield frequency,start,end
+
+
+def weekly_end(day):
+    date = dt.date.fromisoformat(day)
+    return (date + dt.timedelta(days=6-date.weekday())).isoformat()
+
+
+def weekly_change_fields(current, previous):
+    return {
+        metric+' net cumulative change': (
+            current[metric]-previous[metric] if current and previous else None
+        )
+        for metric in WEEKLY_METRICS
+    }
+
+
+def weekly_national_ledger(national, as_of, inrb_commit):
+    """Compare the latest paired national report in consecutive calendar weeks."""
+    dates = sorted(national)
+    source_dates = {weekly_end(day): day for day in dates}
+    rows = []
+    for frequency, start, end in completed_periods(dates, as_of):
+        if frequency != 'weekly':
+            continue
+        day = source_dates.get(end)
+        current = national.get(day)
+        baseline = rows[-1] if rows else None
+        baseline_day = baseline['source_date'] if baseline else None
+        previous = national.get(baseline_day)
+        if current is None:
+            status = 'missing_current_snapshot'
+        elif baseline is None:
+            status = 'opening_totals'
+        elif previous is None:
+            status = 'missing_previous_snapshot'
+        else:
+            status = 'reported_change'
+        quality = current['source'] if current else None
+        rows.append({
+            'period_start': start, 'period_end': end, 'source_date': day,
+            'baseline_source_date': baseline_day, 'status': status,
+            'source_quality': quality,
+            'source_commit': FROZEN if quality == 'historical_qualified' else (inrb_commit if quality else None),
+            'cases': current['cases'] if current else None,
+            'deaths': current['deaths'] if current else None,
+            'changes': weekly_change_fields(current, previous),
+        })
+    return {
+        'schema_version': 'ai-bdbv-weekly-national-v1',
+        'weeks': rows,
+        'note': ('Net change between consecutive weeks’ reported cumulative totals. '
+                 'Negative changes record downward revisions. The first snapshot supplies opening totals. '
+                 'A gap indicates that one of the two reporting weeks lacks a paired national snapshot.'),
+    }
+
+
+def validate_weekly_national_ledger(ledger):
+    """Fail publication if a reporting week or a calculable change goes missing."""
+    rows = ledger['weeks']
+    if ledger['schema_version'] != 'ai-bdbv-weekly-national-v1' or not rows:
+        raise ValueError('Invalid or empty weekly national ledger')
+    previous = None
+    for row in rows:
+        start, end = row['period_start'], row['period_end']
+        day = row['source_date']
+        baseline_day = previous['source_date'] if previous else None
+        if (weekly_end(start) != end or
+            dt.date.fromisoformat(end)-dt.date.fromisoformat(start) != dt.timedelta(days=6) or
+            (previous and dt.date.fromisoformat(end)-dt.date.fromisoformat(previous['period_end']) != dt.timedelta(days=7))):
+            raise ValueError(f'{end}: weekly dates are inconsistent or a week is missing')
+        if row['baseline_source_date'] != baseline_day:
+            raise ValueError(f'{end}: inconsistent weekly baseline')
+        if day:
+            if (not start <= day <= end or
+                not all(type(row[m]) is int for m in WEEKLY_METRICS) or
+                not 0 <= row['deaths'] <= row['cases']):
+                raise ValueError(f'{end}: invalid national snapshot')
+            if not row['source_commit'] or row['source_quality'] not in ('historical_qualified','new_inrb_unverified'):
+                raise ValueError(f'{end}: missing national snapshot provenance')
+            expected_status = 'reported_change' if baseline_day else ('missing_previous_snapshot' if previous else 'opening_totals')
+        else:
+            if any(row[m] is not None for m in WEEKLY_METRICS):
+                raise ValueError(f'{end}: national totals lack a dated snapshot')
+            expected_status = 'missing_current_snapshot'
+        expected = weekly_change_fields(row if day else None, previous if baseline_day else None)
+        changes = row['changes']
+        if (row['status'] != expected_status or changes != expected or
+            any(value is not None and type(value) is not int for value in changes.values())):
+            raise ValueError(f'{end}: missing or inconsistent weekly change')
+        previous = row
 
 
 def load_table4(published):
@@ -467,10 +558,12 @@ def build(accepted,output,stage=None,published=None):
     if len(nat)<2:raise ValueError('Insufficient paired national source snapshots')
     dates=sorted(nat);output=Path(output)
     public=output/'bdvd2026';(public/'assets/data').mkdir(parents=True,exist_ok=True)
-    items=[];weekly=[];counts=Counter();daily_evidence=[]
+    items=[];counts=Counter();daily_evidence=[]
     # Publish only completed calendar reporting periods. A new observation in
     # November must not create a November 30 monthly edition on November 10.
     today_eat=dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).date().isoformat()
+    weekly=weekly_national_ledger(nat,today_eat,commit)
+    validate_weekly_national_ledger(weekly)
     for freq,start,end in completed_periods(dates,today_eat):
         covered=[d for d in dates if start<=d<=end]
         if not covered:continue
@@ -527,7 +620,6 @@ def build(accepted,output,stage=None,published=None):
         items.append({'status':'published','frequency':freq,'period_end':end,'period_start':start,'source_date':day,
               'title':title,'summary':'Deterministic INRB GitHub source digest; provisional cumulative reporting, not onset-date incidence.',
               'languages':langs,'automation':'rule_based_unreviewed'})
-        if freq=='weekly':weekly.append({'period_start':start,'period_end':end,'source_date':day,'cases':v['cases'],'deaths':v['deaths'],'changes':delta})
         counts[freq]+=1
     (output/'BULLETIN_ANALYTICAL_EVIDENCE.json').write_text(json.dumps({
         'schema_version':'ai-bdbv-analytical-evidence-v1',
@@ -535,8 +627,7 @@ def build(accepted,output,stage=None,published=None):
         'interpretation_status':'NOT_REVIEWED',
         'days':daily_evidence},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (public/'assets/data/bulletins_public.json').write_text(json.dumps({'schema_version':'ai-bdbv-published-bulletins-v1','publication_mode':'automated_unreviewed_no_ai','historical_git_commit':FROZEN,'new_git_commit':commit,'bulletins':items},ensure_ascii=False),encoding='utf-8')
-    (public/'assets/data/weekly_national_public.json').write_text(json.dumps({'schema_version':'ai-bdbv-weekly-national-v1','weeks':weekly,
-      'note':'Net cumulative differences, not epi onset incidence; revised or negative intervals suppressed.'},ensure_ascii=False),encoding='utf-8')
+    (public/'assets/data/weekly_national_public.json').write_text(json.dumps(weekly,ensure_ascii=False),encoding='utf-8')
     (public/'assets/data/contact_tracing_public.json').write_text(json.dumps({'schema_version':'ai-bdbv-contacts-v1','historical_git_commit':FROZEN,'new_git_commit':commit,'table4_report_count':len(table4),
       'days':contacts,'note':'Sums of reporting zones only; missing is not zero; no denominator-based follow-up rate calculated.'},ensure_ascii=False),encoding='utf-8')
     summary={'schema_version':'ai-bdbv-bulletin-build-v1','edition_counts':dict(counts),'earliest':dates[0],'latest':dates[-1],
