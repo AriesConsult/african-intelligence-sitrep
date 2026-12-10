@@ -1,0 +1,47 @@
+name: BDBV bulletin forecast inputs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/bdbv-bulletin-forecast-inputs.yml'
+      - 'scripts/bdbv_bulletins/**'
+  schedule:
+    - cron: '40 5,13 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: bdbv-bulletin-forecast-inputs
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Summarize the selected Hub round
+        run: python scripts/bdbv_bulletins/refresh_forecast_snapshot.py snapshots
+      - name: Preserve an immutable round in the evidence branch
+        shell: bash
+        run: |
+          shopt -s nullglob
+          snapshots=(snapshots/*.json)
+          if (( ${#snapshots[@]} == 0 )); then exit 0; fi
+          branch=bulletin-forecast-evidence
+          if ! gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/$branch" --silent; then
+            gh api "repos/$GITHUB_REPOSITORY/git/refs" -f "ref=refs/heads/$branch" -f "sha=$GITHUB_SHA" --silent
+          fi
+          for file in "${snapshots[@]}"; do
+            name="${file##*/}"
+            if gh api "repos/$GITHUB_REPOSITORY/contents/$name?ref=$branch" --silent; then
+              continue
+            fi
+            gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/$name" \
+              -f "message=Archive BDBV forecast evidence for ${name%.json}" \
+              -f "branch=$branch" -f "content=$(base64 -w0 "$file")" --silent
+          done
