@@ -1,4 +1,4 @@
-name: BDBV national forecasts
+name: BDBV national and geographic forecasts
 
 on:
   workflow_dispatch:
@@ -7,6 +7,10 @@ on:
     paths:
       - '.github/workflows/bdbv-national-forecasts.yml'
       - 'scripts/bdbv_forecasts/**'
+  workflow_run:
+    workflows: [African Intelligence BDBV SitRep ingest and publication]
+    branches: [main]
+    types: [completed]
   schedule:
     - cron: '45 7 * * *'
 
@@ -19,6 +23,7 @@ concurrency:
 
 jobs:
   forecasts:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
@@ -28,41 +33,24 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Fetch and pin national inputs
+      - name: Pin and validate reporting inputs
         run: |
           source_repo=INRB-UMIE/BDBV2026-Data
           source_sha="$(git ls-remote "https://github.com/$source_repo.git" refs/heads/main | cut -f1)"
           [[ "$source_sha" =~ ^[a-f0-9]{40}$ ]]
-          mkdir -p forecasts
+          mkdir -p forecasts/inputs
+          source_root="https://raw.githubusercontent.com/$source_repo/$source_sha"
           for metric in cases deaths; do
-            file="insp_sitrep__national_cumulative_confirmed_${metric}__daily.csv"
-            curl --fail --silent --show-error --location --retry 4 --retry-all-errors --max-time 90 \
-              "https://raw.githubusercontent.com/$source_repo/$source_sha/data/insp_sitrep/processed/$file" \
-              --output "forecasts/$file"
+            for prefix in national_ ""; do
+              file="insp_sitrep__${prefix}cumulative_confirmed_${metric}__daily.csv"
+              curl --fail --silent --show-error --location --retry 4 --retry-all-errors --max-time 90 \
+                "$source_root/data/insp_sitrep/processed/$file" --output "forecasts/inputs/$file"
+            done
           done
-          python3 scripts/bdbv_forecasts/load_national.py forecasts forecasts/national.json
-          node scripts/bdbv_forecasts/calculate.mjs forecasts/national.json forecasts/latest.json "$source_sha"
-      - name: Archive and publish the latest complete round
-        run: |
-          if [[ ! -s forecasts/latest.json ]]; then exit 0; fi
-          branch=observatory-forecast-data
-          repo="$GITHUB_REPOSITORY"
-          if ! gh api "repos/$repo/git/ref/heads/$branch" --silent; then
-            gh api "repos/$repo/git/refs" -f "ref=refs/heads/$branch" -f "sha=$GITHUB_SHA" --silent
-          fi
-          cutoff="$(jq -er '.reference_date' forecasts/latest.json)"
-          [[ "$cutoff" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]
-          path="forecast_rounds/$cutoff.json"
-          if ! gh api "repos/$repo/contents/$path?ref=$branch" --jq '.content' > forecasts/archive.b64; then
-            base64 -w0 forecasts/latest.json > forecasts/archive.b64
-            gh api --method PUT "repos/$repo/contents/$path" -f "branch=$branch" \
-              -f "message=Archive national forecasts for $cutoff" -F "content=@forecasts/archive.b64" --silent
-          fi
-          current="$(gh api "repos/$repo/contents/forecast_rounds/latest.json?ref=$branch" 2>/dev/null || true)"
-          current_sha="$(jq -r '.sha // ""' <<< "$current")"
-          current_cutoff="$(jq -r '.content // ""' <<< "$current" | base64 --decode | jq -r '.reference_date // ""')"
-          if [[ "$current_cutoff" > "$cutoff" || "$current_cutoff" == "$cutoff" ]]; then exit 0; fi
-          tr -d '\n\r' < forecasts/archive.b64 > forecasts/contents.b64
-          args=(-f "branch=$branch" -f "message=Publish national forecasts for $cutoff" -F "content=@forecasts/contents.b64")
-          if [[ -n "$current_sha" ]]; then args+=(-f "sha=$current_sha"); fi
-          gh api --method PUT "repos/$repo/contents/forecast_rounds/latest.json" "${args[@]}" --silent
+          curl --fail --silent --show-error --location --retry 4 --retry-all-errors --max-time 90 \
+            "$source_root/build/drc_health_zones.geojson" --output forecasts/inputs/drc_health_zones.geojson
+          python3 scripts/bdbv_forecasts/load_national.py forecasts/inputs forecasts/national_input.json
+          python3 scripts/bdbv_forecasts/load_geography.py forecasts/inputs published forecasts/national_input.json forecasts/geo_input.json
+          node scripts/bdbv_forecasts/calculate.mjs forecasts/national_input.json forecasts/geo_input.json forecasts/release "$source_sha" "$(git rev-parse HEAD)"
+      - name: Archive forecast tables and publish the latest round
+        run: bash scripts/bdbv_forecasts/publish.sh forecasts/release
