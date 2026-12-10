@@ -1,5 +1,5 @@
 {
-  "candidate_blocks_checked": 5213,
+  "candidate_blocks_checked": 5230,
   "daily_topic_mentions": [
     {
       "candidate_blocks": 3,
@@ -12936,212 +12936,284 @@
       "date": "2026-12-08",
       "mentioning_reports": 1,
       "topic": "vaccination"
+    },
+    {
+      "candidate_blocks": 3,
+      "date": "2026-12-09",
+      "mentioning_reports": 1,
+      "topic": "border_screening"
+    },
+    {
+      "candidate_blocks": 3,
+      "date": "2026-12-09",
+      "mentioning_reports": 1,
+      "topic": "community_engagement"
+    },
+    {
+      "candidate_blocks": 6,
+      "date": "2026-12-09",
+      "mentioning_reports": 1,
+      "topic": "contact_tracing"
+    },
+    {
+      "candidate_blocks": 5,
+      "date": "2026-12-09",
+      "mentioning_reports": 1,
+      "topic": "ipc_and_burials"
+    },
+    {
+      "candidate_blocks": 3,
+      "date": "2026-12-09",
+      "mentioning_reports": 1,
+      "topic": "laboratory"
+    },
+    {
+      "candidate_blocks": 3,
+      "date": "2026-12-09",
+      "mentioning_reports": 1,
+      "topic": "logistics_and_supplies"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-12-09",
+      "mentioning_reports": 1,
+      "topic": "psychosocial_support"
+    },
+    {
+      "candidate_blocks": 4,
+      "date": "2026-12-09",
+      "mentioning_reports": 1,
+      "topic": "service_continuity"
+    },
+    {
+      "candidate_blocks": 10,
+      "date": "2026-12-09",
+      "mentioning_reports": 1,
+      "topic": "surveillance_and_alerts"
+    },
+    {
+      "candidate_blocks": 8,
+      "date": "2026-12-09",
+      "mentioning_reports": 1,
+      "topic": "treatment_capacity"
+    },
+    {
+      "candidate_blocks": 1,
+      "date": "2026-12-09",
+      "mentioning_reports": 1,
+      "topic": "unclassified"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-12-09",
+      "mentioning_reports": 1,
+      "topic": "vaccination"
     }
   ],
   "event_type_province_clusters": [
     {
-      "candidate_passages": 370,
+      "candidate_passages": 375,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 105,
+      "distinct_reporting_sitreps": 106,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-07-26",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
         {
-          "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
+          "excerpt": "L’activation incomplète des points, la faible complétude des rapports dans certaines provinces (comme au Haut-Uélé avec 4/17 rapports, soit 23,5 %, en raison de la connectivité et de la mobilité) et l",
           "source": {
-            "candidate_id": "208-p07-b000-1e843f6620",
-            "date": "2026-12-08",
+            "candidate_id": "209-p06-b005-37bd46be79",
+            "date": "2026-12-09",
+            "page": 6,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
+          "excerpt": "2.4. Prévention et Contrôle des Infections (PCI) 2.4.1. Principales actions Nord-Kivu : 37/49 rings ouverts (75,5 %), 21/29 ESS décontaminés (72,4 %), 24/49 ménages décontaminés (49,0 %), 5/24 ménages",
+          "source": {
+            "candidate_id": "209-p07-b000-67ad687d0d",
+            "date": "2026-12-09",
             "page": 7,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         },
         {
-          "excerpt": "Nord-Kivu :62 alertes reçues, 69 EDS réalisées, 2 corps swabés (8 échecs de prélèvement), 89 reports et 2 corps non swabés et non sécurisés à Musienene; Ituri : 84 alertes EDS (dont 8 reports de la ve",
+          "excerpt": "Nord-Kivu : 72 reports de la veille, 92 alertes reçues, 87 EDS réalisées, 83 corps swabés (0 échec), 76 reports au jour suivant. Ituri : 108 alertes (dont 13 reports de la veille), 62/108 EDS réalisée",
           "source": {
-            "candidate_id": "208-p08-b001-2081e6c740",
-            "date": "2026-12-08",
-            "page": 8,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle. 2.5.2. Défi majeur Le pilier doit maintenir une prise en charge clinique ",
-          "source": {
-            "candidate_id": "208-p09-b000-a5c6e71daa",
-            "date": "2026-12-08",
-            "page": 9,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "candidate_id": "209-p07-b001-c63f1a14ac",
+            "date": "2026-12-09",
+            "page": 7,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 395,
+      "candidate_passages": 400,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 122,
+      "distinct_reporting_sitreps": 123,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-06-30",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
-          "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
+          "excerpt": "L’activation incomplète des points, la faible complétude des rapports dans certaines provinces (comme au Haut-Uélé avec 4/17 rapports, soit 23,5 %, en raison de la connectivité et de la mobilité) et l",
           "source": {
-            "candidate_id": "208-p07-b000-1e843f6620",
-            "date": "2026-12-08",
+            "candidate_id": "209-p06-b005-37bd46be79",
+            "date": "2026-12-09",
+            "page": 6,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
+          "excerpt": "2.4. Prévention et Contrôle des Infections (PCI) 2.4.1. Principales actions Nord-Kivu : 37/49 rings ouverts (75,5 %), 21/29 ESS décontaminés (72,4 %), 24/49 ménages décontaminés (49,0 %), 5/24 ménages",
+          "source": {
+            "candidate_id": "209-p07-b000-67ad687d0d",
+            "date": "2026-12-09",
             "page": 7,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         },
         {
-          "excerpt": "Nord-Kivu :62 alertes reçues, 69 EDS réalisées, 2 corps swabés (8 échecs de prélèvement), 89 reports et 2 corps non swabés et non sécurisés à Musienene; Ituri : 84 alertes EDS (dont 8 reports de la ve",
+          "excerpt": "Nord-Kivu : 72 reports de la veille, 92 alertes reçues, 87 EDS réalisées, 83 corps swabés (0 échec), 76 reports au jour suivant. Ituri : 108 alertes (dont 13 reports de la veille), 62/108 EDS réalisée",
           "source": {
-            "candidate_id": "208-p08-b001-2081e6c740",
-            "date": "2026-12-08",
-            "page": 8,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle. 2.5.2. Défi majeur Le pilier doit maintenir une prise en charge clinique ",
-          "source": {
-            "candidate_id": "208-p09-b000-a5c6e71daa",
-            "date": "2026-12-08",
-            "page": 9,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "candidate_id": "209-p07-b001-c63f1a14ac",
+            "date": "2026-12-09",
+            "page": 7,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 643,
+      "candidate_passages": 648,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 181,
+      "distinct_reporting_sitreps": 182,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-05-19",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Ituri",
       "recent_examples": [
         {
-          "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
+          "excerpt": "L’activation incomplète des points, la faible complétude des rapports dans certaines provinces (comme au Haut-Uélé avec 4/17 rapports, soit 23,5 %, en raison de la connectivité et de la mobilité) et l",
           "source": {
-            "candidate_id": "208-p07-b000-1e843f6620",
-            "date": "2026-12-08",
+            "candidate_id": "209-p06-b005-37bd46be79",
+            "date": "2026-12-09",
+            "page": 6,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
+          "excerpt": "2.4. Prévention et Contrôle des Infections (PCI) 2.4.1. Principales actions Nord-Kivu : 37/49 rings ouverts (75,5 %), 21/29 ESS décontaminés (72,4 %), 24/49 ménages décontaminés (49,0 %), 5/24 ménages",
+          "source": {
+            "candidate_id": "209-p07-b000-67ad687d0d",
+            "date": "2026-12-09",
             "page": 7,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         },
         {
-          "excerpt": "Nord-Kivu :62 alertes reçues, 69 EDS réalisées, 2 corps swabés (8 échecs de prélèvement), 89 reports et 2 corps non swabés et non sécurisés à Musienene; Ituri : 84 alertes EDS (dont 8 reports de la ve",
+          "excerpt": "Nord-Kivu : 72 reports de la veille, 92 alertes reçues, 87 EDS réalisées, 83 corps swabés (0 échec), 76 reports au jour suivant. Ituri : 108 alertes (dont 13 reports de la veille), 62/108 EDS réalisée",
           "source": {
-            "candidate_id": "208-p08-b001-2081e6c740",
-            "date": "2026-12-08",
-            "page": 8,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle. 2.5.2. Défi majeur Le pilier doit maintenir une prise en charge clinique ",
-          "source": {
-            "candidate_id": "208-p09-b000-a5c6e71daa",
-            "date": "2026-12-08",
-            "page": 9,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "candidate_id": "209-p07-b001-c63f1a14ac",
+            "date": "2026-12-09",
+            "page": 7,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 631,
+      "candidate_passages": 636,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 171,
+      "distinct_reporting_sitreps": 172,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-05-27",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Nord-Kivu",
       "recent_examples": [
         {
-          "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
+          "excerpt": "L’activation incomplète des points, la faible complétude des rapports dans certaines provinces (comme au Haut-Uélé avec 4/17 rapports, soit 23,5 %, en raison de la connectivité et de la mobilité) et l",
           "source": {
-            "candidate_id": "208-p07-b000-1e843f6620",
-            "date": "2026-12-08",
+            "candidate_id": "209-p06-b005-37bd46be79",
+            "date": "2026-12-09",
+            "page": 6,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
+          "excerpt": "2.4. Prévention et Contrôle des Infections (PCI) 2.4.1. Principales actions Nord-Kivu : 37/49 rings ouverts (75,5 %), 21/29 ESS décontaminés (72,4 %), 24/49 ménages décontaminés (49,0 %), 5/24 ménages",
+          "source": {
+            "candidate_id": "209-p07-b000-67ad687d0d",
+            "date": "2026-12-09",
             "page": 7,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         },
         {
-          "excerpt": "Nord-Kivu :62 alertes reçues, 69 EDS réalisées, 2 corps swabés (8 échecs de prélèvement), 89 reports et 2 corps non swabés et non sécurisés à Musienene; Ituri : 84 alertes EDS (dont 8 reports de la ve",
+          "excerpt": "Nord-Kivu : 72 reports de la veille, 92 alertes reçues, 87 EDS réalisées, 83 corps swabés (0 échec), 76 reports au jour suivant. Ituri : 108 alertes (dont 13 reports de la veille), 62/108 EDS réalisée",
           "source": {
-            "candidate_id": "208-p08-b001-2081e6c740",
-            "date": "2026-12-08",
-            "page": 8,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle. 2.5.2. Défi majeur Le pilier doit maintenir une prise en charge clinique ",
-          "source": {
-            "candidate_id": "208-p09-b000-a5c6e71daa",
-            "date": "2026-12-08",
-            "page": 9,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "candidate_id": "209-p07-b001-c63f1a14ac",
+            "date": "2026-12-09",
+            "page": 7,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 109,
+      "candidate_passages": 111,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 35,
+      "distinct_reporting_sitreps": 36,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-10-19",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Nord-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "2.4. Prévention et Contrôle des Infections (PCI) 2.4.1. Principales actions Nord-Kivu : 37/49 rings ouverts (75,5 %), 21/29 ESS décontaminés (72,4 %), 24/49 ménages décontaminés (49,0 %), 5/24 ménages",
+          "source": {
+            "candidate_id": "209-p07-b000-67ad687d0d",
+            "date": "2026-12-09",
+            "page": 7,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
+          "excerpt": "Haut-Uélé : taux global d'occupation des lits de 12 % (7 % suspects, 16 % confirmés) ; 21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 ",
+          "source": {
+            "candidate_id": "209-p08-b000-0b86c60924",
+            "date": "2026-12-09",
+            "page": 8,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
         {
           "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
           "source": {
             "candidate_id": "208-p07-b000-1e843f6620",
             "date": "2026-12-08",
             "page": 7,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "Nord-Kivu :62 alertes reçues, 69 EDS réalisées, 2 corps swabés (8 échecs de prélèvement), 89 reports et 2 corps non swabés et non sécurisés à Musienene; Ituri : 84 alertes EDS (dont 8 reports de la ve",
-          "source": {
-            "candidate_id": "208-p08-b001-2081e6c740",
-            "date": "2026-12-08",
-            "page": 8,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle. 2.5.2. Défi majeur Le pilier doit maintenir une prise en charge clinique ",
-          "source": {
-            "candidate_id": "208-p09-b000-a5c6e71daa",
-            "date": "2026-12-08",
-            "page": 9,
             "report_number": 208,
             "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
           }
@@ -13192,15 +13264,35 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 86,
+      "candidate_passages": 88,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 43,
+      "distinct_reporting_sitreps": 44,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-09-11",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Sud-Ubangi",
       "recent_examples": [
         {
+          "excerpt": "2.4. Prévention et Contrôle des Infections (PCI) 2.4.1. Principales actions Nord-Kivu : 37/49 rings ouverts (75,5 %), 21/29 ESS décontaminés (72,4 %), 24/49 ménages décontaminés (49,0 %), 5/24 ménages",
+          "source": {
+            "candidate_id": "209-p07-b000-67ad687d0d",
+            "date": "2026-12-09",
+            "page": 7,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
+          "excerpt": "Haut-Uélé : taux global d'occupation des lits de 12 % (7 % suspects, 16 % confirmés) ; 21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 ",
+          "source": {
+            "candidate_id": "209-p08-b000-0b86c60924",
+            "date": "2026-12-09",
+            "page": 8,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
           "excerpt": "1. COORDINATION 1.1. Principales Actions À travers les présentations du Système de Gestion d'Incident (SGI) de la 17e épidémie de MVE, les activités de coordination se traduisent principalement par la",
           "source": {
             "candidate_id": "208-p04-b010-69101876f8",
@@ -13209,81 +13301,71 @@
             "report_number": 208,
             "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
           }
-        },
-        {
-          "excerpt": "(notamment à Yakoma avec NSAE, OFIDA et LIMASA, et 2 pirogues identifiées dans l'appui CREC), avec 0 suspect identifié et 0 corps sans vie intercepté sur la période rapportée. Sud-Ubangi : Accompagnem",
-          "source": {
-            "candidate_id": "208-p06-b003-c8b0caa4cd",
-            "date": "2026-12-08",
-            "page": 6,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
-          "source": {
-            "candidate_id": "208-p07-b000-1e843f6620",
-            "date": "2026-12-08",
-            "page": 7,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 483,
+      "candidate_passages": 488,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 135,
+      "distinct_reporting_sitreps": 136,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-06-30",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Tshopo",
       "recent_examples": [
         {
-          "excerpt": "1. COORDINATION 1.1. Principales Actions À travers les présentations du Système de Gestion d'Incident (SGI) de la 17e épidémie de MVE, les activités de coordination se traduisent principalement par la",
+          "excerpt": "L’activation incomplète des points, la faible complétude des rapports dans certaines provinces (comme au Haut-Uélé avec 4/17 rapports, soit 23,5 %, en raison de la connectivité et de la mobilité) et l",
           "source": {
-            "candidate_id": "208-p04-b010-69101876f8",
-            "date": "2026-12-08",
-            "page": 4,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "candidate_id": "209-p06-b005-37bd46be79",
+            "date": "2026-12-09",
+            "page": 6,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         },
         {
-          "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
+          "excerpt": "2.4. Prévention et Contrôle des Infections (PCI) 2.4.1. Principales actions Nord-Kivu : 37/49 rings ouverts (75,5 %), 21/29 ESS décontaminés (72,4 %), 24/49 ménages décontaminés (49,0 %), 5/24 ménages",
           "source": {
-            "candidate_id": "208-p07-b000-1e843f6620",
-            "date": "2026-12-08",
+            "candidate_id": "209-p07-b000-67ad687d0d",
+            "date": "2026-12-09",
             "page": 7,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         },
         {
-          "excerpt": "Nord-Kivu :62 alertes reçues, 69 EDS réalisées, 2 corps swabés (8 échecs de prélèvement), 89 reports et 2 corps non swabés et non sécurisés à Musienene; Ituri : 84 alertes EDS (dont 8 reports de la ve",
+          "excerpt": "Nord-Kivu : 72 reports de la veille, 92 alertes reçues, 87 EDS réalisées, 83 corps swabés (0 échec), 76 reports au jour suivant. Ituri : 108 alertes (dont 13 reports de la veille), 62/108 EDS réalisée",
           "source": {
-            "candidate_id": "208-p08-b001-2081e6c740",
-            "date": "2026-12-08",
-            "page": 8,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "candidate_id": "209-p07-b001-c63f1a14ac",
+            "date": "2026-12-09",
+            "page": 7,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 358,
+      "candidate_passages": 359,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 167,
+      "distinct_reporting_sitreps": 168,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-05-14",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "geography_not_explicit",
       "recent_examples": [
+        {
+          "excerpt": "Entre le 17 et le 18 mai 2026, les autorités nationales, avec l'appui des partenaires, ont renforcé la riposte par la déclaration de l'urgence de santé publique de portée nationale puis continentale, ",
+          "source": {
+            "candidate_id": "209-p10-b006-a25f7bfabc",
+            "date": "2026-12-09",
+            "page": 10,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
         {
           "excerpt": "Entre le 17 et le 18 mai 2026, les autorités nationales, avec l'appui des partenaires, ont renforcé la riposte par la déclaration de l'urgence de santé publique de portée nationale puis continentale, ",
           "source": {
@@ -13303,197 +13385,197 @@
             "report_number": 207,
             "source_sha256": "761dce91869eee402f3b5d7a0a0ffa16f5a1ce25c6949b39185b13fda27ab856"
           }
-        },
-        {
-          "excerpt": "Entre le 17 et le 18 mai 2026, les autorités nationales, avec l'appui des partenaires, ont renforcé la riposte par la déclaration de l'urgence de santé publique de portée nationale puis continentale, ",
-          "source": {
-            "candidate_id": "207-p10-b007-a25f7bfabc",
-            "date": "2026-12-07",
-            "page": 10,
-            "report_number": 207,
-            "source_sha256": "761dce91869eee402f3b5d7a0a0ffa16f5a1ce25c6949b39185b13fda27ab856"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 294,
+      "candidate_passages": 298,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 102,
+      "distinct_reporting_sitreps": 103,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-08-12",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
         {
-          "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
+          "excerpt": "1. COORDINATION 1.1. Principales Actions Dans les présentations jointes du 09 décembre 2026 pour la 17e épidémie de MVE, la coordination s'articule autour de la tenue et de la participation aux réunio",
           "source": {
-            "candidate_id": "208-p07-b000-1e843f6620",
-            "date": "2026-12-08",
+            "candidate_id": "209-p04-b009-d5ed10386d",
+            "date": "2026-12-09",
+            "page": 4,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
+          "excerpt": "Nord-Kivu : 72 reports de la veille, 92 alertes reçues, 87 EDS réalisées, 83 corps swabés (0 échec), 76 reports au jour suivant. Ituri : 108 alertes (dont 13 reports de la veille), 62/108 EDS réalisée",
+          "source": {
+            "candidate_id": "209-p07-b001-c63f1a14ac",
+            "date": "2026-12-09",
             "page": 7,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         },
         {
-          "excerpt": "Nord-Kivu :62 alertes reçues, 69 EDS réalisées, 2 corps swabés (8 échecs de prélèvement), 89 reports et 2 corps non swabés et non sécurisés à Musienene; Ituri : 84 alertes EDS (dont 8 reports de la ve",
+          "excerpt": "Haut-Uélé : taux global d'occupation des lits de 12 % (7 % suspects, 16 % confirmés) ; 21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 ",
           "source": {
-            "candidate_id": "208-p08-b001-2081e6c740",
-            "date": "2026-12-08",
+            "candidate_id": "209-p08-b000-0b86c60924",
+            "date": "2026-12-09",
             "page": 8,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle. 2.5.2. Défi majeur Le pilier doit maintenir une prise en charge clinique ",
-          "source": {
-            "candidate_id": "208-p09-b000-a5c6e71daa",
-            "date": "2026-12-08",
-            "page": 9,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 332,
+      "candidate_passages": 335,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 119,
+      "distinct_reporting_sitreps": 120,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-07-02",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
-          "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
+          "excerpt": "Nord-Kivu : 72 reports de la veille, 92 alertes reçues, 87 EDS réalisées, 83 corps swabés (0 échec), 76 reports au jour suivant. Ituri : 108 alertes (dont 13 reports de la veille), 62/108 EDS réalisée",
           "source": {
-            "candidate_id": "208-p07-b000-1e843f6620",
-            "date": "2026-12-08",
+            "candidate_id": "209-p07-b001-c63f1a14ac",
+            "date": "2026-12-09",
             "page": 7,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         },
         {
-          "excerpt": "Nord-Kivu :62 alertes reçues, 69 EDS réalisées, 2 corps swabés (8 échecs de prélèvement), 89 reports et 2 corps non swabés et non sécurisés à Musienene; Ituri : 84 alertes EDS (dont 8 reports de la ve",
+          "excerpt": "Haut-Uélé : taux global d'occupation des lits de 12 % (7 % suspects, 16 % confirmés) ; 21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 ",
           "source": {
-            "candidate_id": "208-p08-b001-2081e6c740",
-            "date": "2026-12-08",
+            "candidate_id": "209-p08-b000-0b86c60924",
+            "date": "2026-12-09",
             "page": 8,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         },
         {
-          "excerpt": "confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle. 2.5.2. Défi majeur Le pilier doit maintenir une prise en charge clinique ",
+          "excerpt": "Tshopo : causeries éducatives (6 causeries, 694 personnes touchées), VAD (1 VAD, 135 personnes touchées), sensibilisation (160 sensibilisations, 758 personnes touchées), 7 incidents communautaires rés",
           "source": {
-            "candidate_id": "208-p09-b000-a5c6e71daa",
-            "date": "2026-12-08",
+            "candidate_id": "209-p09-b000-a9f26be92b",
+            "date": "2026-12-09",
             "page": 9,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 496,
+      "candidate_passages": 499,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 152,
+      "distinct_reporting_sitreps": 153,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-05-24",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Ituri",
       "recent_examples": [
         {
-          "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
+          "excerpt": "Nord-Kivu : 72 reports de la veille, 92 alertes reçues, 87 EDS réalisées, 83 corps swabés (0 échec), 76 reports au jour suivant. Ituri : 108 alertes (dont 13 reports de la veille), 62/108 EDS réalisée",
           "source": {
-            "candidate_id": "208-p07-b000-1e843f6620",
-            "date": "2026-12-08",
+            "candidate_id": "209-p07-b001-c63f1a14ac",
+            "date": "2026-12-09",
             "page": 7,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         },
         {
-          "excerpt": "Nord-Kivu :62 alertes reçues, 69 EDS réalisées, 2 corps swabés (8 échecs de prélèvement), 89 reports et 2 corps non swabés et non sécurisés à Musienene; Ituri : 84 alertes EDS (dont 8 reports de la ve",
+          "excerpt": "Haut-Uélé : taux global d'occupation des lits de 12 % (7 % suspects, 16 % confirmés) ; 21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 ",
           "source": {
-            "candidate_id": "208-p08-b001-2081e6c740",
-            "date": "2026-12-08",
+            "candidate_id": "209-p08-b000-0b86c60924",
+            "date": "2026-12-09",
             "page": 8,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         },
         {
-          "excerpt": "confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle. 2.5.2. Défi majeur Le pilier doit maintenir une prise en charge clinique ",
+          "excerpt": "Tshopo : causeries éducatives (6 causeries, 694 personnes touchées), VAD (1 VAD, 135 personnes touchées), sensibilisation (160 sensibilisations, 758 personnes touchées), 7 incidents communautaires rés",
           "source": {
-            "candidate_id": "208-p09-b000-a5c6e71daa",
-            "date": "2026-12-08",
+            "candidate_id": "209-p09-b000-a9f26be92b",
+            "date": "2026-12-09",
             "page": 9,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 431,
+      "candidate_passages": 434,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 156,
+      "distinct_reporting_sitreps": 157,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-05-20",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Nord-Kivu",
       "recent_examples": [
         {
-          "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
+          "excerpt": "Nord-Kivu : 72 reports de la veille, 92 alertes reçues, 87 EDS réalisées, 83 corps swabés (0 échec), 76 reports au jour suivant. Ituri : 108 alertes (dont 13 reports de la veille), 62/108 EDS réalisée",
           "source": {
-            "candidate_id": "208-p07-b000-1e843f6620",
-            "date": "2026-12-08",
+            "candidate_id": "209-p07-b001-c63f1a14ac",
+            "date": "2026-12-09",
             "page": 7,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         },
         {
-          "excerpt": "Nord-Kivu :62 alertes reçues, 69 EDS réalisées, 2 corps swabés (8 échecs de prélèvement), 89 reports et 2 corps non swabés et non sécurisés à Musienene; Ituri : 84 alertes EDS (dont 8 reports de la ve",
+          "excerpt": "Haut-Uélé : taux global d'occupation des lits de 12 % (7 % suspects, 16 % confirmés) ; 21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 ",
           "source": {
-            "candidate_id": "208-p08-b001-2081e6c740",
-            "date": "2026-12-08",
+            "candidate_id": "209-p08-b000-0b86c60924",
+            "date": "2026-12-09",
             "page": 8,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         },
         {
-          "excerpt": "confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle. 2.5.2. Défi majeur Le pilier doit maintenir une prise en charge clinique ",
+          "excerpt": "Tshopo : causeries éducatives (6 causeries, 694 personnes touchées), VAD (1 VAD, 135 personnes touchées), sensibilisation (160 sensibilisations, 758 personnes touchées), 7 incidents communautaires rés",
           "source": {
-            "candidate_id": "208-p09-b000-a5c6e71daa",
-            "date": "2026-12-08",
+            "candidate_id": "209-p09-b000-a9f26be92b",
+            "date": "2026-12-09",
             "page": 9,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 63,
+      "candidate_passages": 64,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 26,
+      "distinct_reporting_sitreps": 27,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-10-19",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Nord-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "Haut-Uélé : taux global d'occupation des lits de 12 % (7 % suspects, 16 % confirmés) ; 21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 ",
+          "source": {
+            "candidate_id": "209-p08-b000-0b86c60924",
+            "date": "2026-12-09",
+            "page": 8,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
         {
           "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
           "source": {
@@ -13510,16 +13592,6 @@
             "candidate_id": "208-p08-b001-2081e6c740",
             "date": "2026-12-08",
             "page": 8,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle. 2.5.2. Défi majeur Le pilier doit maintenir une prise en charge clinique ",
-          "source": {
-            "candidate_id": "208-p09-b000-a5c6e71daa",
-            "date": "2026-12-08",
-            "page": 9,
             "report_number": 208,
             "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
           }
@@ -13570,14 +13642,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 55,
+      "candidate_passages": 56,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 32,
+      "distinct_reporting_sitreps": 33,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-10-03",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Sud-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "Haut-Uélé : taux global d'occupation des lits de 12 % (7 % suspects, 16 % confirmés) ; 21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 ",
+          "source": {
+            "candidate_id": "209-p08-b000-0b86c60924",
+            "date": "2026-12-09",
+            "page": 8,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
         {
           "excerpt": "1. COORDINATION 1.1. Principales Actions À travers les présentations du Système de Gestion d'Incident (SGI) de la 17e épidémie de MVE, les activités de coordination se traduisent principalement par la",
           "source": {
@@ -13594,16 +13676,6 @@
             "candidate_id": "208-p07-b000-1e843f6620",
             "date": "2026-12-08",
             "page": 7,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "Nord-Kivu :62 alertes reçues, 69 EDS réalisées, 2 corps swabés (8 échecs de prélèvement), 89 reports et 2 corps non swabés et non sécurisés à Musienene; Ituri : 84 alertes EDS (dont 8 reports de la ve",
-          "source": {
-            "candidate_id": "208-p08-b001-2081e6c740",
-            "date": "2026-12-08",
-            "page": 8,
             "report_number": 208,
             "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
           }
@@ -13612,42 +13684,42 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 391,
+      "candidate_passages": 394,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 127,
+      "distinct_reporting_sitreps": 128,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-07-02",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Tshopo",
       "recent_examples": [
         {
-          "excerpt": "1. COORDINATION 1.1. Principales Actions À travers les présentations du Système de Gestion d'Incident (SGI) de la 17e épidémie de MVE, les activités de coordination se traduisent principalement par la",
+          "excerpt": "Nord-Kivu : 72 reports de la veille, 92 alertes reçues, 87 EDS réalisées, 83 corps swabés (0 échec), 76 reports au jour suivant. Ituri : 108 alertes (dont 13 reports de la veille), 62/108 EDS réalisée",
           "source": {
-            "candidate_id": "208-p04-b010-69101876f8",
-            "date": "2026-12-08",
-            "page": 4,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
-          "source": {
-            "candidate_id": "208-p07-b000-1e843f6620",
-            "date": "2026-12-08",
+            "candidate_id": "209-p07-b001-c63f1a14ac",
+            "date": "2026-12-09",
             "page": 7,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         },
         {
-          "excerpt": "Nord-Kivu :62 alertes reçues, 69 EDS réalisées, 2 corps swabés (8 échecs de prélèvement), 89 reports et 2 corps non swabés et non sécurisés à Musienene; Ituri : 84 alertes EDS (dont 8 reports de la ve",
+          "excerpt": "Haut-Uélé : taux global d'occupation des lits de 12 % (7 % suspects, 16 % confirmés) ; 21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 ",
           "source": {
-            "candidate_id": "208-p08-b001-2081e6c740",
-            "date": "2026-12-08",
+            "candidate_id": "209-p08-b000-0b86c60924",
+            "date": "2026-12-09",
             "page": 8,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
+          "excerpt": "Tshopo : causeries éducatives (6 causeries, 694 personnes touchées), VAD (1 VAD, 135 personnes touchées), sensibilisation (160 sensibilisations, 758 personnes touchées), 7 incidents communautaires rés",
+          "source": {
+            "candidate_id": "209-p09-b000-a9f26be92b",
+            "date": "2026-12-09",
+            "page": 9,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
           }
         }
       ],
@@ -14074,15 +14146,35 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 146,
+      "candidate_passages": 148,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 72,
+      "distinct_reporting_sitreps": 73,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-08-20",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
         {
+          "excerpt": "2.4. Prévention et Contrôle des Infections (PCI) 2.4.1. Principales actions Nord-Kivu : 37/49 rings ouverts (75,5 %), 21/29 ESS décontaminés (72,4 %), 24/49 ménages décontaminés (49,0 %), 5/24 ménages",
+          "source": {
+            "candidate_id": "209-p07-b000-67ad687d0d",
+            "date": "2026-12-09",
+            "page": 7,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
+          "excerpt": "Haut-Uélé : taux global d'occupation des lits de 12 % (7 % suspects, 16 % confirmés) ; 21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 ",
+          "source": {
+            "candidate_id": "209-p08-b000-0b86c60924",
+            "date": "2026-12-09",
+            "page": 8,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
           "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
           "source": {
             "candidate_id": "208-p07-b000-1e843f6620",
@@ -14091,40 +14183,40 @@
             "report_number": 208,
             "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
           }
-        },
-        {
-          "excerpt": "confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle. 2.5.2. Défi majeur Le pilier doit maintenir une prise en charge clinique ",
-          "source": {
-            "candidate_id": "208-p09-b000-a5c6e71daa",
-            "date": "2026-12-08",
-            "page": 9,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "Haut-Uele : 142 causeries éducatives (3 521 personnes), 2 VAD (223 personnes), 38 sensibilisations (852 personnes) incluant les sites de déplacés internes et les écoles, 7 alertes communautaires notif",
-          "source": {
-            "candidate_id": "208-p10-b000-f252563206",
-            "date": "2026-12-08",
-            "page": 10,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 154,
+      "candidate_passages": 156,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 85,
+      "distinct_reporting_sitreps": 86,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-08-07",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
+          "excerpt": "2.4. Prévention et Contrôle des Infections (PCI) 2.4.1. Principales actions Nord-Kivu : 37/49 rings ouverts (75,5 %), 21/29 ESS décontaminés (72,4 %), 24/49 ménages décontaminés (49,0 %), 5/24 ménages",
+          "source": {
+            "candidate_id": "209-p07-b000-67ad687d0d",
+            "date": "2026-12-09",
+            "page": 7,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
+          "excerpt": "Haut-Uélé : taux global d'occupation des lits de 12 % (7 % suspects, 16 % confirmés) ; 21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 ",
+          "source": {
+            "candidate_id": "209-p08-b000-0b86c60924",
+            "date": "2026-12-09",
+            "page": 8,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
           "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
           "source": {
             "candidate_id": "208-p07-b000-1e843f6620",
@@ -14133,40 +14225,40 @@
             "report_number": 208,
             "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
           }
-        },
-        {
-          "excerpt": "confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle. 2.5.2. Défi majeur Le pilier doit maintenir une prise en charge clinique ",
-          "source": {
-            "candidate_id": "208-p09-b000-a5c6e71daa",
-            "date": "2026-12-08",
-            "page": 9,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "Haut-Uele : 142 causeries éducatives (3 521 personnes), 2 VAD (223 personnes), 38 sensibilisations (852 personnes) incluant les sites de déplacés internes et les écoles, 7 alertes communautaires notif",
-          "source": {
-            "candidate_id": "208-p10-b000-f252563206",
-            "date": "2026-12-08",
-            "page": 10,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 221,
+      "candidate_passages": 223,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 121,
+      "distinct_reporting_sitreps": 122,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-07-06",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Ituri",
       "recent_examples": [
         {
+          "excerpt": "2.4. Prévention et Contrôle des Infections (PCI) 2.4.1. Principales actions Nord-Kivu : 37/49 rings ouverts (75,5 %), 21/29 ESS décontaminés (72,4 %), 24/49 ménages décontaminés (49,0 %), 5/24 ménages",
+          "source": {
+            "candidate_id": "209-p07-b000-67ad687d0d",
+            "date": "2026-12-09",
+            "page": 7,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
+          "excerpt": "Haut-Uélé : taux global d'occupation des lits de 12 % (7 % suspects, 16 % confirmés) ; 21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 ",
+          "source": {
+            "candidate_id": "209-p08-b000-0b86c60924",
+            "date": "2026-12-09",
+            "page": 8,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
           "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
           "source": {
             "candidate_id": "208-p07-b000-1e843f6620",
@@ -14175,65 +14267,45 @@
             "report_number": 208,
             "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
           }
-        },
-        {
-          "excerpt": "confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle. 2.5.2. Défi majeur Le pilier doit maintenir une prise en charge clinique ",
-          "source": {
-            "candidate_id": "208-p09-b000-a5c6e71daa",
-            "date": "2026-12-08",
-            "page": 9,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "Haut-Uele : 142 causeries éducatives (3 521 personnes), 2 VAD (223 personnes), 38 sensibilisations (852 personnes) incluant les sites de déplacés internes et les écoles, 7 alertes communautaires notif",
-          "source": {
-            "candidate_id": "208-p10-b000-f252563206",
-            "date": "2026-12-08",
-            "page": 10,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 155,
+      "candidate_passages": 157,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 87,
+      "distinct_reporting_sitreps": 88,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-06-02",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Nord-Kivu",
       "recent_examples": [
         {
+          "excerpt": "2.4. Prévention et Contrôle des Infections (PCI) 2.4.1. Principales actions Nord-Kivu : 37/49 rings ouverts (75,5 %), 21/29 ESS décontaminés (72,4 %), 24/49 ménages décontaminés (49,0 %), 5/24 ménages",
+          "source": {
+            "candidate_id": "209-p07-b000-67ad687d0d",
+            "date": "2026-12-09",
+            "page": 7,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
+          "excerpt": "Haut-Uélé : taux global d'occupation des lits de 12 % (7 % suspects, 16 % confirmés) ; 21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 ",
+          "source": {
+            "candidate_id": "209-p08-b000-0b86c60924",
+            "date": "2026-12-09",
+            "page": 8,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
           "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
           "source": {
             "candidate_id": "208-p07-b000-1e843f6620",
             "date": "2026-12-08",
             "page": 7,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle. 2.5.2. Défi majeur Le pilier doit maintenir une prise en charge clinique ",
-          "source": {
-            "candidate_id": "208-p09-b000-a5c6e71daa",
-            "date": "2026-12-08",
-            "page": 9,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "Haut-Uele : 142 causeries éducatives (3 521 personnes), 2 VAD (223 personnes), 38 sensibilisations (852 personnes) incluant les sites de déplacés internes et les écoles, 7 alertes communautaires notif",
-          "source": {
-            "candidate_id": "208-p10-b000-f252563206",
-            "date": "2026-12-08",
-            "page": 10,
             "report_number": 208,
             "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
           }
@@ -14242,40 +14314,40 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 38,
+      "candidate_passages": 40,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 21,
+      "distinct_reporting_sitreps": 22,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-10-30",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Nord-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "2.4. Prévention et Contrôle des Infections (PCI) 2.4.1. Principales actions Nord-Kivu : 37/49 rings ouverts (75,5 %), 21/29 ESS décontaminés (72,4 %), 24/49 ménages décontaminés (49,0 %), 5/24 ménages",
+          "source": {
+            "candidate_id": "209-p07-b000-67ad687d0d",
+            "date": "2026-12-09",
+            "page": 7,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
+          "excerpt": "Haut-Uélé : taux global d'occupation des lits de 12 % (7 % suspects, 16 % confirmés) ; 21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 ",
+          "source": {
+            "candidate_id": "209-p08-b000-0b86c60924",
+            "date": "2026-12-09",
+            "page": 8,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
         {
           "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
           "source": {
             "candidate_id": "208-p07-b000-1e843f6620",
             "date": "2026-12-08",
             "page": 7,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle. 2.5.2. Défi majeur Le pilier doit maintenir une prise en charge clinique ",
-          "source": {
-            "candidate_id": "208-p09-b000-a5c6e71daa",
-            "date": "2026-12-08",
-            "page": 9,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "Haut-Uele : 142 causeries éducatives (3 521 personnes), 2 VAD (223 personnes), 38 sensibilisations (852 personnes) incluant les sites de déplacés internes et les écoles, 7 alertes communautaires notif",
-          "source": {
-            "candidate_id": "208-p10-b000-f252563206",
-            "date": "2026-12-08",
-            "page": 10,
             "report_number": 208,
             "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
           }
@@ -14326,40 +14398,40 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 45,
+      "candidate_passages": 47,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 27,
+      "distinct_reporting_sitreps": 28,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-10-29",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Sud-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "2.4. Prévention et Contrôle des Infections (PCI) 2.4.1. Principales actions Nord-Kivu : 37/49 rings ouverts (75,5 %), 21/29 ESS décontaminés (72,4 %), 24/49 ménages décontaminés (49,0 %), 5/24 ménages",
+          "source": {
+            "candidate_id": "209-p07-b000-67ad687d0d",
+            "date": "2026-12-09",
+            "page": 7,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
+          "excerpt": "Haut-Uélé : taux global d'occupation des lits de 12 % (7 % suspects, 16 % confirmés) ; 21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 ",
+          "source": {
+            "candidate_id": "209-p08-b000-0b86c60924",
+            "date": "2026-12-09",
+            "page": 8,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
         {
           "excerpt": "1. COORDINATION 1.1. Principales Actions À travers les présentations du Système de Gestion d'Incident (SGI) de la 17e épidémie de MVE, les activités de coordination se traduisent principalement par la",
           "source": {
             "candidate_id": "208-p04-b010-69101876f8",
             "date": "2026-12-08",
             "page": 4,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
-          "source": {
-            "candidate_id": "208-p07-b000-1e843f6620",
-            "date": "2026-12-08",
-            "page": 7,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle. 2.5.2. Défi majeur Le pilier doit maintenir une prise en charge clinique ",
-          "source": {
-            "candidate_id": "208-p09-b000-a5c6e71daa",
-            "date": "2026-12-08",
-            "page": 9,
             "report_number": 208,
             "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
           }
@@ -14368,40 +14440,40 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 185,
+      "candidate_passages": 187,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 96,
+      "distinct_reporting_sitreps": 97,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-07-16",
-      "last_report_date": "2026-12-08",
+      "last_report_date": "2026-12-09",
       "province_mention": "Tshopo",
       "recent_examples": [
+        {
+          "excerpt": "2.4. Prévention et Contrôle des Infections (PCI) 2.4.1. Principales actions Nord-Kivu : 37/49 rings ouverts (75,5 %), 21/29 ESS décontaminés (72,4 %), 24/49 ménages décontaminés (49,0 %), 5/24 ménages",
+          "source": {
+            "candidate_id": "209-p07-b000-67ad687d0d",
+            "date": "2026-12-09",
+            "page": 7,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
+        {
+          "excerpt": "Haut-Uélé : taux global d'occupation des lits de 12 % (7 % suspects, 16 % confirmés) ; 21 patients aux lits (7 confirmés, 14 suspects), 9 nouvelles admissions (8 suspects et 1 confirmé), 9 sorties (2 ",
+          "source": {
+            "candidate_id": "209-p08-b000-0b86c60924",
+            "date": "2026-12-09",
+            "page": 8,
+            "report_number": 209,
+            "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+          }
+        },
         {
           "excerpt": "1. COORDINATION 1.1. Principales Actions À travers les présentations du Système de Gestion d'Incident (SGI) de la 17e épidémie de MVE, les activités de coordination se traduisent principalement par la",
           "source": {
             "candidate_id": "208-p04-b010-69101876f8",
             "date": "2026-12-08",
             "page": 4,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "Nord-Kivu : 290 échantillons reçus et 290 analysés (0 en cours), répartis entre vivants (195 testés, 30 positifs, 15 % de positivité), décès (73 testés, 10 positifs, 14 % de positivité) et reprélèveme",
-          "source": {
-            "candidate_id": "208-p07-b000-1e843f6620",
-            "date": "2026-12-08",
-            "page": 7,
-            "report_number": 208,
-            "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-          }
-        },
-        {
-          "excerpt": "confirmés (9 vivants dont 8 guéris, 4 décès). Aucun des 51 suspects isolés n'a bénéficié d'une prise en charge nutritionnelle. 2.5.2. Défi majeur Le pilier doit maintenir une prise en charge clinique ",
-          "source": {
-            "candidate_id": "208-p09-b000-a5c6e71daa",
-            "date": "2026-12-08",
-            "page": 9,
             "report_number": 208,
             "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
           }
@@ -15052,6 +15124,22 @@
     {
       "distinct_sitreps": 5,
       "example_source": {
+        "candidate_id": "209-p10-b006-a25f7bfabc",
+        "date": "2026-12-09",
+        "page": 10,
+        "report_number": 209,
+        "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
+      },
+      "first_date": "2026-11-28",
+      "last_date": "2026-12-09",
+      "source_text_sha256": "a25f7bfabc283e35867afe9a50db326310ed8edaf300ce33f5e9e194d93be4dc",
+      "topic_candidates": [
+        "unclassified"
+      ]
+    },
+    {
+      "distinct_sitreps": 5,
+      "example_source": {
         "candidate_id": "191-p05-b025-ce2ca9a236",
         "date": "2026-11-21",
         "page": 5,
@@ -15184,17 +15272,17 @@
     {
       "distinct_sitreps": 4,
       "example_source": {
-        "candidate_id": "208-p11-b007-a25f7bfabc",
-        "date": "2026-12-08",
-        "page": 11,
-        "report_number": 208,
-        "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
+        "candidate_id": "209-p10-b008-91c3ebdb7c",
+        "date": "2026-12-09",
+        "page": 10,
+        "report_number": 209,
+        "source_sha256": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4"
       },
-      "first_date": "2026-11-28",
-      "last_date": "2026-12-08",
-      "source_text_sha256": "a25f7bfabc283e35867afe9a50db326310ed8edaf300ce33f5e9e194d93be4dc",
+      "first_date": "2026-12-06",
+      "last_date": "2026-12-09",
+      "source_text_sha256": "91c3ebdb7cd736bb2bcc5e49318aced4456e16369c14f46b4b0bf676dcddc3bb",
       "topic_candidates": [
-        "unclassified"
+        "contact_tracing"
       ]
     },
     {
@@ -15441,22 +15529,6 @@
       "topic_candidates": [
         "ipc_and_burials",
         "surveillance_and_alerts"
-      ]
-    },
-    {
-      "distinct_sitreps": 3,
-      "example_source": {
-        "candidate_id": "208-p11-b008-91c3ebdb7c",
-        "date": "2026-12-08",
-        "page": 11,
-        "report_number": 208,
-        "source_sha256": "b9dd1b57e582701313f952cdca6425a5d7c7e13752e48f26195adae0b8595e4a"
-      },
-      "first_date": "2026-12-06",
-      "last_date": "2026-12-08",
-      "source_text_sha256": "91c3ebdb7cd736bb2bcc5e49318aced4456e16369c14f46b4b0bf676dcddc3bb",
-      "topic_candidates": [
-        "contact_tracing"
       ]
     },
     {
@@ -17561,10 +17633,10 @@
       ]
     }
   ],
-  "generated_at": "2026-12-10T07:42:53.071241+00:00",
+  "generated_at": "2026-12-10T21:03:05.373271+00:00",
   "interpretation_limit": "Counts measure source text coverage and mention frequency, NOT outbreak event incidence, response effectiveness, or causal effects.",
   "methodology": "Lexical grouping by tags and mentioned province; repeated exact source-text hashes are not independent incidents.",
-  "reports_classified": 196,
+  "reports_classified": 197,
   "review_status": "REVIEW_REQUIRED",
   "schema_version": "bdbv-narrative-signals-v1"
 }
