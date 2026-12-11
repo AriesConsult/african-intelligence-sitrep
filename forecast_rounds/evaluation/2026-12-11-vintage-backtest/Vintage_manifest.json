@@ -1,0 +1,514 @@
+{
+  "study_as_of": "2026-12-11T06:00:00+00:00",
+  "sitrep_extraction_archive": "1d4fb9587ec5e87693de710b370e7d0e6e8f6968",
+  "geometry_commit": "b432700bae70a5c81c0668c75b49cb383d69a5c4",
+  "origins": [
+    {
+      "cutoff": "2026-05-24",
+      "as_of": "2026-05-28T07:45:00+00:00",
+      "inrb_commit": "f616ca9548a871087e783899abb867be668f669d",
+      "commit_time": "2026-05-27T22:02:57+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 0,
+      "status": "input_validation_failed",
+      "reason": "The national series has no paired observations"
+    },
+    {
+      "cutoff": "2026-05-31",
+      "as_of": "2026-06-04T07:45:00+00:00",
+      "inrb_commit": "2262915490eb03f874746c5627822825746dcfa5",
+      "commit_time": "2026-06-03T21:17:24+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 0,
+      "status": "loaded",
+      "national_sha256": "d311fc6acab6c1f52f11b75a1e81fa22d3df40697e3c092fd824a6a6ceb5cf09",
+      "geography_sha256": "a4772035352fde5fad6456ae4e019f47ea67d733e96a98ee5efda1b6b19aa060",
+      "latest_national_date": "2026-06-02"
+    },
+    {
+      "cutoff": "2026-06-07",
+      "as_of": "2026-06-11T07:45:00+00:00",
+      "inrb_commit": "f3c63466524e5a83b34f3c3d1f4ef26acf90b091",
+      "commit_time": "2026-06-10T22:53:42+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 0,
+      "status": "loaded",
+      "national_sha256": "955477baf99891368fa5905628a32a214c88389cd81f8f563da1b910fdc7031b",
+      "geography_sha256": "34e690c4481437fe92fce27bfbc75a34b10fe0b94584ed2d7950b08b0af2e585",
+      "latest_national_date": "2026-06-09"
+    },
+    {
+      "cutoff": "2026-06-14",
+      "as_of": "2026-06-18T07:45:00+00:00",
+      "inrb_commit": "65b33638c13f3a6b6d480c137a26b0f2545ca3be",
+      "commit_time": "2026-06-16T22:36:34+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 0,
+      "status": "loaded",
+      "national_sha256": "58c13915784ef0f5fe506ef07b6153fa74c5be613da0a106e5f4ebacb7c99ce7",
+      "geography_sha256": "2512b6f1b20302571a487ca6698de4e3f558cff34c93942b7ca20f12ca35805a",
+      "latest_national_date": "2026-06-15"
+    },
+    {
+      "cutoff": "2026-06-21",
+      "as_of": "2026-06-25T07:45:00+00:00",
+      "inrb_commit": "1dbc09505c080fe58f94e08bcd573ffd2b97bdec",
+      "commit_time": "2026-06-24T09:54:18+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 0,
+      "status": "loaded",
+      "national_sha256": "9e4a6f7b8e6fc40431864691cad9efd998dfd92d04655616333b41da85ff3a9e",
+      "geography_sha256": "34c3aea7df1acfca2259100fd80a49bfb28106ad0450bac7c5c4e7ab5352feb2",
+      "latest_national_date": "2026-06-22"
+    },
+    {
+      "cutoff": "2026-06-28",
+      "as_of": "2026-07-02T07:45:00+00:00",
+      "inrb_commit": "4270ad5a13c663a820928f4af5955e1550acf9cf",
+      "commit_time": "2026-07-01T08:31:30+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 0,
+      "status": "loaded",
+      "national_sha256": "6614e70f5357e11263577d4ef191adf6dbb9972a034617ad646dd02fa3122070",
+      "geography_sha256": "62a71b6c7196f0b37c2737b6aa8489d110a7a64d4ea11f625012c08bc016c821",
+      "latest_national_date": "2026-06-29"
+    },
+    {
+      "cutoff": "2026-07-05",
+      "as_of": "2026-07-09T07:45:00+00:00",
+      "inrb_commit": "a2c82ff9629afbda70252033d3d522aa40c34932",
+      "commit_time": "2026-07-08T20:28:03+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 0,
+      "status": "loaded",
+      "national_sha256": "cce299c8126cc05e2c08791beacd00ec73272180c40ea05fe5c8e06e136bf38c",
+      "geography_sha256": "557729b13a1e9f287bc146d75eea63a1e195e39bac9e300dfdf138616d7011f3",
+      "latest_national_date": "2026-07-06"
+    },
+    {
+      "cutoff": "2026-07-12",
+      "as_of": "2026-07-16T07:45:00+00:00",
+      "inrb_commit": "5a3950d5aa7e39fc1670332013f378b4d5764b1e",
+      "commit_time": "2026-07-15T08:17:18+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 0,
+      "status": "loaded",
+      "national_sha256": "efcec4a9a9781ff999e9ba7600fe645f0a8fba29699776451b0fe474ec06316e",
+      "geography_sha256": "385cb1f2e81b0ffb03eee62ce5d0d50275ba3234ce2af71efaa661f396572577",
+      "latest_national_date": "2026-07-11"
+    },
+    {
+      "cutoff": "2026-07-19",
+      "as_of": "2026-07-23T07:45:00+00:00",
+      "inrb_commit": "6925986412243108cb39758435962c35697e0121",
+      "commit_time": "2026-07-22T22:48:58+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 0,
+      "status": "loaded",
+      "national_sha256": "3f7bc06e7b543ca0a4d83ddaf5a7068bfa73f4dcb091d25df1bbcf584baaf644",
+      "geography_sha256": "3c10b12d1ae83893353aa809ad5ae01eb10eddaa83cd35389067bc4d866a3c38",
+      "latest_national_date": "2026-07-20"
+    },
+    {
+      "cutoff": "2026-07-26",
+      "as_of": "2026-07-30T07:45:00+00:00",
+      "inrb_commit": "ea95b56fcf64c97fdc0fc5e91aa21bbd89c9bc10",
+      "commit_time": "2026-07-29T17:38:08+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 0,
+      "status": "loaded",
+      "national_sha256": "67caf03fede855c3dcc8d967995504c756c10f7a40c98e4211f2ace95ae2dc0c",
+      "geography_sha256": "0b75e2bfebd6aa8d9d39ade88ee3fcd2f72f1fe19ba10b430d091882c933b81c",
+      "latest_national_date": "2026-07-27"
+    },
+    {
+      "cutoff": "2026-08-02",
+      "as_of": "2026-08-06T07:45:00+00:00",
+      "inrb_commit": "60f67015625a9f1cf54d9da5339926121d90b72d",
+      "commit_time": "2026-08-05T06:55:30+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 0,
+      "status": "loaded",
+      "national_sha256": "336bc1464fbbbbf4d4131ca79195fcdfccb4a6b9be3b49c4c2d2de6455852860",
+      "geography_sha256": "ee835ee62c2da783ba421317799926c751a974b2bb8998c56ee6e596b8b47f7f",
+      "latest_national_date": "2026-08-03"
+    },
+    {
+      "cutoff": "2026-08-09",
+      "as_of": "2026-08-13T07:45:00+00:00",
+      "inrb_commit": "8ce9c86d574393f88325aac413765f064df4b793",
+      "commit_time": "2026-08-12T10:15:31+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 0,
+      "status": "loaded",
+      "national_sha256": "f41e086c30474563789d25b42a28b3d765098f3efa5ed6d2a052429fc147f616",
+      "geography_sha256": "9757a28f70009396b1657f121db6870ce4bfe9e29c109a140f91c766233f89a9",
+      "latest_national_date": "2026-08-10"
+    },
+    {
+      "cutoff": "2026-08-16",
+      "as_of": "2026-08-20T07:45:00+00:00",
+      "inrb_commit": "ea8a56f6827f1d8737702936392c26394e6617b8",
+      "commit_time": "2026-08-20T06:51:47+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 0,
+      "status": "loaded",
+      "national_sha256": "35a99a46371d17f8b5e415ce7e25a7aa31dbd2a649a7669dd85fe8430d570e56",
+      "geography_sha256": "2984ae6b7faa525317a18c2195a72554ea32507bcbfd21020e44296d8b648578",
+      "latest_national_date": "2026-08-17"
+    },
+    {
+      "cutoff": "2026-08-23",
+      "as_of": "2026-08-27T07:45:00+00:00",
+      "inrb_commit": "bb23bbfb71b952f0b3202a42422fc5bf19a27f92",
+      "commit_time": "2026-08-25T12:38:53+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 0,
+      "status": "loaded",
+      "national_sha256": "a1fea09fe5a354ef008c538860debb4f8f0c7fdd7299a20c436e053852d8e6f5",
+      "geography_sha256": "ee653d4bd7865ed0f8874f23e68abc8f5d79106dda4def839ad9834e737318cc",
+      "latest_national_date": "2026-08-22"
+    },
+    {
+      "cutoff": "2026-08-30",
+      "as_of": "2026-09-03T07:45:00+00:00",
+      "inrb_commit": "485050051ccf69574bc59b3b7905900006a0f0c9",
+      "commit_time": "2026-09-02T12:47:40+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 4,
+      "status": "loaded",
+      "national_sha256": "84369c4cb02be856da91a4a3af5d490166e056d28a7fd5b6686102601298bd5f",
+      "geography_sha256": "e38dd607b7d8549af2a9d55ba0448e8ee733673a3b762a33e3f4ca6edf813388",
+      "latest_national_date": "2026-08-31"
+    },
+    {
+      "cutoff": "2026-09-06",
+      "as_of": "2026-09-10T07:45:00+00:00",
+      "inrb_commit": "fdf784832d5260e493686a5675f6b6569f9bb661",
+      "commit_time": "2026-09-09T11:26:53+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 11,
+      "status": "loaded",
+      "national_sha256": "f0afcaefea594aab9db7fdc122f5b75f43e7c2b5101137b7b07e1be29c80340b",
+      "geography_sha256": "0a804e16118778d9c9a7b3f0aea7d9af83ed8ea382833686f7487402da80a159",
+      "latest_national_date": "2026-09-07"
+    },
+    {
+      "cutoff": "2026-09-13",
+      "as_of": "2026-09-17T07:45:00+00:00",
+      "inrb_commit": "3cd58b1ca37c6c44467a056dd803242e7c28410e",
+      "commit_time": "2026-09-15T12:10:29+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 15,
+      "status": "loaded",
+      "national_sha256": "123e3858b2071cc9a0ba2d3d3b75bc8c86a19b8703cdea4b5dead9f59fd5bf1d",
+      "geography_sha256": "70cbae1701ad2a72381b03b0a5a24b41f50a0bfc133ee9775b296aa67de1da98",
+      "latest_national_date": "2026-09-13"
+    },
+    {
+      "cutoff": "2026-09-20",
+      "as_of": "2026-09-24T07:45:00+00:00",
+      "inrb_commit": "39df58b51c07bb4a5d3bbbb6e62d4d91f3445625",
+      "commit_time": "2026-09-23T13:19:30+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 19,
+      "status": "loaded",
+      "national_sha256": "da003ec0054caa9acd99ad82a2794e0cd6d429841e981e45fd737760f0c0b57e",
+      "geography_sha256": "40b4f327db4bbb45dd4823c36f5cb823db89493154b515ecab3f0a480bf24d73",
+      "latest_national_date": "2026-09-21"
+    },
+    {
+      "cutoff": "2026-09-27",
+      "as_of": "2026-10-01T07:45:00+00:00",
+      "inrb_commit": "f7d390770f11631f1e3232918a3ebbb250b79b3d",
+      "commit_time": "2026-09-28T08:43:32+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 20,
+      "status": "loaded",
+      "national_sha256": "9a260351aab15f357ec91105c0a5254ba0a37f998d4272203f4d4a7f7da9eb1e",
+      "geography_sha256": "3cda2a08e86e7d63c058df8b20fa64327b78456ed702e80c4d925da972aa2250",
+      "latest_national_date": "2026-09-26"
+    },
+    {
+      "cutoff": "2026-10-04",
+      "as_of": "2026-10-08T07:45:00+00:00",
+      "inrb_commit": "71e06bdaeda49c068ba499cab41359179cc4b9d0",
+      "commit_time": "2026-10-07T15:02:13+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 35,
+      "status": "loaded",
+      "national_sha256": "81c9012b68f07b5ec75158fca15f1c2969762a748333a3692229b8c502810cc4",
+      "geography_sha256": "43fb4f9b81e5f71ae2381338ef62ea8a368e30205486ba9e7a942647ede8eb84",
+      "latest_national_date": "2026-10-05"
+    },
+    {
+      "cutoff": "2026-10-11",
+      "as_of": "2026-10-15T07:45:00+00:00",
+      "inrb_commit": "d2170e8720f3f27ee100ae35592c8f904ff8d684",
+      "commit_time": "2026-10-15T07:09:49+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 37,
+      "status": "loaded",
+      "national_sha256": "22d15b18c0900ece3616d572947416eeca0f68ebc5576503a22ae48aa0d1c8e8",
+      "geography_sha256": "9833a8332520340c205013fa8221c9dd117fb1d09ac7b056dec552bc18644d1c",
+      "latest_national_date": "2026-10-12"
+    },
+    {
+      "cutoff": "2026-10-18",
+      "as_of": "2026-10-22T07:45:00+00:00",
+      "inrb_commit": "6f76a2179569451f245b8e3100bf7134b38a5cf4",
+      "commit_time": "2026-10-21T05:20:38+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 38,
+      "status": "loaded",
+      "national_sha256": "122313a542debd668ab6f51778d36cde18b394465a93c74c1bc40bec0d919b5d",
+      "geography_sha256": "06a74ebdc59c480f28aff40d8ef0b1ca81e7796d1303f7d49f4b63c037e4c0ed",
+      "latest_national_date": "2026-10-18"
+    },
+    {
+      "cutoff": "2026-10-25",
+      "as_of": "2026-10-29T07:45:00+00:00",
+      "inrb_commit": "21928f76b3a5346ce98edfc2e8319388409fc7f8",
+      "commit_time": "2026-10-28T21:50:48+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 41,
+      "status": "loaded",
+      "national_sha256": "2f6228daac569fb716e1d1e14938878a9ed36eefece6acdd22f31531e346f356",
+      "geography_sha256": "a2b9dd4c8d69b6cae29c2cbf328b8a41265e0ae316498ad130d972fbc390d34f",
+      "latest_national_date": "2026-10-27"
+    },
+    {
+      "cutoff": "2026-11-01",
+      "as_of": "2026-11-05T07:45:00+00:00",
+      "inrb_commit": "a5ee90c01fb8254d3b9a4a884ca3589f820bc2c2",
+      "commit_time": "2026-11-04T06:46:42+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 44,
+      "status": "loaded",
+      "national_sha256": "6df16f461cd4066fa6bf954e9033ac3a0c4765e6dbd20a3de4f349c63af784d2",
+      "geography_sha256": "db946b5fb666017126bc4f60293d7c01f5a99e37f07394d153c4ff9dd1757273",
+      "latest_national_date": "2026-11-01"
+    },
+    {
+      "cutoff": "2026-11-08",
+      "as_of": "2026-11-12T07:45:00+00:00",
+      "inrb_commit": "e50095c1a863d1a7b67284275ba52226a5547e4e",
+      "commit_time": "2026-11-12T07:30:57+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 50,
+      "status": "loaded",
+      "national_sha256": "2ad519879c3b25a975a236de04c9d33b39b9dc7147ffcf8a1b0a30eb48f6c36b",
+      "geography_sha256": "a954d335c53ff56174c6b88649d81110649636e7a0c5bd516798be8403083683",
+      "latest_national_date": "2026-11-10"
+    },
+    {
+      "cutoff": "2026-11-15",
+      "as_of": "2026-11-19T07:45:00+00:00",
+      "inrb_commit": "2ada0ea6be154f67fedfb13b3029819591fcacc9",
+      "commit_time": "2026-11-17T19:57:21+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 56,
+      "status": "loaded",
+      "national_sha256": "77c4b095124a8bc0a92419922a940e04bbe468448b24018bc35bb493a359a905",
+      "geography_sha256": "a358d789d0cbb041f1155d5ab9ded0c89f56bd9bd4d48b73b8c735df1864fff7",
+      "latest_national_date": "2026-11-16"
+    },
+    {
+      "cutoff": "2026-11-22",
+      "as_of": "2026-11-26T07:45:00+00:00",
+      "inrb_commit": "05e40b6001068cfc669ffa1523da365ee598424e",
+      "commit_time": "2026-11-25T15:55:00+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 63,
+      "status": "loaded",
+      "national_sha256": "ca5b4112db7c6afc8dde7aa5bb567ce3d1163e2ec3417d04a6fac384a5ee98f3",
+      "geography_sha256": "08fecfe097bb88b0d92c6ed4f9b12452683639ffde57eaaa04aafee46ff2975a",
+      "latest_national_date": "2026-11-23"
+    },
+    {
+      "cutoff": "2026-11-29",
+      "as_of": "2026-12-03T07:45:00+00:00",
+      "inrb_commit": "76edc24432f0aa25efed20fa821f1e7aba705f81",
+      "commit_time": "2026-12-02T11:10:10+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 70,
+      "status": "loaded",
+      "national_sha256": "d74c7db2acd1e674e4851412003ccd88b219fc5116e6546ec02c89c4f16d6e1f",
+      "geography_sha256": "72c42d8014991fcbb5d2d171a48b20fa6a4a419923a2e7df7639289e461ea4b8",
+      "latest_national_date": "2026-11-30"
+    },
+    {
+      "cutoff": "2026-12-06",
+      "as_of": "2026-12-10T07:45:00+00:00",
+      "inrb_commit": "9b0e9691ffd3c348f3ec9cc18ab15306b78ba5d2",
+      "commit_time": "2026-12-09T10:41:54+00:00",
+      "input_paths": [
+        "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+        "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+      ],
+      "matched_sitrep_versions": 76,
+      "status": "loaded",
+      "national_sha256": "b32ffee33afdd8fa166d147f4ded73026e07bb19cecf5ea0c69c11b0ca80d71e",
+      "geography_sha256": "91a7dbb32985c49ea4cecf85fe0f68418c1069d9c6801cdf829fa10e5b9921c2",
+      "latest_national_date": "2026-12-07"
+    }
+  ],
+  "revised_outcome_vintage": {
+    "cutoff": "latest",
+    "as_of": "2026-12-11T06:00:00+00:00",
+    "inrb_commit": "b432700bae70a5c81c0668c75b49cb383d69a5c4",
+    "input_paths": [
+      "insp_sitrep__cumulative_confirmed_cases__daily.csv",
+      "insp_sitrep__cumulative_confirmed_deaths__daily.csv",
+      "insp_sitrep__national_cumulative_confirmed_cases__daily.csv",
+      "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv"
+    ],
+    "matched_sitrep_versions": 79,
+    "status": "loaded",
+    "national_sha256": "1136721d2917c6743f96a534b152a32d2b1027de01d45d99216400808b9e7068",
+    "geography_sha256": "6efb60fd991260bf82484ee406d7b6748a91776cd7b675647828bd2be241b123",
+    "latest_national_date": "2026-12-09"
+  }
+}
