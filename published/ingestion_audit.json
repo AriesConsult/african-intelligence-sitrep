@@ -1,6 +1,6 @@
 {
   "schema_version": "bdbv-ingestion-audit-v1",
-  "generated_at": "2026-12-13T19:35:16.325271+00:00",
+  "generated_at": "2026-12-13T20:05:59.889347+00:00",
   "assessment": "PARTIAL_VALIDATION",
   "collected": {
     "registry_documents": 201,
@@ -105,17 +105,13 @@
     "all_candidates_require_review": true
   },
   "original_pdf_archives": {
-    "status": "PARTIAL",
-    "archived_document_hashes": 198,
+    "status": "ALL_CATALOGUED_ORIGINALS_ARCHIVED",
+    "archived_document_hashes": 201,
     "latest_report_hashes": 194,
-    "remaining_latest_hashes": 3,
-    "unarchived_report_keys": [
-      "120:c8739138f2f286304df1f79d3a92c73e21a21ac55c46e28fe6e5f1edb6205de7",
-      "121:bb679255a35706f724687a13076459d98a5a6a6d6ec10841aa9802b3233a156b",
-      "211:59dacf51c3ee852705f0ccda3deb7b5c6cd4d4ce11730aa2875a5906b48ccfad"
-    ],
+    "remaining_latest_hashes": 0,
+    "unarchived_report_keys": [],
     "malformed_archive_index_keys": [],
-    "release_count": 29,
+    "release_count": 30,
     "note": "Immutable GitHub Release inventory; archive asset checksums are in embedded manifests."
   }
 }
