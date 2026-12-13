@@ -1,6 +1,22 @@
 {
   "all_reports": [
     {
+      "date": "2026-12-11",
+      "quality_flags_count": 11,
+      "report_number": 211,
+      "rows_by_table": {
+        "table_1": 8,
+        "table_2": 42,
+        "table_3": 0,
+        "table_4": 4
+      },
+      "sha256": "59dacf51c3ee852705f0ccda3deb7b5c6cd4d4ce11730aa2875a5906b48ccfad",
+      "snapshot_path": "tables/211_59dacf51c3ee.json",
+      "status": "PARTIAL_REVIEW_REQUIRED",
+      "tables_available": 4,
+      "tables_machine_validated": 1
+    },
+    {
       "date": "2026-12-10",
       "quality_flags_count": 11,
       "report_number": 210,
@@ -1429,6 +1445,39 @@
       "sha256": "daff3ae981f4da3cd7f4ed442ca00e303e6d365880fd079a34faec9637230960",
       "snapshot_path": "tables/121_daff3ae981f4.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
+      "tables_available": 4,
+      "tables_machine_validated": 0
+    },
+    {
+      "date": "2026-09-12",
+      "quality_flags_count": 8,
+      "report_number": 121,
+      "rows_by_table": {
+        "table_1": 7,
+        "table_2": 30,
+        "table_3": 0,
+        "table_4": 0,
+        "table_5": 0
+      },
+      "sha256": "bb679255a35706f724687a13076459d98a5a6a6d6ec10841aa9802b3233a156b",
+      "snapshot_path": "tables/121_bb679255a357.json",
+      "status": "REVISION_REQUIRES_REVIEW",
+      "tables_available": 5,
+      "tables_machine_validated": 1
+    },
+    {
+      "date": "2026-09-11",
+      "quality_flags_count": 7,
+      "report_number": 120,
+      "rows_by_table": {
+        "table_1": 7,
+        "table_2": 34,
+        "table_3": 0,
+        "table_4": 0
+      },
+      "sha256": "c8739138f2f286304df1f79d3a92c73e21a21ac55c46e28fe6e5f1edb6205de7",
+      "snapshot_path": "tables/120_c8739138f2f2.json",
+      "status": "REVISION_REQUIRES_REVIEW",
       "tables_available": 4,
       "tables_machine_validated": 0
     },
@@ -2890,6 +2939,22 @@
   "methodology": "Parsed SitRep tables 1–5; validation status per table; unvalidated cells remain in review_queue.",
   "reports": [
     {
+      "date": "2026-12-11",
+      "quality_flags_count": 11,
+      "report_number": 211,
+      "rows_by_table": {
+        "table_1": 8,
+        "table_2": 42,
+        "table_3": 0,
+        "table_4": 4
+      },
+      "sha256": "59dacf51c3ee852705f0ccda3deb7b5c6cd4d4ce11730aa2875a5906b48ccfad",
+      "snapshot_path": "tables/211_59dacf51c3ee.json",
+      "status": "PARTIAL_REVIEW_REQUIRED",
+      "tables_available": 4,
+      "tables_machine_validated": 1
+    },
+    {
       "date": "2026-12-10",
       "quality_flags_count": 11,
       "report_number": 210,
@@ -4307,17 +4372,17 @@
     },
     {
       "date": "2026-09-11",
-      "quality_flags_count": 6,
+      "quality_flags_count": 7,
       "report_number": 120,
       "rows_by_table": {
         "table_1": 7,
         "table_2": 34,
         "table_3": 0,
-        "table_5": 0
+        "table_4": 0
       },
-      "sha256": "c21cfd2f7b4268cf2ade65139877bf510d5ddd108079d2910062c2839cd3b38d",
-      "snapshot_path": "tables/120_c21cfd2f7b42.json",
-      "status": "PARTIAL_REVIEW_REQUIRED",
+      "sha256": "c8739138f2f286304df1f79d3a92c73e21a21ac55c46e28fe6e5f1edb6205de7",
+      "snapshot_path": "tables/120_c8739138f2f2.json",
+      "status": "REVISION_REQUIRES_REVIEW",
       "tables_available": 4,
       "tables_machine_validated": 0
     },
@@ -5704,8 +5769,8 @@
       "tables_machine_validated": 0
     }
   ],
-  "reports_processed": 198,
+  "reports_processed": 201,
   "schema_version": "bdbv-sitrep-tables-v1",
   "source_repository": "https://github.com/INRB-UMIE/BDBV2026-Data",
-  "unique_reports": 193
+  "unique_reports": 194
 }

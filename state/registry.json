@@ -1332,6 +1332,42 @@
       "tables": 20,
       "validation_flags": []
     },
+    "120:c8739138f2f286304df1f79d3a92c73e21a21ac55c46e28fe6e5f1edb6205de7": {
+      "checked_at": "2026-12-13T19:29:04.890053+00:00",
+      "pages": 12,
+      "provider": "INRB-GitHub",
+      "report_date": "2026-09-11",
+      "report_number": 120,
+      "sha256": "c8739138f2f286304df1f79d3a92c73e21a21ac55c46e28fe6e5f1edb6205de7",
+      "source_url": "https://media.githubusercontent.com/media/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/raw/SitRep_MVE_120_2026.pdf",
+      "status": "REVIEW_REQUIRED",
+      "tables": 21,
+      "validation_flags": [
+        {
+          "new_sha": "c8739138f2f286304df1f79d3a92c73e21a21ac55c46e28fe6e5f1edb6205de7",
+          "old_sha": "c21cfd2f7b4268cf2ade65139877bf510d5ddd108079d2910062c2839cd3b38d",
+          "reason": "changed_pdf_sha_requires_revision_review"
+        }
+      ]
+    },
+    "121:bb679255a35706f724687a13076459d98a5a6a6d6ec10841aa9802b3233a156b": {
+      "checked_at": "2026-12-13T19:29:04.890053+00:00",
+      "pages": 12,
+      "provider": "INRB-GitHub",
+      "report_date": "2026-09-12",
+      "report_number": 121,
+      "sha256": "bb679255a35706f724687a13076459d98a5a6a6d6ec10841aa9802b3233a156b",
+      "source_url": "https://media.githubusercontent.com/media/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/raw/SitRep_MVE_121_2026.pdf",
+      "status": "REVIEW_REQUIRED",
+      "tables": 21,
+      "validation_flags": [
+        {
+          "new_sha": "bb679255a35706f724687a13076459d98a5a6a6d6ec10841aa9802b3233a156b",
+          "old_sha": "daff3ae981f4da3cd7f4ed442ca00e303e6d365880fd079a34faec9637230960",
+          "reason": "changed_pdf_sha_requires_revision_review"
+        }
+      ]
+    },
     "121:daff3ae981f4da3cd7f4ed442ca00e303e6d365880fd079a34faec9637230960": {
       "checked_at": "2026-11-07T18:41:19.923271+00:00",
       "pages": 11,
@@ -2405,6 +2441,18 @@
       "status": "REVIEW_REQUIRED",
       "tables": 18,
       "validation_flags": []
+    },
+    "211:59dacf51c3ee852705f0ccda3deb7b5c6cd4d4ce11730aa2875a5906b48ccfad": {
+      "checked_at": "2026-12-13T19:29:04.890053+00:00",
+      "pages": 12,
+      "provider": "INSP-official",
+      "report_date": "2026-12-11",
+      "report_number": 211,
+      "sha256": "59dacf51c3ee852705f0ccda3deb7b5c6cd4d4ce11730aa2875a5906b48ccfad",
+      "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N211_11-12-2026_corrige_VF.pdf",
+      "status": "REVIEW_REQUIRED",
+      "tables": 19,
+      "validation_flags": []
     }
   },
   "latest_by_report": {
@@ -2431,8 +2479,8 @@
     "118": "1dac67e6e3400670f3fa35bef7d83d7e10462a86e67fc3ea093df9885f8416f6",
     "119": "95f3f89bc0edafcef82e94eea7b5b3444dec0d87367295dda64b858074d6524d",
     "12": "08081d3ad8886ebc32f98f5c33cfa2384a22716c582a7b4837822e6da57ae80d",
-    "120": "c21cfd2f7b4268cf2ade65139877bf510d5ddd108079d2910062c2839cd3b38d",
-    "121": "daff3ae981f4da3cd7f4ed442ca00e303e6d365880fd079a34faec9637230960",
+    "120": "c8739138f2f286304df1f79d3a92c73e21a21ac55c46e28fe6e5f1edb6205de7",
+    "121": "bb679255a35706f724687a13076459d98a5a6a6d6ec10841aa9802b3233a156b",
     "122": "2df76cf391ad67647fa84de804b3cf4559554d17441a1c02d769ed14a384265a",
     "123": "0061a89439c2334b2e18547a53f1e1a739b417faeecf9f65892e01ce3d92ff72",
     "124": "8f9826d0aa896ab554e696ed678c8e3204df9a9c9561720d49717dac5149f099",
@@ -2530,6 +2578,7 @@
     "209": "9dfcc5507fede10f3ed0d411c079e3e38687b49c66bd660ddbee77a3b148c0f4",
     "21": "2a085f4451ee9222593c0938f21aa585d4027db607fea0275407ac4757363aec",
     "210": "e052ed0ef463e5c1ba219e4db058cf68a116b7261002b2d925e48f6886a3cb72",
+    "211": "59dacf51c3ee852705f0ccda3deb7b5c6cd4d4ce11730aa2875a5906b48ccfad",
     "22": "fb012aa6ffb2e98643e1f0a532112b652b7ed94b31fe69273ef1419ecb085a0b",
     "23": "f0307be57a990c621746e22407e5977d0822e655195d59ac0d7ac23b1612aff8",
     "24": "3d5646b5f3e65764fd6b0bcf9a282a9a6a4f461bc4210ae2c152fe7350e460a9",

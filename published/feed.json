@@ -1,17 +1,17 @@
 {
-  "documents_catalogued": 198,
+  "documents_catalogued": 201,
   "five_table_catalogue": {
-    "latest_report": 210,
-    "reports_checked": 198,
+    "latest_report": 211,
+    "reports_checked": 201,
     "reports_with_all_five_validated": 1
   },
-  "generated_at": "2026-12-12T20:54:21.319363+00:00",
+  "generated_at": "2026-12-13T19:35:09.473198+00:00",
   "latest_by_metric": {
     "alerts_received": "2026-12-01",
     "alerts_validated": "2026-12-01",
-    "contact_follow_up_rate": "2026-12-10",
-    "contacts_seen": "2026-12-10",
-    "contacts_to_follow": "2026-12-10"
+    "contact_follow_up_rate": "2026-12-11",
+    "contacts_seen": "2026-12-11",
+    "contacts_to_follow": "2026-12-11"
   },
   "observations": [
     {
@@ -2023,10 +2023,55 @@
       "unit": "count",
       "value": 30877,
       "verification": "table_by_table_national_provincial_reconciliation"
+    },
+    {
+      "date": "2026-12-11",
+      "evidence_status": "machine_validated",
+      "metric_id": "contact_follow_up_rate",
+      "page": 5,
+      "report_number": 211,
+      "reporting_window": "As reported in the INSP SitRep for the stated date",
+      "scope": "DRC",
+      "source_sha256": "59dacf51c3ee852705f0ccda3deb7b5c6cd4d4ce11730aa2875a5906b48ccfad",
+      "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N211_11-12-2026_corrige_VF.pdf",
+      "table_id": "p5-t11",
+      "unit": "percent",
+      "value": 82.8,
+      "verification": "table_by_table_national_provincial_reconciliation"
+    },
+    {
+      "date": "2026-12-11",
+      "evidence_status": "machine_validated",
+      "metric_id": "contacts_seen",
+      "page": 5,
+      "report_number": 211,
+      "reporting_window": "As reported in the INSP SitRep for the stated date",
+      "scope": "DRC",
+      "source_sha256": "59dacf51c3ee852705f0ccda3deb7b5c6cd4d4ce11730aa2875a5906b48ccfad",
+      "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N211_11-12-2026_corrige_VF.pdf",
+      "table_id": "p5-t11",
+      "unit": "count",
+      "value": 26019,
+      "verification": "table_by_table_national_provincial_reconciliation"
+    },
+    {
+      "date": "2026-12-11",
+      "evidence_status": "machine_validated",
+      "metric_id": "contacts_to_follow",
+      "page": 5,
+      "report_number": 211,
+      "reporting_window": "As reported in the INSP SitRep for the stated date",
+      "scope": "DRC",
+      "source_sha256": "59dacf51c3ee852705f0ccda3deb7b5c6cd4d4ce11730aa2875a5906b48ccfad",
+      "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N211_11-12-2026_corrige_VF.pdf",
+      "table_id": "p5-t11",
+      "unit": "count",
+      "value": 31420,
+      "verification": "table_by_table_national_provincial_reconciliation"
     }
   ],
-  "observations_count": 134,
-  "pending_review_count": 198,
+  "observations_count": 137,
+  "pending_review_count": 201,
   "publication_status": "VALIDATED_OBSERVATIONS",
   "schema_version": "bdbv-sitrep-feed-v1",
   "source_catalogue": "https://insp.cd/sitrep/",

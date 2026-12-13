@@ -1,0 +1,467 @@
+{
+  "candidates": [
+    {
+      "block_index": 47,
+      "candidate_id": "120-p03-b047-f4b5f38a48",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "*Il s’agit des décès confirmés survenus dans les différents CTE de la province qui sont en cours de ventilation pour être classifiés par zone de santé.",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 3,
+      "province_mentions": [],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "f4b5f38a484966f87b79e6df8bd9fbf8c62f774eca537cc93652c3ebd0cc8707",
+      "topic_tags": [
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 27,
+      "candidate_id": "120-p04-b027-dcfe130916",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "La surveillance maintient une bonne performance avec 100 % (372/372) des cas suspects investigués. Le taux de vérification des alertes est estimé à 86,2 % (1 658/1 923), nécessitant la poursuite des efforts pour réduire les alertes en attente de vérification. Plus de 9 alertes sur 10 sont rapportées par l’Ituri et le Nord-Kivu, tandis que…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 4,
+      "province_mentions": [
+        "Ituri",
+        "Nord-Kivu",
+        "Sud-Ubangi"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "dcfe1309161882ecbd3d6fbe9851973ca118730ea50887b09de112abd524c3f0",
+      "topic_tags": [
+        "surveillance_and_alerts"
+      ]
+    },
+    {
+      "block_index": 1,
+      "candidate_id": "120-p05-b001-b67e3edbfe",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "resource_constraint"
+      ],
+      "excerpt": "Renforcement du suivi des provinces et zones de santé à transmission active, particulièrement en Ituri, au Nord-Kivu et au Haut-Uélé, avec une attention portée aux foyers contribuant le plus aux nouveaux cas et aux décès communautaires ; Poursuite de la coordination avec les DPS et les partenaires techniques et financiers afin d’assurer u…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 5,
+      "province_mentions": [
+        "Bas-Uélé",
+        "Haut-Uélé",
+        "Ituri",
+        "Nord-Kivu",
+        "Sud-Ubangi",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "b67e3edbfe4d8eee23ee7cdb8e44065e44594606a0be400d6e4c3200f360647f",
+      "topic_tags": [
+        "contact_tracing",
+        "surveillance_and_alerts",
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 2,
+      "candidate_id": "120-p05-b002-7050992064",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "2.2. Point sur les activités de points de contrôle et points d’entrées (PoE/PoC) 2.2.1. Principales actions Quatre (4) alertes ont été notifiées aux différents PoE/PoC pour la journée du 11 septembre, dont trois (3) en Ituri et une (1) au Nord-Kivu. En Ituri, deux alertes des sujets vivants ont été notifiées aux PoC de Mankoko 2 (ZS de Ma…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 5,
+      "province_mentions": [
+        "Ituri",
+        "Nord-Kivu"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "7050992064a54ad2135d23c3041b833e80d02710b204225452c9fd4a31251035",
+      "topic_tags": [
+        "border_screening",
+        "surveillance_and_alerts",
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 13,
+      "candidate_id": "120-p06-b013-555174fe92",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "Nombre d’alertes notifiées 3 1 0 0 0 4 Nombre d’alertes vivantes validées (cas suspects) 1 1 0 0 0 2",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 6,
+      "province_mentions": [],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "555174fe92302f3a68ca156427002af3629276f28109cb7ec175703ea06eaa4e",
+      "topic_tags": [
+        "surveillance_and_alerts"
+      ]
+    },
+    {
+      "block_index": 18,
+      "candidate_id": "120-p06-b018-bfc36e9d5c",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "2.2.2. Défis Maintenir les bonnes performances de screening et de prise en charge des alertes aux PoE/PoC, tout en améliorant la complétude des rapports, particulièrement au Haut-Uélé (54,5 %) et au Sud-Kivu (55,5 %), et en renforçant la surveillance des mouvements de populations sur les principaux corridors afin de détecter précocement t…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 6,
+      "province_mentions": [
+        "Haut-Uélé",
+        "Sud-Kivu"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "bfc36e9d5c00d3b9157b9fd4055eca09e9f896c47b89228ad843edeffbc9f8c4",
+      "topic_tags": [
+        "border_screening",
+        "surveillance_and_alerts"
+      ]
+    },
+    {
+      "block_index": 19,
+      "candidate_id": "120-p06-b019-7acb69041b",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Ituri : 33 nouveaux résultats positifs (27 vivants et 6 décès) sur 237 nouveaux échantillons reçus et analysés (positivité : 13,9%) ; Nord-Kivu : 50 nouveaux résultats positifs (25 vivants et 25 décès) sur 237 échantillons analysés (positivité de 21,1%) ; Haut-Uélé : 6 nouveaux résultats positif…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 6,
+      "province_mentions": [
+        "Bas-Uélé",
+        "Haut-Uélé",
+        "Ituri",
+        "Nord-Kivu",
+        "Sud-Ubangi",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "7acb69041bce5d64dfd3baa5423ddf02dcf942b217205c548721834430622c8b",
+      "topic_tags": [
+        "laboratory",
+        "surveillance_and_alerts"
+      ]
+    },
+    {
+      "block_index": 1,
+      "candidate_id": "120-p07-b001-5e1144e4c6",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "activity_or_delivery"
+      ],
+      "excerpt": "2.4. Prévention et Contrôle de l'Infection (PCI/EDS) 2.4.1. Principales actions En Ituri, 26 rings ont été ouverts sur les 71 attendus (36,6 %), 178 ménages décontaminés sur 212 identifiés (84,0 %) et 11 FOSA décontaminées sur 11 (100 %). Quant aux EDS, 82 alertes ont été enregistrées dont 66 EDS réalisés (80,5 %) et 56 corps swabés ; Au …",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 7,
+      "province_mentions": [
+        "Bas-Uélé",
+        "Haut-Uélé",
+        "Ituri",
+        "Nord-Kivu",
+        "Sud-Ubangi",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "5e1144e4c69a4d7694a11cbb37e58747a222bf67b69fe81aea23585d52b17316",
+      "topic_tags": [
+        "ipc_and_burials",
+        "laboratory",
+        "service_continuity",
+        "surveillance_and_alerts"
+      ]
+    },
+    {
+      "block_index": 2,
+      "candidate_id": "120-p07-b002-a2bbadc01a",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "2.5. Prise en charge holistique 2.5.1. Principales actions En Ituri, 94 nouvelles admissions dans les différentes structures dédiées contre 77 sorties dont 11 guéries. Ainsi, 442 patients sont hospitalisés pour 1007 lits, soit un taux d’occupation de 43,9% ; 406/421 (96 %) patients ont bénéficié de repas chaud ; 12/12 (100 %) enfants sont…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 7,
+      "province_mentions": [
+        "Bas-Uélé",
+        "Haut-Uélé",
+        "Ituri",
+        "Nord-Kivu",
+        "Sud-Kivu",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "a2bbadc01a867639f0b36ca28d8606274471cfa25482d171a6b056b96c13e55a",
+      "topic_tags": [
+        "contact_tracing",
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 1,
+      "candidate_id": "120-p08-b001-4be6c3c1ae",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "2.5.2. Défis Résorber en priorité la sursaturation persistante des structures de prise en charge au Nord-Kivu (139,0 %) par l’augmentation et/ou la redistribution rapide des capacités d’isolement et de traitement, tout en maintenant la qualité de la prise en charge holistique dans les autres provinces. Renforcer parallèlement la préparati…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 8,
+      "province_mentions": [
+        "Nord-Kivu"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "4be6c3c1ae7ddbef2eafe58dff829712c6b47d11a5db4daa6e55cf8841fa913e",
+      "topic_tags": [
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 2,
+      "candidate_id": "120-p08-b002-38074f76f7",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "activity_or_delivery"
+      ],
+      "excerpt": "2.6. Vaccination et Prophylaxie Post-exposition 2.6.1. Principales actions À la Tshopo, 2 153 personnes ont été vaccinées à ce jour sur 11 703 TPL/PPL ciblés (18,4 %), dont 1 378 à Makiso-Kisangani, 312 à Kabondo, 298 à Mangobo, 122 à Tshopo et 43 à Lubunga ; 3 000 doses ont été déployées dans les zones de santé, le solde s'établissant à …",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 8,
+      "province_mentions": [
+        "Haut-Uélé",
+        "Ituri",
+        "Nord-Kivu",
+        "Sud-Ubangi",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "38074f76f72d1ec001c11e0fdb441538a615c6ef43213061445316fc1fa152bc",
+      "topic_tags": [
+        "community_engagement",
+        "contact_tracing",
+        "surveillance_and_alerts",
+        "treatment_capacity",
+        "vaccination"
+      ]
+    },
+    {
+      "block_index": 1,
+      "candidate_id": "120-p09-b001-4621cff6e9",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "feedbacks. Au Bas-Uélé, 395 personnes sensibilisées en milieu scolaire (Buta 290 et Monga 105) et briefing des RECO, CAC et CODESA de l'AS de Bambili. 2.7.2. Défis Renforcer la qualité et l’efficacité de l’engagement communautaire au-delà de la seule couverture des activités, particulièrement au Nord-Kivu, en améliorant la notification de…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 9,
+      "province_mentions": [
+        "Bas-Uélé",
+        "Nord-Kivu",
+        "Sud-Ubangi"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "4621cff6e95f296815c67264adb32ae7d355e12b8581c614c85513d9eee0cf7c",
+      "topic_tags": [
+        "community_engagement",
+        "contact_tracing",
+        "surveillance_and_alerts"
+      ]
+    },
+    {
+      "block_index": 2,
+      "candidate_id": "120-p09-b002-1dd7be7a99",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "activity_or_delivery"
+      ],
+      "excerpt": "2.8. Santé mentale et soutien psychosocial (SMSPS) 2.8.1. Principales actions En Ituri, 17 personnes parmi les nouveaux cas confirmés et 135 des 163 cas confirmés en cours de suivi (83 %) ont bénéficié d'interventions SMSPS, ainsi que 30 des 94 nouveaux suspects du jour (32 %) et 105 des 159 suspects en cours de suivi (66 %); 77 annonces …",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 9,
+      "province_mentions": [
+        "Haut-Uélé",
+        "Ituri",
+        "Nord-Kivu",
+        "Sud-Ubangi",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "1dd7be7a9946c87a18e2294a3bf1b152b9d86a9293ed1c41dfa263ab10899980",
+      "topic_tags": [
+        "contact_tracing",
+        "ipc_and_burials",
+        "laboratory",
+        "logistics_and_supplies",
+        "psychosocial_support",
+        "service_continuity",
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 1,
+      "candidate_id": "120-p10-b001-bf64e822c5",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "activity_or_delivery",
+        "resource_constraint"
+      ],
+      "excerpt": "Au Bas-Uélé, aucune donnée logistique n'a été transmise au cours des dernières 24 heures. 1.10.2 Défis majeurs Améliorer la capacité et la célérité des évacuations sanitaires, particulièrement en Ituri où seulement 42,4 % des transferts organisés ont été réalisés, tout en garantissant la disponibilité opérationnelle des ambulances, des in…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 10,
+      "province_mentions": [
+        "Bas-Uélé",
+        "Ituri",
+        "Sud-Ubangi"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "bf64e822c51e069894b558fd7016634d5fa2effbc5e808b20e5d48c42d735c96",
+      "topic_tags": [
+        "community_engagement",
+        "contact_tracing",
+        "laboratory",
+        "logistics_and_supplies",
+        "surveillance_and_alerts",
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 6,
+      "candidate_id": "120-p11-b006-90adbb7e9a",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "Les performances de la surveillance demeurent satisfaisantes, avec 100 % des cas suspects investigués et un taux de suivi des contacts de 87,5 %, globalement stable par rapport à la veille (87,6 %) et maintenu au-dessus du seuil de 85 %.",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 11,
+      "province_mentions": [],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "90adbb7e9a96387df39ef89a16db569c681cb6c56337a73c591d309ec1681f7d",
+      "topic_tags": [
+        "contact_tracing",
+        "surveillance_and_alerts"
+      ]
+    },
+    {
+      "block_index": 8,
+      "candidate_id": "120-p11-b008-d0f1aa204e",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "La transmission demeure soutenue en Ituri, au Nord-Kivu et au Haut-Uélé, tandis qu’elle reste sporadique dans la Tshopo. Le Bas-Uélé rapporte un nouveau cas confirmé après plus de 10 jours sans notification de cas, nécessitant le renforcement des investigations et de la surveillance autour de ce cas.",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 11,
+      "province_mentions": [
+        "Bas-Uélé",
+        "Haut-Uélé",
+        "Ituri",
+        "Nord-Kivu",
+        "Tshopo"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "d0f1aa204efea1ad3a7e039b69e1e95d26e4338221d673dc9026a3f48acb7aa6",
+      "topic_tags": [
+        "surveillance_and_alerts"
+      ]
+    },
+    {
+      "block_index": 9,
+      "candidate_id": "120-p11-b009-a0b8736d22",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [
+        "activity_or_delivery"
+      ],
+      "excerpt": "nationales, avec l'appui des partenaires, ont renforcé la riposte par la déclaration de l'urgence de santé publique de portée nationale puis continentale, accompagnée de la mobilisation des f d",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 11,
+      "province_mentions": [],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "a0b8736d228a6777046aef3eab073a2710c3d668b895c0f9203ed2e018b18536",
+      "topic_tags": []
+    },
+    {
+      "block_index": 12,
+      "candidate_id": "120-p11-b012-aa055c95d5",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "Le cas importé détecté au Sud-Ubangi demeure sous surveillance renforcée. Les actions de santé publique se poursuivent autour du cas, notamment l’investigation, le listage et le suivi des contacts ainsi que la recherche active d’éventuels cas secondaires, afin de prévenir l’établissement d’une transmission locale.",
+      "excerpt_truncated": false,
+      "geographic_status": "mentions_only_unverified",
+      "page": 11,
+      "province_mentions": [
+        "Sud-Ubangi"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "aa055c95d501fcc916ca46547a5308f6bf16b1774966691b44bac16c1e0ce03e",
+      "topic_tags": [
+        "contact_tracing",
+        "surveillance_and_alerts"
+      ]
+    },
+    {
+      "block_index": 13,
+      "candidate_id": "120-p11-b013-d237714cb8",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "Les interventions prioritaires doivent être davantage ciblées sur les foyers de transmission active, avec une attention particulière au Nord-Kivu, où l’augmentation rapide des capacités d’accueil des CT/CTE demeure prioritaire face à leur sursaturation, parallèlement au renforcement de la surveillance, de la PCI, de la prise en charge, de…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 11,
+      "province_mentions": [
+        "Nord-Kivu"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "d237714cb860525c80f03350aac2bb47fc8c4300b30c8f43f0e2c16a6639273b",
+      "topic_tags": [
+        "community_engagement",
+        "ipc_and_burials",
+        "logistics_and_supplies",
+        "surveillance_and_alerts",
+        "treatment_capacity"
+      ]
+    },
+    {
+      "block_index": 14,
+      "candidate_id": "120-p11-b014-31330b81d3",
+      "classification_method": "lexical_rules_v1",
+      "event_type_candidates": [],
+      "excerpt": "Le renforcement de la préparation et des capacités de détection et de réponse des provinces situées le long du corridor fluvial demeure essentiel, notamment à travers la surveillance des mouvements de populations, la fonctionnalité des PoE/PoC, la détection précoce des alertes et la coordination interprovinciale, afin de limiter le risque…",
+      "excerpt_truncated": true,
+      "geographic_status": "mentions_only_unverified",
+      "page": 11,
+      "province_mentions": [],
+      "review_status": "REVIEW_REQUIRED",
+      "source_text_sha256": "31330b81d388dc4a5efd7db1535b35c8319d6964e096cf5679a1d89e12a44c9c",
+      "topic_tags": [
+        "border_screening",
+        "surveillance_and_alerts"
+      ]
+    }
+  ],
+  "candidates_count": 20,
+  "date": "2026-09-11",
+  "event_type_counts": {
+    "activity_or_delivery": 5,
+    "resource_constraint": 2
+  },
+  "interpretation_policy": "Lexical categories and place names are leads, not verified findings; original PDF required for context.",
+  "narrative_blocks_examined": 27,
+  "pages": 12,
+  "pymupdf_version": "1.28.2",
+  "report_number": 120,
+  "schema_version": "bdbv-sitrep-narratives-v1",
+  "source_sha256": "c8739138f2f286304df1f79d3a92c73e21a21ac55c46e28fe6e5f1edb6205de7",
+  "source_url": "https://media.githubusercontent.com/media/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/raw/SitRep_MVE_120_2026.pdf",
+  "status": "CANDIDATE_EXTRACTION_REVIEW_REQUIRED",
+  "topics_counts": {
+    "border_screening": 3,
+    "community_engagement": 4,
+    "contact_tracing": 8,
+    "ipc_and_burials": 3,
+    "laboratory": 4,
+    "logistics_and_supplies": 3,
+    "psychosocial_support": 1,
+    "service_continuity": 2,
+    "surveillance_and_alerts": 15,
+    "treatment_capacity": 9,
+    "vaccination": 1
+  }
+}

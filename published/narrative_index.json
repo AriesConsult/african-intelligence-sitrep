@@ -1,13 +1,21 @@
 {
-  "cached_this_run": 11,
-  "candidates_total": 5250,
+  "cached_this_run": 191,
+  "candidates_total": 5307,
   "failures_this_run": [],
-  "generated_at": "2026-12-12T20:54:23.234354+00:00",
+  "generated_at": "2026-12-13T19:35:15.700895+00:00",
   "index_read_errors": [],
-  "new_processed_this_run": 1,
+  "new_processed_this_run": 3,
   "publication_policy": "REVIEW_ONLY: lexical tags must not be treated as independently verified events or causal interpretations.",
-  "registry_reports": 193,
+  "registry_reports": 194,
   "reports": [
+    {
+      "candidate_count": 19,
+      "date": "2026-12-11",
+      "report_number": 211,
+      "snapshot_path": "narrative_candidates/211_59dacf51c3ee.json",
+      "source_sha256": "59dacf51c3ee852705f0ccda3deb7b5c6cd4d4ce11730aa2875a5906b48ccfad",
+      "status": "CANDIDATE_EXTRACTION_REVIEW_REQUIRED"
+    },
     {
       "candidate_count": 20,
       "date": "2026-12-10",
@@ -713,6 +721,14 @@
       "status": "CANDIDATE_EXTRACTION_REVIEW_REQUIRED"
     },
     {
+      "candidate_count": 18,
+      "date": "2026-09-12",
+      "report_number": 121,
+      "snapshot_path": "narrative_candidates/121_bb679255a357.json",
+      "source_sha256": "bb679255a35706f724687a13076459d98a5a6a6d6ec10841aa9802b3233a156b",
+      "status": "CANDIDATE_EXTRACTION_REVIEW_REQUIRED"
+    },
+    {
       "candidate_count": 37,
       "date": "2026-09-12",
       "report_number": 121,
@@ -726,6 +742,14 @@
       "report_number": 120,
       "snapshot_path": "narrative_candidates/120_c21cfd2f7b42.json",
       "source_sha256": "c21cfd2f7b4268cf2ade65139877bf510d5ddd108079d2910062c2839cd3b38d",
+      "status": "CANDIDATE_EXTRACTION_REVIEW_REQUIRED"
+    },
+    {
+      "candidate_count": 20,
+      "date": "2026-09-11",
+      "report_number": 120,
+      "snapshot_path": "narrative_candidates/120_c8739138f2f2.json",
+      "source_sha256": "c8739138f2f286304df1f79d3a92c73e21a21ac55c46e28fe6e5f1edb6205de7",
       "status": "CANDIDATE_EXTRACTION_REVIEW_REQUIRED"
     },
     {
@@ -1593,6 +1617,6 @@
       "status": "CANDIDATE_EXTRACTION_REVIEW_REQUIRED"
     }
   ],
-  "reports_with_narrative_candidates": 198,
+  "reports_with_narrative_candidates": 201,
   "schema_version": "bdbv-narrative-index-v1"
 }

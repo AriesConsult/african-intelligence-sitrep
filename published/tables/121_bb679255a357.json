@@ -1,0 +1,687 @@
+{
+  "date": "2026-09-12",
+  "quality_flags": [
+    {
+      "province": "Bas-Uélé",
+      "reason": "table2_missing_province_total",
+      "table": 2
+    },
+    {
+      "province": "Ituri",
+      "reason": "table2_missing_province_total",
+      "table": 2
+    },
+    {
+      "province": "Sud-Ubangi",
+      "reason": "table2_missing_province_total",
+      "table": 2
+    },
+    {
+      "parsed": 30,
+      "reason": "table2_affected_healthzone_count_mismatch",
+      "reported": 62,
+      "table": 2
+    },
+    {
+      "reason": "table3_national_total_missing",
+      "table": 3
+    },
+    {
+      "reason": "table4_ambiguous_or_missing_header",
+      "table": 4
+    },
+    {
+      "reason": "table5_bad_province_columns",
+      "table": 5
+    },
+    {
+      "reason": "source_pdf_revision_blocked_pending_manual_review"
+    }
+  ],
+  "report_number": 121,
+  "schema_version": "bdbv-sitrep-tables-v1",
+  "source_role": "INSP original SitRep; corroborated by INRB archive",
+  "source_sha256": "bb679255a35706f724687a13076459d98a5a6a6d6ec10841aa9802b3233a156b",
+  "source_url": "https://media.githubusercontent.com/media/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/raw/SitRep_MVE_121_2026.pdf",
+  "status": "REVISION_REQUIRES_REVIEW",
+  "tables": {
+    "table_1": {
+      "flags": [],
+      "national": {
+        "cumulative_cases": 7200,
+        "cumulative_deaths": 3475,
+        "health_zones_affected": 62,
+        "health_zones_total": 167,
+        "new_cases_24h": 87,
+        "reported_cfr_pct": 48.3,
+        "scope": "DRC",
+        "source": {
+          "page": 2,
+          "source_row": 12,
+          "table_id": "p2-t3"
+        }
+      },
+      "reconciliation": "province counts sum to national totals; reported CFR independently matches",
+      "rows": [
+        {
+          "cumulative_cases": 5615,
+          "cumulative_deaths": 2559,
+          "health_zones_affected": 28,
+          "health_zones_total": 36,
+          "new_cases_24h": 44,
+          "reported_cfr_pct": 45.6,
+          "scope": "Ituri",
+          "source": {
+            "page": 2,
+            "source_row": 5,
+            "table_id": "p2-t3"
+          }
+        },
+        {
+          "cumulative_cases": 1269,
+          "cumulative_deaths": 786,
+          "health_zones_affected": 16,
+          "health_zones_total": 34,
+          "new_cases_24h": 37,
+          "reported_cfr_pct": 61.9,
+          "scope": "Nord-Kivu",
+          "source": {
+            "page": 2,
+            "source_row": 6,
+            "table_id": "p2-t3"
+          }
+        },
+        {
+          "cumulative_cases": 279,
+          "cumulative_deaths": 115,
+          "health_zones_affected": 6,
+          "health_zones_total": 13,
+          "new_cases_24h": 3,
+          "reported_cfr_pct": 41.2,
+          "scope": "Haut-Uélé",
+          "source": {
+            "page": 2,
+            "source_row": 7,
+            "table_id": "p2-t3"
+          }
+        },
+        {
+          "cumulative_cases": 28,
+          "cumulative_deaths": 10,
+          "health_zones_affected": 7,
+          "health_zones_total": 23,
+          "new_cases_24h": 3,
+          "reported_cfr_pct": 35.7,
+          "scope": "Tshopo",
+          "source": {
+            "page": 2,
+            "source_row": 8,
+            "table_id": "p2-t3"
+          }
+        },
+        {
+          "cumulative_cases": 3,
+          "cumulative_deaths": 1,
+          "health_zones_affected": 1,
+          "health_zones_total": 34,
+          "new_cases_24h": 0,
+          "reported_cfr_pct": 33.3,
+          "scope": "Sud-Kivu",
+          "source": {
+            "page": 2,
+            "source_row": 9,
+            "table_id": "p2-t3"
+          }
+        },
+        {
+          "cumulative_cases": 5,
+          "cumulative_deaths": 3,
+          "health_zones_affected": 3,
+          "health_zones_total": 11,
+          "new_cases_24h": 0,
+          "reported_cfr_pct": 60.0,
+          "scope": "Bas-Uélé",
+          "source": {
+            "page": 2,
+            "source_row": 10,
+            "table_id": "p2-t3"
+          }
+        },
+        {
+          "cumulative_cases": 1,
+          "cumulative_deaths": 1,
+          "health_zones_affected": 1,
+          "health_zones_total": 16,
+          "new_cases_24h": 0,
+          "reported_cfr_pct": 100.0,
+          "scope": "Sud-Ubangi",
+          "source": {
+            "page": 2,
+            "source_row": 11,
+            "table_id": "p2-t3"
+          }
+        }
+      ],
+      "status": "MACHINE_VALIDATED"
+    },
+    "table_2": {
+      "coverage_reconciliation": "all affected province totals and health-zone case/death sums required",
+      "flags": [
+        {
+          "province": "Bas-Uélé",
+          "reason": "table2_missing_province_total"
+        },
+        {
+          "province": "Ituri",
+          "reason": "table2_missing_province_total"
+        },
+        {
+          "province": "Sud-Ubangi",
+          "reason": "table2_missing_province_total"
+        },
+        {
+          "parsed": 30,
+          "reason": "table2_affected_healthzone_count_mismatch",
+          "reported": 62
+        }
+      ],
+      "note": "Health-zone cumulative fields only; daily merged PDF cells are not assigned to zones.",
+      "province_totals": [
+        {
+          "community_deaths_24h": 8,
+          "cte_deaths_24h": 4,
+          "cumulative_cases": 1269,
+          "cumulative_deaths": 786,
+          "deaths_24h": 12,
+          "health_zone": null,
+          "new_cases_24h": 37,
+          "province": "Nord-Kivu",
+          "reported_cfr_pct": 61.9,
+          "scope": "province",
+          "source": {
+            "page": 3,
+            "source_row": 24,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "community_deaths_24h": 0,
+          "cte_deaths_24h": 0,
+          "cumulative_cases": 279,
+          "cumulative_deaths": 115,
+          "deaths_24h": 0,
+          "health_zone": null,
+          "new_cases_24h": 3,
+          "province": "Haut-Uélé",
+          "reported_cfr_pct": 41.2,
+          "scope": "province",
+          "source": {
+            "page": 3,
+            "source_row": 58,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "community_deaths_24h": 0,
+          "cte_deaths_24h": 0,
+          "cumulative_cases": 28,
+          "cumulative_deaths": 10,
+          "deaths_24h": 0,
+          "health_zone": null,
+          "new_cases_24h": 3,
+          "province": "Tshopo",
+          "reported_cfr_pct": 35.7,
+          "scope": "province",
+          "source": {
+            "page": 3,
+            "source_row": 73,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "community_deaths_24h": 0,
+          "cte_deaths_24h": 0,
+          "cumulative_cases": 3,
+          "cumulative_deaths": 1,
+          "deaths_24h": 0,
+          "health_zone": null,
+          "new_cases_24h": 0,
+          "province": "Sud-Kivu",
+          "reported_cfr_pct": 33.3,
+          "scope": "province",
+          "source": {
+            "page": 3,
+            "source_row": 90,
+            "table_id": "p3-t8"
+          }
+        }
+      ],
+      "rows": [
+        {
+          "cumulative_cases": 222,
+          "cumulative_deaths": 162,
+          "health_zone": "Beni",
+          "province": "Nord-Kivu",
+          "reported_cfr_pct": 73.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 26,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 16,
+          "cumulative_deaths": 7,
+          "health_zone": "Biena",
+          "province": "Nord-Kivu",
+          "reported_cfr_pct": 43.8,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 28,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 236,
+          "cumulative_deaths": 152,
+          "health_zone": "Butembo",
+          "province": "Nord-Kivu",
+          "reported_cfr_pct": 64.4,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 30,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 1,
+          "cumulative_deaths": 0,
+          "health_zone": "Goma",
+          "province": "Nord-Kivu",
+          "reported_cfr_pct": 0.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 32,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 30,
+          "cumulative_deaths": 12,
+          "health_zone": "Kalunguta",
+          "province": "Nord-Kivu",
+          "reported_cfr_pct": 40.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 34,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 523,
+          "cumulative_deaths": 332,
+          "health_zone": "Katwa",
+          "province": "Nord-Kivu",
+          "reported_cfr_pct": 63.5,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 36,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 1,
+          "cumulative_deaths": 0,
+          "health_zone": "Kayna",
+          "province": "Nord-Kivu",
+          "reported_cfr_pct": 0.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 38,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 29,
+          "cumulative_deaths": 18,
+          "health_zone": "Kyondo",
+          "province": "Nord-Kivu",
+          "reported_cfr_pct": 62.1,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 40,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 15,
+          "cumulative_deaths": 7,
+          "health_zone": "Lubero",
+          "province": "Nord-Kivu",
+          "reported_cfr_pct": 46.7,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 42,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 19,
+          "cumulative_deaths": 9,
+          "health_zone": "Mabalako",
+          "province": "Nord-Kivu",
+          "reported_cfr_pct": 47.4,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 44,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 8,
+          "cumulative_deaths": 3,
+          "health_zone": "Manguredjipa",
+          "province": "Nord-Kivu",
+          "reported_cfr_pct": 37.5,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 46,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 20,
+          "cumulative_deaths": 8,
+          "health_zone": "Masereka",
+          "province": "Nord-Kivu",
+          "reported_cfr_pct": 40.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 48,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 115,
+          "cumulative_deaths": 62,
+          "health_zone": "Musienene",
+          "province": "Nord-Kivu",
+          "reported_cfr_pct": 53.9,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 50,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 6,
+          "cumulative_deaths": 2,
+          "health_zone": "Mutwanga",
+          "province": "Nord-Kivu",
+          "reported_cfr_pct": 33.3,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 52,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 11,
+          "cumulative_deaths": 7,
+          "health_zone": "Oicha",
+          "province": "Nord-Kivu",
+          "reported_cfr_pct": 63.6,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 54,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 17,
+          "cumulative_deaths": 5,
+          "health_zone": "Vuhovi",
+          "province": "Nord-Kivu",
+          "reported_cfr_pct": 29.4,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 56,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 32,
+          "cumulative_deaths": 14,
+          "health_zone": "Boma Mangbetu",
+          "province": "Haut-Uélé",
+          "reported_cfr_pct": 43.8,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 61,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 3,
+          "cumulative_deaths": 1,
+          "health_zone": "Gombari",
+          "province": "Haut-Uélé",
+          "reported_cfr_pct": 33.3,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 63,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 96,
+          "cumulative_deaths": 41,
+          "health_zone": "Isiro",
+          "province": "Haut-Uélé",
+          "reported_cfr_pct": 42.7,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 65,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 57,
+          "cumulative_deaths": 25,
+          "health_zone": "Pawa",
+          "province": "Haut-Uélé",
+          "reported_cfr_pct": 43.9,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 67,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 2,
+          "cumulative_deaths": 1,
+          "health_zone": "Rungu",
+          "province": "Haut-Uélé",
+          "reported_cfr_pct": 50.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 69,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 89,
+          "cumulative_deaths": 33,
+          "health_zone": "Wamba",
+          "province": "Haut-Uélé",
+          "reported_cfr_pct": 37.1,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 71,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 7,
+          "cumulative_deaths": 1,
+          "health_zone": "Bafwasende",
+          "province": "Tshopo",
+          "reported_cfr_pct": 14.3,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 75,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 4,
+          "cumulative_deaths": 1,
+          "health_zone": "Kabondo",
+          "province": "Tshopo",
+          "reported_cfr_pct": 25.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 77,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 1,
+          "cumulative_deaths": 0,
+          "health_zone": "Lubunga",
+          "province": "Tshopo",
+          "reported_cfr_pct": 0.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 79,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 10,
+          "cumulative_deaths": 5,
+          "health_zone": "Makiso-",
+          "province": "Tshopo",
+          "reported_cfr_pct": 50.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 81,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 4,
+          "cumulative_deaths": 2,
+          "health_zone": "Kisangani Mangobo",
+          "province": "Tshopo",
+          "reported_cfr_pct": 50.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 84,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 1,
+          "cumulative_deaths": 0,
+          "health_zone": "Tshopo",
+          "province": "Tshopo",
+          "reported_cfr_pct": 0.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 86,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 1,
+          "cumulative_deaths": 1,
+          "health_zone": "Wanie-Rukula",
+          "province": "Tshopo",
+          "reported_cfr_pct": 100.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 88,
+            "table_id": "p3-t8"
+          }
+        },
+        {
+          "cumulative_cases": 3,
+          "cumulative_deaths": 1,
+          "health_zone": "Miti-Murhesa",
+          "province": "Sud-Kivu",
+          "reported_cfr_pct": 33.3,
+          "scope": "health_zone",
+          "source": {
+            "page": 3,
+            "source_row": 92,
+            "table_id": "p3-t8"
+          }
+        }
+      ],
+      "status": "REVIEW_REQUIRED",
+      "unallocated_deaths": []
+    },
+    "table_3": {
+      "flags": [
+        {
+          "reason": "table3_national_total_missing"
+        }
+      ],
+      "national": null,
+      "note": "Only reporting provinces are summed; ND is never zero.",
+      "reporting_gaps": [],
+      "rows": [],
+      "status": "REVIEW_REQUIRED"
+    },
+    "table_4": {
+      "flags": [
+        {
+          "reason": "table4_ambiguous_or_missing_header"
+        }
+      ],
+      "rows": [],
+      "status": "REVIEW_REQUIRED"
+    },
+    "table_5": {
+      "flags": [
+        {
+          "reason": "table5_bad_province_columns"
+        }
+      ],
+      "rows": [],
+      "status": "REVIEW_REQUIRED"
+    }
+  },
+  "tables_available": 5,
+  "tables_machine_validated": 1
+}
