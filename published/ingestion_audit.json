@@ -1,12 +1,12 @@
 {
   "schema_version": "bdbv-ingestion-audit-v1",
-  "generated_at": "2026-12-16T01:24:54.362382+00:00",
+  "generated_at": "2026-12-16T16:09:11.815729+00:00",
   "assessment": "PARTIAL_VALIDATION",
   "collected": {
-    "registry_documents": 203,
-    "queue_documents_verified": 203,
-    "unique_report_numbers": 196,
-    "highest_report_number": 213,
+    "registry_documents": 204,
+    "queue_documents_verified": 204,
+    "unique_report_numbers": 197,
+    "highest_report_number": 214,
     "numbering_gaps_not_equivalent_to_missing_publications": [
       3,
       7,
@@ -28,9 +28,9 @@
     ]
   },
   "tables": {
-    "indexed_reports": 196,
+    "indexed_reports": 197,
     "validation_distribution": {
-      "0": 123,
+      "0": 124,
       "1": 39,
       "2": 21,
       "3": 9,
@@ -46,11 +46,11 @@
     },
     "rows_recovered": {
       "table_1": {
-        "records_with_rows": 108,
+        "records_with_rows": 109,
         "status_unavailable_from_index": true
       },
       "table_2": {
-        "records_with_rows": 105,
+        "records_with_rows": 106,
         "status_unavailable_from_index": true
       },
       "table_3": {
@@ -67,7 +67,7 @@
       }
     },
     "status_distribution": {
-      "PARTIAL_REVIEW_REQUIRED": 190,
+      "PARTIAL_REVIEW_REQUIRED": 191,
       "VALIDATED_WHERE_RECONCILED": 1,
       "REVISION_REQUIRES_REVIEW": 5
     }
@@ -98,22 +98,22 @@
   ],
   "narratives": {
     "status": "ALL_CATALOGUED_REPORTS_CLASSIFIED",
-    "reports_with_candidates": 203,
-    "candidate_blocks_for_review": 5357,
+    "reports_with_candidates": 204,
+    "candidate_blocks_for_review": 5374,
     "unclassified_report_numbers": [],
     "last_run_failures": [],
     "all_candidates_require_review": true
   },
   "original_pdf_archives": {
     "status": "PARTIAL",
-    "archived_document_hashes": 202,
-    "latest_report_hashes": 196,
+    "archived_document_hashes": 203,
+    "latest_report_hashes": 197,
     "remaining_latest_hashes": 1,
     "unarchived_report_keys": [
-      "213:d0ad9e1bbe227c91a04d2ded9b9ad0db9bba118e3873555c67b8a0a3249ccee1"
+      "214:d493317a6ca3853f552ad7a86b3382b222a6ff2d94f4619cd3ed34c69ba93093"
     ],
     "malformed_archive_index_keys": [],
-    "release_count": 31,
+    "release_count": 32,
     "note": "Immutable GitHub Release inventory; archive asset checksums are in embedded manifests."
   }
 }
