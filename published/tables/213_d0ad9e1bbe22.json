@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-13",
+  "quality_flags": [
+    {
+      "reason": "table1_missing_provincial_or_national_totals",
+      "table": 1
+    },
+    {
+      "reason": "table2_continuation_not_extractable",
+      "table": 2
+    },
+    {
+      "province": "Haut-Uélé",
+      "reason": "table3_inconsistent_pipeline",
+      "table": 3
+    },
+    {
+      "province": "Bas-Uélé",
+      "reason": "table3_inconsistent_pipeline",
+      "table": 3
+    },
+    {
+      "province": "Ituri",
+      "reason": "table3_inconsistent_pipeline",
+      "table": 3
+    },
+    {
+      "province": "Nord-Kivu",
+      "reason": "table3_inconsistent_pipeline",
+      "table": 3
+    },
+    {
+      "province": "Nord-Ubangi",
+      "reason": "table3_inconsistent_pipeline",
+      "table": 3
+    },
+    {
+      "province": "Sud-Ubangi",
+      "reason": "table3_inconsistent_pipeline",
+      "table": 3
+    },
+    {
+      "province": "Tshopo",
+      "reason": "table3_inconsistent_pipeline",
+      "table": 3
+    },
+    {
+      "reason": "table3_national_total_missing",
+      "table": 3
+    },
+    {
+      "reason": "table4_missing_national_or_provinces",
+      "table": 4
+    },
+    {
+      "number": 5,
+      "reason": "table_missing"
+    }
+  ],
+  "report_number": 213,
+  "schema_version": "bdbv-sitrep-tables-v1",
+  "source_role": "INSP original SitRep; corroborated by INRB archive",
+  "source_sha256": "d0ad9e1bbe227c91a04d2ded9b9ad0db9bba118e3873555c67b8a0a3249ccee1",
+  "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N213_13-12-2026_VF.pdf",
+  "status": "PARTIAL_REVIEW_REQUIRED",
+  "tables": {
+    "table_1": {
+      "flags": [
+        {
+          "reason": "table1_missing_provincial_or_national_totals"
+        }
+      ],
+      "rows": [
+        {
+          "cumulative_cases": 8605,
+          "cumulative_deaths": 4104,
+          "health_zones_affected": 28,
+          "health_zones_total": 36,
+          "new_cases_24h": 15,
+          "reported_cfr_pct": 47.7,
+          "scope": "Ituri",
+          "source": {
+            "page": 2,
+            "source_row": 4,
+            "table_id": "p2-t3"
+          }
+        },
+        {
+          "cumulative_cases": 3914,
+          "cumulative_deaths": 2233,
+          "health_zones_affected": 18,
+          "health_zones_total": 34,
+          "new_cases_24h": 51,
+          "reported_cfr_pct": 57.1,
+          "scope": "Nord-Kivu",
+          "source": {
+            "page": 2,
+            "source_row": 5,
+            "table_id": "p2-t3"
+          }
+        },
+        {
+          "cumulative_cases": 609,
+          "cumulative_deaths": 252,
+          "health_zones_affected": 8,
+          "health_zones_total": 13,
+          "new_cases_24h": 1,
+          "reported_cfr_pct": 41.4,
+          "scope": "Haut-Uélé",
+          "source": {
+            "page": 2,
+            "source_row": 6,
+            "table_id": "p2-t3"
+          }
+        },
+        {
+          "cumulative_cases": 121,
+          "cumulative_deaths": 38,
+          "health_zones_affected": 7,
+          "health_zones_total": 23,
+          "new_cases_24h": 0,
+          "reported_cfr_pct": 31.4,
+          "scope": "Tshopo",
+          "source": {
+            "page": 2,
+            "source_row": 7,
+            "table_id": "p2-t3"
+          }
+        },
+        {
+          "cumulative_cases": 3,
+          "cumulative_deaths": 1,
+          "health_zones_affected": 1,
+          "health_zones_total": 34,
+          "new_cases_24h": 0,
+          "reported_cfr_pct": 33.3,
+          "scope": "Sud-Kivu",
+          "source": {
+            "page": 2,
+            "source_row": 8,
+            "table_id": "p2-t3"
+          }
+        },
+        {
+          "cumulative_cases": 13,
+          "cumulative_deaths": 4,
+          "health_zones_affected": 4,
+          "health_zones_total": 11,
+          "new_cases_24h": 0,
+          "reported_cfr_pct": 30.8,
+          "scope": "Bas-Uélé",
+          "source": {
+            "page": 2,
+            "source_row": 9,
+            "table_id": "p2-t3"
+          }
+        },
+        {
+          "cumulative_cases": 2,
+          "cumulative_deaths": 1,
+          "health_zones_affected": 1,
+          "health_zones_total": 16,
+          "new_cases_24h": 0,
+          "reported_cfr_pct": 50.0,
+          "scope": "Sud-Ubangi",
+          "source": {
+            "page": 2,
+            "source_row": 10,
+            "table_id": "p2-t3"
+          }
+        },
+        {
+          "cumulative_cases": 11,
+          "cumulative_deaths": 2,
+          "health_zones_affected": 2,
+          "health_zones_total": 11,
+          "new_cases_24h": 0,
+          "reported_cfr_pct": 18.2,
+          "scope": "Nord-Ubangi",
+          "source": {
+            "page": 2,
+            "source_row": 11,
+            "table_id": "p2-t3"
+          }
+        }
+      ],
+      "status": "REVIEW_REQUIRED"
+    },
+    "table_2": {
+      "flags": [
+        {
+          "reason": "table2_continuation_not_extractable"
+        }
+      ],
+      "rows": [],
+      "status": "REVIEW_REQUIRED"
+    },
+    "table_3": {
+      "flags": [
+        {
+          "province": "Haut-Uélé",
+          "reason": "table3_inconsistent_pipeline"
+        },
+        {
+          "province": "Bas-Uélé",
+          "reason": "table3_inconsistent_pipeline"
+        },
+        {
+          "province": "Ituri",
+          "reason": "table3_inconsistent_pipeline"
+        },
+        {
+          "province": "Nord-Kivu",
+          "reason": "table3_inconsistent_pipeline"
+        },
+        {
+          "province": "Nord-Ubangi",
+          "reason": "table3_inconsistent_pipeline"
+        },
+        {
+          "province": "Sud-Ubangi",
+          "reason": "table3_inconsistent_pipeline"
+        },
+        {
+          "province": "Tshopo",
+          "reason": "table3_inconsistent_pipeline"
+        },
+        {
+          "reason": "table3_national_total_missing"
+        }
+      ],
+      "national": null,
+      "note": "Only reporting provinces are summed; ND is never zero.",
+      "reporting_gaps": [],
+      "rows": [],
+      "status": "REVIEW_REQUIRED"
+    },
+    "table_4": {
+      "flags": [
+        {
+          "reason": "table4_missing_national_or_provinces"
+        }
+      ],
+      "national": null,
+      "note": "Coordinates derived from printed header; ND omitted, never zero. Zero contacts => undefined rate.",
+      "reporting_gaps": [],
+      "rows": [],
+      "status": "REVIEW_REQUIRED"
+    }
+  },
+  "tables_available": 4,
+  "tables_machine_validated": 0
+}
