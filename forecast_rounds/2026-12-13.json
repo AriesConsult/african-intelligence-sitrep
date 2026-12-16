@@ -1,0 +1,142 @@
+{
+  "schema_version": "ai-bdbv-national-forecasts-v1",
+  "reference_date": "2026-12-13",
+  "issued_at": "2026-12-16T01:25:22.073Z",
+  "source_latest_report": "2026-12-13",
+  "source_revision": "9b73d9bc305dd1e78d3e6de23140440008228ab1",
+  "input_sha256": "92c77a7d7a23593f77e9b06512a3172058595ec24645e9b0deaa461b74deed18",
+  "forecasts": [
+    {
+      "horizon": 1,
+      "week_end": "2026-12-20",
+      "metrics": {
+        "cases": [
+          {
+            "model": "baseline",
+            "estimate": 438.00000000000006,
+            "count": 20,
+            "range": [
+              344.4426229508196,
+              556.8958333333336
+            ]
+          },
+          {
+            "model": "damped_trend",
+            "estimate": 435.38857729379873,
+            "count": 12,
+            "range": [
+              341.3375330595237,
+              555.2784445239138
+            ]
+          }
+        ],
+        "deaths": [
+          {
+            "model": "baseline",
+            "estimate": 251.00000000000003,
+            "count": 20,
+            "range": [
+              146.91304347826087,
+              428.33333333333337
+            ]
+          },
+          {
+            "model": "damped_trend",
+            "estimate": 253.05754120507916,
+            "count": 12,
+            "range": [
+              200.86063860717834,
+              318.75146164466366
+            ]
+          }
+        ],
+        "rt": [
+          {
+            "model": "baseline",
+            "estimate": 0.9550403472572613,
+            "count": 20,
+            "range": [
+              0.30801433601015515,
+              1.9221260456996383
+            ]
+          },
+          {
+            "model": "damped_trend",
+            "estimate": 0.9517410892636311,
+            "count": 12,
+            "range": [
+              0.8441228622647714,
+              1.0656396368524945
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "horizon": 2,
+      "week_end": "2026-12-27",
+      "metrics": {
+        "cases": [
+          {
+            "model": "baseline",
+            "estimate": 438.00000000000006,
+            "count": 17,
+            "range": [
+              293.1989528795811,
+              654.0703125000002
+            ]
+          },
+          {
+            "model": "damped_trend",
+            "estimate": 434.0886970666257,
+            "count": 10,
+            "range": [
+              386.0418589798538,
+              488.1000028112914
+            ]
+          }
+        ],
+        "deaths": [
+          {
+            "model": "baseline",
+            "estimate": 251.00000000000003,
+            "count": 17,
+            "range": [
+              105.82608695652172,
+              593.4615384615387
+            ]
+          },
+          {
+            "model": "damped_trend",
+            "estimate": 254.0926030761179,
+            "count": 10,
+            "range": [
+              191.36295327282232,
+              337.2784212709603
+            ]
+          }
+        ],
+        "rt": [
+          {
+            "model": "baseline",
+            "estimate": 0.9550403472572613,
+            "count": 17,
+            "range": [
+              0,
+              4.047012516736054
+            ]
+          },
+          {
+            "model": "damped_trend",
+            "estimate": 0.9500935487467578,
+            "count": 10,
+            "range": [
+              0.7994154712933552,
+              1.1133889918876605
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
