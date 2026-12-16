@@ -1,0 +1,1291 @@
+{
+  "schema_version": "ai-bdbv-hub-forecasts-v1",
+  "editorial_cutoff": "2026-12-16T01:30:37+00:00",
+  "hub_revision": "e20024ddc6ae695d5f167cbbb701f62f0ff6c1a3",
+  "hub_revision_utc": "2026-12-15T19:29:29Z",
+  "reference_date": "2026-12-19",
+  "target": "wk inc confirmed cases",
+  "date_basis": "Week of symptom onset, Sunday to Saturday",
+  "interval_method": "90% prediction interval, empirical 5th and 95th percentiles (linear interpolation)",
+  "coverage_scope": "Selected public models and locations only. Missing rows indicate unavailable model output.",
+  "models": {
+    "MOBS-GLEAM_BDBV": {
+      "method": "Mechanistic metapopulation model",
+      "source_url": "https://github.com/InsightNet-US/BDBV-Modeling-Hub/blob/e20024ddc6ae695d5f167cbbb701f62f0ff6c1a3/model-output/MOBS-GLEAM_BDBV/2026-12-19-MOBS-GLEAM_BDBV.csv",
+      "method_url": "https://github.com/InsightNet-US/BDBV-Modeling-Hub/blob/e20024ddc6ae695d5f167cbbb701f62f0ff6c1a3/model-metadata/MOBS-GLEAM_BDBV.yml",
+      "latest_file_commit_utc": "2026-12-15T15:03:00Z",
+      "license": "CC-BY-4.0",
+      "sha256": "dc21cd6a3999dacbdd850222ae609e3a631d04e440ed837fb72b275d83e8554c",
+      "rows": [
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-11-21",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": -4,
+          "samples": 100,
+          "median": 515.0,
+          "interval_90": [
+            413.0,
+            599.05
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-11-28",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": -3,
+          "samples": 100,
+          "median": 500.5,
+          "interval_90": [
+            387.9,
+            642.4
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-12-05",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": -2,
+          "samples": 100,
+          "median": 501.5,
+          "interval_90": [
+            400.65,
+            668.15
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-12-12",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": -1,
+          "samples": 100,
+          "median": 528.0,
+          "interval_90": [
+            388.9,
+            742.2
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-12-19",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": 0,
+          "samples": 100,
+          "median": 551.5,
+          "interval_90": [
+            361.85,
+            777.2
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-12-26",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": 1,
+          "samples": 100,
+          "median": 554.0,
+          "interval_90": [
+            366.5,
+            835.75
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2027-01-02",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": 2,
+          "samples": 100,
+          "median": 579.0,
+          "interval_90": [
+            378.65,
+            906.95
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2027-01-09",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": 3,
+          "samples": 100,
+          "median": 584.0,
+          "interval_90": [
+            373.75,
+            879.05
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-11-21",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": -4,
+          "samples": 100,
+          "median": 22.0,
+          "interval_90": [
+            7.9,
+            40.0
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-11-28",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": -3,
+          "samples": 100,
+          "median": 20.0,
+          "interval_90": [
+            7.95,
+            40.05
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-12-05",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": -2,
+          "samples": 100,
+          "median": 21.0,
+          "interval_90": [
+            7.9,
+            40.0
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-12-12",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": -1,
+          "samples": 100,
+          "median": 20.5,
+          "interval_90": [
+            5.9,
+            39.05
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-12-19",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": 0,
+          "samples": 100,
+          "median": 20.0,
+          "interval_90": [
+            3.95,
+            41.0
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-12-26",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": 1,
+          "samples": 100,
+          "median": 18.0,
+          "interval_90": [
+            2.0,
+            42.1
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2027-01-02",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": 2,
+          "samples": 100,
+          "median": 18.5,
+          "interval_90": [
+            2.95,
+            48.1
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2027-01-09",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": 3,
+          "samples": 100,
+          "median": 17.5,
+          "interval_90": [
+            0.95,
+            45.05
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-11-21",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": -4,
+          "samples": 100,
+          "median": 227.0,
+          "interval_90": [
+            178.0,
+            285.05
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-11-28",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": -3,
+          "samples": 100,
+          "median": 206.5,
+          "interval_90": [
+            154.0,
+            258.1
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-12-05",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": -2,
+          "samples": 100,
+          "median": 204.0,
+          "interval_90": [
+            141.0,
+            266.9
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-12-12",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": -1,
+          "samples": 100,
+          "median": 199.0,
+          "interval_90": [
+            128.35,
+            306.1
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-12-19",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": 0,
+          "samples": 100,
+          "median": 205.0,
+          "interval_90": [
+            124.0,
+            325.3
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-12-26",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": 1,
+          "samples": 100,
+          "median": 196.0,
+          "interval_90": [
+            112.7,
+            312.0
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2027-01-02",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": 2,
+          "samples": 100,
+          "median": 196.5,
+          "interval_90": [
+            99.7,
+            349.4
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2027-01-09",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": 3,
+          "samples": 100,
+          "median": 198.0,
+          "interval_90": [
+            98.85,
+            353.1
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-11-21",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": -4,
+          "samples": 100,
+          "median": 242.0,
+          "interval_90": [
+            186.95,
+            293.4
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-11-28",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": -3,
+          "samples": 100,
+          "median": 252.0,
+          "interval_90": [
+            183.55,
+            330.05
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-12-05",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": -2,
+          "samples": 100,
+          "median": 260.5,
+          "interval_90": [
+            200.9,
+            330.2
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-12-12",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": -1,
+          "samples": 100,
+          "median": 274.5,
+          "interval_90": [
+            191.95,
+            352.0
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-12-19",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": 0,
+          "samples": 100,
+          "median": 287.0,
+          "interval_90": [
+            181.85,
+            397.05
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-12-26",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": 1,
+          "samples": 100,
+          "median": 298.0,
+          "interval_90": [
+            170.95,
+            460.1
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2027-01-02",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": 2,
+          "samples": 100,
+          "median": 330.5,
+          "interval_90": [
+            220.95,
+            482.3
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2027-01-09",
+          "forecast_date": "2026-12-14",
+          "horizon_weeks": 3,
+          "samples": 100,
+          "median": 330.5,
+          "interval_90": [
+            176.65,
+            525.05
+          ]
+        }
+      ]
+    },
+    "ACCIDDA-Chromantis": {
+      "method": "Reporting-delay nowcast and statistical forecast ensemble",
+      "source_url": "https://github.com/InsightNet-US/BDBV-Modeling-Hub/blob/e20024ddc6ae695d5f167cbbb701f62f0ff6c1a3/model-output/ACCIDDA-Chromantis/2026-12-19-ACCIDDA-Chromantis.csv",
+      "method_url": "https://github.com/InsightNet-US/BDBV-Modeling-Hub/blob/e20024ddc6ae695d5f167cbbb701f62f0ff6c1a3/model-metadata/ACCIDDA-Chromantis.yml",
+      "latest_file_commit_utc": "2026-12-15T18:02:08Z",
+      "license": "CC-BY-4.0",
+      "sha256": "a662a9dae3ffd2023225d4461457ccadeba9d33e9136a72021625020c08afa32",
+      "rows": [
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-11-21",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -4,
+          "samples": 100,
+          "median": 520.5,
+          "interval_90": [
+            507.0,
+            542.05
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-11-28",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -3,
+          "samples": 100,
+          "median": 472.5,
+          "interval_90": [
+            449.0,
+            515.0
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-12-05",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -2,
+          "samples": 100,
+          "median": 501.0,
+          "interval_90": [
+            454.95,
+            579.25
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-12-12",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -1,
+          "samples": 100,
+          "median": 454.0,
+          "interval_90": [
+            338.85,
+            623.1
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-12-19",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 0,
+          "samples": 100,
+          "median": 430.0,
+          "interval_90": [
+            297.85,
+            633.85
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-12-26",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 1,
+          "samples": 100,
+          "median": 416.0,
+          "interval_90": [
+            282.7,
+            642.75
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2027-01-02",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 2,
+          "samples": 100,
+          "median": 408.5,
+          "interval_90": [
+            267.65,
+            642.75
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2027-01-09",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 3,
+          "samples": 100,
+          "median": 399.0,
+          "interval_90": [
+            253.6,
+            639.6
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-11-21",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -4,
+          "samples": 100,
+          "median": 34.0,
+          "interval_90": [
+            33.0,
+            38.0
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-11-28",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -3,
+          "samples": 100,
+          "median": 22.0,
+          "interval_90": [
+            20.0,
+            26.05
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-12-05",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -2,
+          "samples": 100,
+          "median": 10.0,
+          "interval_90": [
+            5.0,
+            23.0
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-12-12",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -1,
+          "samples": 100,
+          "median": 13.0,
+          "interval_90": [
+            6.0,
+            43.15
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-12-19",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 0,
+          "samples": 100,
+          "median": 12.0,
+          "interval_90": [
+            3.0,
+            31.15
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-12-26",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 1,
+          "samples": 100,
+          "median": 10.0,
+          "interval_90": [
+            1.95,
+            32.1
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2027-01-02",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 2,
+          "samples": 100,
+          "median": 9.0,
+          "interval_90": [
+            1.0,
+            33.05
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2027-01-09",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 3,
+          "samples": 100,
+          "median": 8.5,
+          "interval_90": [
+            0.0,
+            34.05
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-11-21",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -4,
+          "samples": 100,
+          "median": 240.0,
+          "interval_90": [
+            235.0,
+            252.1
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-11-28",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -3,
+          "samples": 100,
+          "median": 209.5,
+          "interval_90": [
+            198.0,
+            233.05
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-12-05",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -2,
+          "samples": 100,
+          "median": 213.5,
+          "interval_90": [
+            191.0,
+            258.0
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-12-12",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -1,
+          "samples": 100,
+          "median": 180.0,
+          "interval_90": [
+            125.6,
+            282.5
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-12-19",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 0,
+          "samples": 100,
+          "median": 169.5,
+          "interval_90": [
+            97.9,
+            280.2
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-12-26",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 1,
+          "samples": 100,
+          "median": 167.5,
+          "interval_90": [
+            82.85,
+            282.25
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2027-01-02",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 2,
+          "samples": 100,
+          "median": 160.5,
+          "interval_90": [
+            71.9,
+            281.35
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2027-01-09",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 3,
+          "samples": 100,
+          "median": 155.5,
+          "interval_90": [
+            68.6,
+            281.35
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-11-21",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -4,
+          "samples": 100,
+          "median": 237.5,
+          "interval_90": [
+            229.0,
+            249.0
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-11-28",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -3,
+          "samples": 100,
+          "median": 235.0,
+          "interval_90": [
+            222.95,
+            252.1
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-12-05",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -2,
+          "samples": 100,
+          "median": 272.0,
+          "interval_90": [
+            240.0,
+            317.35
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-12-12",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -1,
+          "samples": 100,
+          "median": 248.5,
+          "interval_90": [
+            145.7,
+            353.0
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-12-19",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 0,
+          "samples": 100,
+          "median": 239.0,
+          "interval_90": [
+            152.8,
+            342.35
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-12-26",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 1,
+          "samples": 100,
+          "median": 240.5,
+          "interval_90": [
+            138.8,
+            356.25
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2027-01-02",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 2,
+          "samples": 100,
+          "median": 239.5,
+          "interval_90": [
+            131.8,
+            363.45
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2027-01-09",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 3,
+          "samples": 100,
+          "median": 234.5,
+          "interval_90": [
+            126.85,
+            364.0
+          ]
+        }
+      ]
+    },
+    "seabbs-rwnowcast": {
+      "method": "Reporting-delay nowcast and random-walk forecast baseline",
+      "source_url": "https://github.com/InsightNet-US/BDBV-Modeling-Hub/blob/e20024ddc6ae695d5f167cbbb701f62f0ff6c1a3/model-output/seabbs-rwnowcast/2026-12-19-seabbs-rwnowcast.csv",
+      "method_url": "https://github.com/InsightNet-US/BDBV-Modeling-Hub/blob/e20024ddc6ae695d5f167cbbb701f62f0ff6c1a3/model-metadata/seabbs-rwnowcast.yml",
+      "latest_file_commit_utc": "2026-12-15T19:06:59Z",
+      "license": "CC-BY-4.0",
+      "sha256": "840ebc45e0fda756b2d97043b4a5ef7ad0e323f1146b0b7f84209d94d70ebfaa",
+      "rows": [
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-11-21",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -4,
+          "samples": 100,
+          "median": 524.5,
+          "interval_90": [
+            505.0,
+            578.0
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-11-28",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -3,
+          "samples": 100,
+          "median": 488.0,
+          "interval_90": [
+            455.95,
+            551.15
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-12-05",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -2,
+          "samples": 100,
+          "median": 547.5,
+          "interval_90": [
+            444.85,
+            767.2
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-12-12",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -1,
+          "samples": 100,
+          "median": 468.5,
+          "interval_90": [
+            235.6,
+            797.65
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-12-19",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 0,
+          "samples": 100,
+          "median": 443.5,
+          "interval_90": [
+            212.65,
+            832.45
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2026-12-26",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 1,
+          "samples": 100,
+          "median": 447.5,
+          "interval_90": [
+            188.9,
+            954.7
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2027-01-02",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 2,
+          "samples": 100,
+          "median": 482.0,
+          "interval_90": [
+            191.15,
+            931.3
+          ]
+        },
+        {
+          "location": "CD",
+          "location_name": "DRC",
+          "target_end_date": "2027-01-09",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 3,
+          "samples": 100,
+          "median": 458.5,
+          "interval_90": [
+            221.15,
+            1039.05
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-11-21",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -4,
+          "samples": 100,
+          "median": 34.0,
+          "interval_90": [
+            33.0,
+            39.0
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-11-28",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -3,
+          "samples": 100,
+          "median": 21.0,
+          "interval_90": [
+            20.0,
+            24.05
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-12-05",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -2,
+          "samples": 100,
+          "median": 6.0,
+          "interval_90": [
+            5.0,
+            9.0
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-12-12",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -1,
+          "samples": 100,
+          "median": 12.0,
+          "interval_90": [
+            4.0,
+            32.15
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-12-19",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 0,
+          "samples": 100,
+          "median": 11.5,
+          "interval_90": [
+            3.0,
+            29.25
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2026-12-26",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 1,
+          "samples": 100,
+          "median": 12.0,
+          "interval_90": [
+            3.0,
+            33.0
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2027-01-02",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 2,
+          "samples": 100,
+          "median": 12.5,
+          "interval_90": [
+            3.0,
+            37.0
+          ]
+        },
+        {
+          "location": "CD-HU",
+          "location_name": "Haut-Uélé",
+          "target_end_date": "2027-01-09",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 3,
+          "samples": 100,
+          "median": 10.0,
+          "interval_90": [
+            4.95,
+            39.3
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-11-21",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -4,
+          "samples": 100,
+          "median": 240.0,
+          "interval_90": [
+            234.0,
+            269.15
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-11-28",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -3,
+          "samples": 100,
+          "median": 213.0,
+          "interval_90": [
+            198.95,
+            236.05
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-12-05",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -2,
+          "samples": 100,
+          "median": 232.0,
+          "interval_90": [
+            192.95,
+            288.2
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-12-12",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -1,
+          "samples": 100,
+          "median": 152.5,
+          "interval_90": [
+            102.0,
+            232.05
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-12-19",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 0,
+          "samples": 100,
+          "median": 151.5,
+          "interval_90": [
+            92.85,
+            249.15
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2026-12-26",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 1,
+          "samples": 100,
+          "median": 150.0,
+          "interval_90": [
+            89.9,
+            270.05
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2027-01-02",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 2,
+          "samples": 100,
+          "median": 158.5,
+          "interval_90": [
+            76.7,
+            299.5
+          ]
+        },
+        {
+          "location": "CD-IT",
+          "location_name": "Ituri",
+          "target_end_date": "2027-01-09",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 3,
+          "samples": 100,
+          "median": 146.0,
+          "interval_90": [
+            65.8,
+            311.5
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-11-21",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -4,
+          "samples": 100,
+          "median": 239.5,
+          "interval_90": [
+            229.0,
+            275.1
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-11-28",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -3,
+          "samples": 100,
+          "median": 244.5,
+          "interval_90": [
+            223.95,
+            290.0
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-12-05",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -2,
+          "samples": 100,
+          "median": 303.0,
+          "interval_90": [
+            231.95,
+            502.7
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-12-12",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": -1,
+          "samples": 100,
+          "median": 269.5,
+          "interval_90": [
+            76.95,
+            619.55
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-12-19",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 0,
+          "samples": 100,
+          "median": 251.0,
+          "interval_90": [
+            68.7,
+            617.0
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2026-12-26",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 1,
+          "samples": 100,
+          "median": 246.5,
+          "interval_90": [
+            60.8,
+            710.55
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2027-01-02",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 2,
+          "samples": 100,
+          "median": 257.0,
+          "interval_90": [
+            78.0,
+            748.45
+          ]
+        },
+        {
+          "location": "CD-NK",
+          "location_name": "Nord-Kivu",
+          "target_end_date": "2027-01-09",
+          "forecast_date": "2026-12-15",
+          "horizon_weeks": 3,
+          "samples": 100,
+          "median": 263.5,
+          "interval_90": [
+            67.95,
+            765.55
+          ]
+        }
+      ]
+    }
+  }
+}
