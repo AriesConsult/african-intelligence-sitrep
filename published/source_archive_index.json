@@ -1180,6 +1180,16 @@
       "source_sha256": "904dcfe25e5607e945d95e6ea649f5143125a458a1fe90fae61828cd48f4c86d",
       "source_url": "https://insp.cd/wp-content/uploads/2026/09/SitRep_MVEBDB_127_18_09_2026.pdf"
     },
+    "127:d3a42fee0fbb298dc325d7463ab15a4757f5c639446deea75525e46752cee547": {
+      "archive_member": "SitRep_127_d3a42fee0fbb.pdf",
+      "download_url": "https://github.com/AriesConsult/african-intelligence-sitrep/releases/download/bdbv-sitrep-originals-50612942647/original_sitreps.zip",
+      "pdf_bytes": 837995,
+      "release_tag": "bdbv-sitrep-originals-50612942647",
+      "report_date": "2026-09-18",
+      "report_number": 127,
+      "source_sha256": "d3a42fee0fbb298dc325d7463ab15a4757f5c639446deea75525e46752cee547",
+      "source_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/raw/SitRep_MVE_127_2026.pdf"
+    },
     "128:6c7bf6004826c3f4809ee9384dbfe52938ab65d6aa56bd56e89d6db8f397ba8d": {
       "archive_member": "SitRep_128_6c7bf6004826.pdf",
       "download_url": "https://github.com/AriesConsult/african-intelligence-sitrep/releases/download/bdbv-sitrep-originals-42413796114/original_sitreps.zip",
@@ -2069,10 +2079,20 @@
       "report_number": 217,
       "source_sha256": "feedcb4c598b3244f7cbc046354e05097f8e2c70551202f80ccc7ef4cd8194d1",
       "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N217_17-12-2026-1.pdf"
+    },
+    "218:b13e71282e53b3e729050d53210a41a14b1dfc7954ddd4db30930bac6b14e4e2": {
+      "archive_member": "SitRep_218_b13e71282e53.pdf",
+      "download_url": "https://github.com/AriesConsult/african-intelligence-sitrep/releases/download/bdbv-sitrep-originals-50612942647/original_sitreps.zip",
+      "pdf_bytes": 951411,
+      "release_tag": "bdbv-sitrep-originals-50612942647",
+      "report_date": "2026-12-18",
+      "report_number": 218,
+      "source_sha256": "b13e71282e53b3e729050d53210a41a14b1dfc7954ddd4db30930bac6b14e4e2",
+      "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N218_18-12-2026_VF.pdf"
     }
   },
-  "archived_documents": 207,
-  "generated_at": "2026-12-19T10:54:38.501739+00:00",
+  "archived_documents": 209,
+  "generated_at": "2026-12-20T10:31:02.883438+00:00",
   "releases": [
     {
       "created_at": "2026-11-07T21:09:27.514631+00:00",
@@ -2283,6 +2303,12 @@
       "download_url": "https://github.com/AriesConsult/african-intelligence-sitrep/releases/download/bdbv-sitrep-originals-50478549611/original_sitreps.zip",
       "source_count": 2,
       "tag": "bdbv-sitrep-originals-50478549611"
+    },
+    {
+      "created_at": "2026-12-20T10:30:59.711906+00:00",
+      "download_url": "https://github.com/AriesConsult/african-intelligence-sitrep/releases/download/bdbv-sitrep-originals-50612942647/original_sitreps.zip",
+      "source_count": 2,
+      "tag": "bdbv-sitrep-originals-50612942647"
     }
   ],
   "schema_version": "bdbv-pdf-release-index-v1"

@@ -1452,6 +1452,24 @@
       "tables": 20,
       "validation_flags": []
     },
+    "127:d3a42fee0fbb298dc325d7463ab15a4757f5c639446deea75525e46752cee547": {
+      "checked_at": "2026-12-20T10:23:30.320929+00:00",
+      "pages": 12,
+      "provider": "INRB-GitHub",
+      "report_date": "2026-09-18",
+      "report_number": 127,
+      "sha256": "d3a42fee0fbb298dc325d7463ab15a4757f5c639446deea75525e46752cee547",
+      "source_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/raw/SitRep_MVE_127_2026.pdf",
+      "status": "REVIEW_REQUIRED",
+      "tables": 21,
+      "validation_flags": [
+        {
+          "new_sha": "d3a42fee0fbb298dc325d7463ab15a4757f5c639446deea75525e46752cee547",
+          "old_sha": "904dcfe25e5607e945d95e6ea649f5143125a458a1fe90fae61828cd48f4c86d",
+          "reason": "changed_pdf_sha_requires_revision_review"
+        }
+      ]
+    },
     "128:6c7bf6004826c3f4809ee9384dbfe52938ab65d6aa56bd56e89d6db8f397ba8d": {
       "checked_at": "2026-11-07T18:41:19.923271+00:00",
       "pages": 10,
@@ -2525,6 +2543,18 @@
       "status": "REVIEW_REQUIRED",
       "tables": 17,
       "validation_flags": []
+    },
+    "218:b13e71282e53b3e729050d53210a41a14b1dfc7954ddd4db30930bac6b14e4e2": {
+      "checked_at": "2026-12-20T10:23:30.320929+00:00",
+      "pages": 11,
+      "provider": "INSP-official",
+      "report_date": "2026-12-18",
+      "report_number": 218,
+      "sha256": "b13e71282e53b3e729050d53210a41a14b1dfc7954ddd4db30930bac6b14e4e2",
+      "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N218_18-12-2026_VF.pdf",
+      "status": "REVIEW_REQUIRED",
+      "tables": 17,
+      "validation_flags": []
     }
   },
   "latest_by_report": {
@@ -2558,7 +2588,7 @@
     "124": "8f9826d0aa896ab554e696ed678c8e3204df9a9c9561720d49717dac5149f099",
     "125": "8caccf0c4545baf9307b32b14fbef1a08631dd5850f6a5105c3566b08ccf28a2",
     "126": "fb0c4707f3a1ab45787cfdfd146352e6724e637f67739141e9cb2644914a0155",
-    "127": "904dcfe25e5607e945d95e6ea649f5143125a458a1fe90fae61828cd48f4c86d",
+    "127": "d3a42fee0fbb298dc325d7463ab15a4757f5c639446deea75525e46752cee547",
     "128": "6c7bf6004826c3f4809ee9384dbfe52938ab65d6aa56bd56e89d6db8f397ba8d",
     "129": "d35e136a8f833c2bc20d1c63ad3f45fb1cfcdb59cd44d1b95c1a74713ff7c3cb",
     "13": "0245ec89ce61357f0f4ab8e0c77e319a4f6362cd86d3c8844459b39a9325e692",
@@ -2657,6 +2687,7 @@
     "215": "55cbb5f2ab877dccb71d95131995debbc24e28e6c93d1e9a31c44aa9cdd78be1",
     "216": "a9aaf6fab4a68048985e10701b374814b3d012be222c1272ec7841f8ccb21343",
     "217": "feedcb4c598b3244f7cbc046354e05097f8e2c70551202f80ccc7ef4cd8194d1",
+    "218": "b13e71282e53b3e729050d53210a41a14b1dfc7954ddd4db30930bac6b14e4e2",
     "22": "fb012aa6ffb2e98643e1f0a532112b652b7ed94b31fe69273ef1419ecb085a0b",
     "23": "f0307be57a990c621746e22407e5977d0822e655195d59ac0d7ac23b1612aff8",
     "24": "3d5646b5f3e65764fd6b0bcf9a282a9a6a4f461bc4210ae2c152fe7350e460a9",
