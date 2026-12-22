@@ -20,6 +20,12 @@
       "table": 1
     },
     {
+      "province": null,
+      "reason": "table1_invalid_case_death_rate",
+      "row": 35,
+      "table": 1
+    },
+    {
       "reason": "table1_missing_provincial_or_national_totals",
       "table": 1
     },
@@ -63,6 +69,11 @@
           "province": "Sud-Kivu",
           "reason": "table1_invalid_case_death_rate",
           "row": 32
+        },
+        {
+          "province": null,
+          "reason": "table1_invalid_case_death_rate",
+          "row": 35
         },
         {
           "reason": "table1_missing_provincial_or_national_totals"

@@ -2,6 +2,12 @@
   "date": "2026-12-08",
   "quality_flags": [
     {
+      "province": null,
+      "reason": "table1_invalid_case_death_rate",
+      "row": 14,
+      "table": 1
+    },
+    {
       "reason": "table1_missing_provincial_or_national_totals",
       "table": 1
     },
@@ -62,6 +68,11 @@
   "tables": {
     "table_1": {
       "flags": [
+        {
+          "province": null,
+          "reason": "table1_invalid_case_death_rate",
+          "row": 14
+        },
         {
           "reason": "table1_missing_provincial_or_national_totals"
         }
@@ -192,6 +203,23 @@
       "note": "Health-zone cumulative fields only; daily merged PDF cells are not assigned to zones.",
       "province_totals": [
         {
+          "community_deaths_24h": 3,
+          "cte_deaths_24h": 6,
+          "cumulative_cases": 8491,
+          "cumulative_deaths": 4032,
+          "deaths_24h": 9,
+          "health_zone": null,
+          "new_cases_24h": 28,
+          "province": "Ituri",
+          "reported_cfr_pct": 47.5,
+          "scope": "province",
+          "source": {
+            "page": 2,
+            "source_row": 8,
+            "table_id": "p2-t4"
+          }
+        },
+        {
           "community_deaths_24h": 0,
           "cte_deaths_24h": 0,
           "cumulative_cases": 601,
@@ -278,6 +306,19 @@
         }
       ],
       "rows": [
+        {
+          "cumulative_cases": 11,
+          "cumulative_deaths": 1,
+          "health_zone": "Adja",
+          "province": "Ituri",
+          "reported_cfr_pct": 9.1,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 9,
+            "table_id": "p2-t4"
+          }
+        },
         {
           "cumulative_cases": 376,
           "cumulative_deaths": 231,

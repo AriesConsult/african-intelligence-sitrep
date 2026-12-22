@@ -2,133 +2,139 @@
   "all_reports": [
     {
       "date": "2026-12-19",
-      "quality_flags_count": 11,
+      "quality_flags_count": 8,
       "report_number": 219,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 43,
-        "table_3": 1
+        "table_2": 69,
+        "table_3": 1,
+        "table_4": 4
       },
       "sha256": "eba1e6c5489ef7fe8707c1b4b5223d96d8e06703f3c7a805d7330f1086bb654f",
       "snapshot_path": "tables/219_eba1e6c5489e.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
-      "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_available": 4,
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-18",
-      "quality_flags_count": 12,
+      "quality_flags_count": 9,
       "report_number": 218,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 43,
-        "table_3": 0
+        "table_2": 69,
+        "table_3": 0,
+        "table_4": 4
       },
       "sha256": "b13e71282e53b3e729050d53210a41a14b1dfc7954ddd4db30930bac6b14e4e2",
       "snapshot_path": "tables/218_b13e71282e53.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
-      "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_available": 4,
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-17",
-      "quality_flags_count": 12,
+      "quality_flags_count": 9,
       "report_number": 217,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 43,
-        "table_3": 0
+        "table_2": 69,
+        "table_3": 0,
+        "table_4": 4
       },
       "sha256": "feedcb4c598b3244f7cbc046354e05097f8e2c70551202f80ccc7ef4cd8194d1",
       "snapshot_path": "tables/217_feedcb4c598b.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
-      "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_available": 4,
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-16",
-      "quality_flags_count": 12,
+      "quality_flags_count": 9,
       "report_number": 216,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 43,
-        "table_3": 0
+        "table_2": 69,
+        "table_3": 0,
+        "table_4": 7
       },
       "sha256": "a9aaf6fab4a68048985e10701b374814b3d012be222c1272ec7841f8ccb21343",
       "snapshot_path": "tables/216_a9aaf6fab4a6.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
-      "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_available": 4,
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-15",
-      "quality_flags_count": 12,
+      "quality_flags_count": 9,
       "report_number": 215,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 41,
-        "table_3": 0
+        "table_2": 69,
+        "table_3": 0,
+        "table_4": 5
       },
       "sha256": "55cbb5f2ab877dccb71d95131995debbc24e28e6c93d1e9a31c44aa9cdd78be1",
       "snapshot_path": "tables/215_55cbb5f2ab87.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
-      "tables_available": 3,
-      "tables_machine_validated": 1
+      "tables_available": 4,
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-14",
-      "quality_flags_count": 5,
+      "quality_flags_count": 2,
       "report_number": 214,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 45,
-        "table_3": 0
+        "table_2": 69,
+        "table_3": 0,
+        "table_4": 5
       },
       "sha256": "d493317a6ca3853f552ad7a86b3382b222a6ff2d94f4619cd3ed34c69ba93093",
       "snapshot_path": "tables/214_d493317a6ca3.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
-      "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_available": 4,
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-13",
-      "quality_flags_count": 12,
+      "quality_flags_count": 9,
       "report_number": 213,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 0,
+        "table_2": 69,
         "table_3": 0,
-        "table_4": 0
+        "table_4": 5
       },
       "sha256": "d0ad9e1bbe227c91a04d2ded9b9ad0db9bba118e3873555c67b8a0a3249ccee1",
       "snapshot_path": "tables/213_d0ad9e1bbe22.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 0
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-12",
-      "quality_flags_count": 12,
+      "quality_flags_count": 9,
       "report_number": 212,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 42,
+        "table_2": 69,
         "table_3": 0,
-        "table_4": 0
+        "table_4": 4
       },
       "sha256": "164290505b7df2bc2cef32c79dab6307b8936931aa82ed50a97451e2780733cb",
       "snapshot_path": "tables/212_164290505b7d.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 0
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-11",
-      "quality_flags_count": 11,
+      "quality_flags_count": 9,
       "report_number": 211,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 42,
+        "table_2": 69,
         "table_3": 0,
         "table_4": 4
       },
@@ -136,15 +142,15 @@
       "snapshot_path": "tables/211_59dacf51c3ee.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 1
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-10",
-      "quality_flags_count": 11,
+      "quality_flags_count": 9,
       "report_number": 210,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 42,
+        "table_2": 69,
         "table_3": 0,
         "table_4": 7
       },
@@ -152,11 +158,11 @@
       "snapshot_path": "tables/210_e052ed0ef463.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 1
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-09",
-      "quality_flags_count": 11,
+      "quality_flags_count": 20,
       "report_number": 209,
       "rows_by_table": {
         "table_1": 8,
@@ -168,15 +174,15 @@
       "snapshot_path": "tables/209_9dfcc5507fed.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 1
+      "tables_machine_validated": 2
     },
     {
       "date": "2026-12-08",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 208,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 37,
+        "table_2": 38,
         "table_3": 0,
         "table_4": 4
       },
@@ -188,7 +194,7 @@
     },
     {
       "date": "2026-12-07",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 207,
       "rows_by_table": {
         "table_1": 8,
@@ -204,11 +210,11 @@
     },
     {
       "date": "2026-12-06",
-      "quality_flags_count": 4,
+      "quality_flags_count": 2,
       "report_number": 206,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 35,
+        "table_2": 69,
         "table_3": 0,
         "table_4": 5
       },
@@ -216,75 +222,75 @@
       "snapshot_path": "tables/206_732876496f53.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 1
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-05",
-      "quality_flags_count": 6,
+      "quality_flags_count": 5,
       "report_number": 205,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 69,
         "table_3": 0
       },
       "sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491",
       "snapshot_path": "tables/205_e32c72a8e3a5.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_machine_validated": 1
     },
     {
       "date": "2026-12-04",
-      "quality_flags_count": 6,
+      "quality_flags_count": 5,
       "report_number": 204,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 69,
         "table_3": 0
       },
       "sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a",
       "snapshot_path": "tables/204_d12b00488919.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_machine_validated": 1
     },
     {
       "date": "2026-12-03",
-      "quality_flags_count": 6,
+      "quality_flags_count": 5,
       "report_number": 203,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 69,
         "table_3": 0
       },
       "sha256": "3913254382acfe9a9d93aaf59f346b935dbdbeec3023ca58d8c12937143da7ae",
       "snapshot_path": "tables/203_3913254382ac.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_machine_validated": 1
     },
     {
       "date": "2026-12-02",
-      "quality_flags_count": 6,
+      "quality_flags_count": 5,
       "report_number": 202,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 69,
         "table_3": 7
       },
       "sha256": "9820f445c238a9069f24a6785002952f5c621965e24ec2426292a0db9b94a14e",
       "snapshot_path": "tables/202_9820f445c238.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_machine_validated": 1
     },
     {
       "date": "2026-12-01",
-      "quality_flags_count": 3,
+      "quality_flags_count": 9,
       "report_number": 201,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 7,
         "table_4": 5
       },
@@ -292,15 +298,15 @@
       "snapshot_path": "tables/201_cf589802726b.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 2
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-11-30",
-      "quality_flags_count": 3,
+      "quality_flags_count": 9,
       "report_number": 200,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 6,
         "table_4": 5
       },
@@ -308,15 +314,15 @@
       "snapshot_path": "tables/200_c40699bc1da5.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 2
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-11-29",
-      "quality_flags_count": 9,
+      "quality_flags_count": 15,
       "report_number": 199,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 6,
         "table_4": 6
       },
@@ -324,15 +330,15 @@
       "snapshot_path": "tables/199_66f698bec7a3.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 1
+      "tables_machine_validated": 2
     },
     {
       "date": "2026-11-28",
-      "quality_flags_count": 3,
+      "quality_flags_count": 9,
       "report_number": 198,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 6,
         "table_4": 6
       },
@@ -340,15 +346,15 @@
       "snapshot_path": "tables/198_7a4173d728ee.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 2
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-11-27",
-      "quality_flags_count": 3,
+      "quality_flags_count": 2,
       "report_number": 197,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 69,
         "table_3": 7,
         "table_4": 6,
         "table_5": 0
@@ -357,15 +363,15 @@
       "snapshot_path": "tables/197_5533df59ab86.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 5,
-      "tables_machine_validated": 2
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-11-26",
-      "quality_flags_count": 4,
+      "quality_flags_count": 13,
       "report_number": 196,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 5,
         "table_4": 6,
         "table_5": 0
@@ -374,15 +380,15 @@
       "snapshot_path": "tables/196_bb8a8cb7d3ef.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 5,
-      "tables_machine_validated": 1
+      "tables_machine_validated": 2
     },
     {
       "date": "2026-11-25",
-      "quality_flags_count": 4,
+      "quality_flags_count": 13,
       "report_number": 195,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 5,
         "table_4": 6,
         "table_5": 0
@@ -391,15 +397,15 @@
       "snapshot_path": "tables/195_e412d950e073.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 5,
-      "tables_machine_validated": 1
+      "tables_machine_validated": 2
     },
     {
       "date": "2026-11-24",
-      "quality_flags_count": 3,
+      "quality_flags_count": 1,
       "report_number": 194,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 38,
+        "table_2": 69,
         "table_3": 7,
         "table_4": 6
       },
@@ -407,15 +413,15 @@
       "snapshot_path": "tables/194_1c7b2387c102.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 2
+      "tables_machine_validated": 4
     },
     {
       "date": "2026-11-23",
-      "quality_flags_count": 4,
+      "quality_flags_count": 5,
       "report_number": 193,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 41,
+        "table_2": 42,
         "table_3": 6,
         "table_4": 6
       },
@@ -427,11 +433,11 @@
     },
     {
       "date": "2026-11-22",
-      "quality_flags_count": 10,
+      "quality_flags_count": 11,
       "report_number": 192,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 36,
+        "table_2": 37,
         "table_3": 7,
         "table_4": 6
       },
@@ -443,11 +449,11 @@
     },
     {
       "date": "2026-11-21",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 191,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 41,
+        "table_2": 42,
         "table_3": 0,
         "table_4": 6
       },
@@ -459,11 +465,11 @@
     },
     {
       "date": "2026-11-21",
-      "quality_flags_count": 12,
+      "quality_flags_count": 13,
       "report_number": 191,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 0,
         "table_4": 6
       },
@@ -475,11 +481,11 @@
     },
     {
       "date": "2026-11-20",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 190,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 0,
         "table_4": 6
       },
@@ -491,11 +497,11 @@
     },
     {
       "date": "2026-11-19",
-      "quality_flags_count": 10,
+      "quality_flags_count": 11,
       "report_number": 189,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 6,
         "table_4": 7,
         "table_5": 0
@@ -508,11 +514,11 @@
     },
     {
       "date": "2026-11-18",
-      "quality_flags_count": 10,
+      "quality_flags_count": 11,
       "report_number": 188,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 7,
         "table_4": 7,
         "table_5": 0
@@ -525,11 +531,11 @@
     },
     {
       "date": "2026-11-17",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 187,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 1,
         "table_4": 6,
         "table_5": 0
@@ -542,11 +548,11 @@
     },
     {
       "date": "2026-11-16",
-      "quality_flags_count": 10,
+      "quality_flags_count": 11,
       "report_number": 186,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 6,
         "table_4": 6,
         "table_5": 0
@@ -559,11 +565,11 @@
     },
     {
       "date": "2026-11-15",
-      "quality_flags_count": 12,
+      "quality_flags_count": 9,
       "report_number": 185,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 38,
+        "table_2": 65,
         "table_3": 0,
         "table_4": 5
       },
@@ -575,11 +581,11 @@
     },
     {
       "date": "2026-11-14",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 184,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 0,
         "table_4": 6,
         "table_5": 0
@@ -592,11 +598,11 @@
     },
     {
       "date": "2026-11-13",
-      "quality_flags_count": 10,
+      "quality_flags_count": 4,
       "report_number": 183,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 40,
+        "table_2": 67,
         "table_3": 0,
         "table_4": 7,
         "table_5": 0
@@ -609,11 +615,11 @@
     },
     {
       "date": "2026-11-12",
-      "quality_flags_count": 13,
+      "quality_flags_count": 14,
       "report_number": 182,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 0,
         "table_4": 0,
         "table_5": 0
@@ -626,11 +632,11 @@
     },
     {
       "date": "2026-11-11",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 181,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 0,
         "table_4": 6,
         "table_5": 0
@@ -643,11 +649,11 @@
     },
     {
       "date": "2026-11-10",
-      "quality_flags_count": 9,
+      "quality_flags_count": 10,
       "report_number": 180,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 0,
         "table_4": 7,
         "table_5": 0
@@ -660,11 +666,11 @@
     },
     {
       "date": "2026-11-09",
-      "quality_flags_count": 9,
+      "quality_flags_count": 10,
       "report_number": 179,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 0,
         "table_4": 7
       },
@@ -1876,7 +1882,7 @@
     },
     {
       "date": "2026-08-25",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 103,
       "rows_by_table": {
         "table_1": 0
@@ -1889,7 +1895,7 @@
     },
     {
       "date": "2026-08-24",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 102,
       "rows_by_table": {
         "table_1": 0
@@ -1928,7 +1934,7 @@
     },
     {
       "date": "2026-08-22",
-      "quality_flags_count": 12,
+      "quality_flags_count": 13,
       "report_number": 99,
       "rows_by_table": {
         "table_1": 0
@@ -2019,7 +2025,7 @@
     },
     {
       "date": "2026-08-12",
-      "quality_flags_count": 10,
+      "quality_flags_count": 11,
       "report_number": 90,
       "rows_by_table": {
         "table_1": 0
@@ -2485,7 +2491,7 @@
     },
     {
       "date": "2026-07-01",
-      "quality_flags_count": 5,
+      "quality_flags_count": 6,
       "report_number": 48,
       "rows_by_table": {
         "table_1": 0,
@@ -2702,7 +2708,7 @@
     },
     {
       "date": "2026-06-14",
-      "quality_flags_count": 5,
+      "quality_flags_count": 6,
       "report_number": 31,
       "rows_by_table": {
         "table_1": 0,
@@ -2716,7 +2722,7 @@
     },
     {
       "date": "2026-06-13",
-      "quality_flags_count": 5,
+      "quality_flags_count": 6,
       "report_number": 30,
       "rows_by_table": {
         "table_1": 0,
@@ -2759,7 +2765,7 @@
     },
     {
       "date": "2026-06-10",
-      "quality_flags_count": 5,
+      "quality_flags_count": 6,
       "report_number": 27,
       "rows_by_table": {
         "table_1": 0,
@@ -2787,7 +2793,7 @@
     },
     {
       "date": "2026-06-08",
-      "quality_flags_count": 8,
+      "quality_flags_count": 9,
       "report_number": 25,
       "rows_by_table": {
         "table_1": 0,
@@ -2801,7 +2807,7 @@
     },
     {
       "date": "2026-06-08",
-      "quality_flags_count": 7,
+      "quality_flags_count": 8,
       "report_number": 25,
       "rows_by_table": {
         "table_1": 0,
@@ -2815,7 +2821,7 @@
     },
     {
       "date": "2026-06-07",
-      "quality_flags_count": 5,
+      "quality_flags_count": 6,
       "report_number": 24,
       "rows_by_table": {
         "table_1": 0,
@@ -2829,7 +2835,7 @@
     },
     {
       "date": "2026-06-06",
-      "quality_flags_count": 8,
+      "quality_flags_count": 9,
       "report_number": 23,
       "rows_by_table": {
         "table_1": 0,
@@ -3077,133 +3083,139 @@
   "reports": [
     {
       "date": "2026-12-19",
-      "quality_flags_count": 11,
+      "quality_flags_count": 8,
       "report_number": 219,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 43,
-        "table_3": 1
+        "table_2": 69,
+        "table_3": 1,
+        "table_4": 4
       },
       "sha256": "eba1e6c5489ef7fe8707c1b4b5223d96d8e06703f3c7a805d7330f1086bb654f",
       "snapshot_path": "tables/219_eba1e6c5489e.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
-      "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_available": 4,
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-18",
-      "quality_flags_count": 12,
+      "quality_flags_count": 9,
       "report_number": 218,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 43,
-        "table_3": 0
+        "table_2": 69,
+        "table_3": 0,
+        "table_4": 4
       },
       "sha256": "b13e71282e53b3e729050d53210a41a14b1dfc7954ddd4db30930bac6b14e4e2",
       "snapshot_path": "tables/218_b13e71282e53.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
-      "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_available": 4,
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-17",
-      "quality_flags_count": 12,
+      "quality_flags_count": 9,
       "report_number": 217,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 43,
-        "table_3": 0
+        "table_2": 69,
+        "table_3": 0,
+        "table_4": 4
       },
       "sha256": "feedcb4c598b3244f7cbc046354e05097f8e2c70551202f80ccc7ef4cd8194d1",
       "snapshot_path": "tables/217_feedcb4c598b.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
-      "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_available": 4,
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-16",
-      "quality_flags_count": 12,
+      "quality_flags_count": 9,
       "report_number": 216,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 43,
-        "table_3": 0
+        "table_2": 69,
+        "table_3": 0,
+        "table_4": 7
       },
       "sha256": "a9aaf6fab4a68048985e10701b374814b3d012be222c1272ec7841f8ccb21343",
       "snapshot_path": "tables/216_a9aaf6fab4a6.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
-      "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_available": 4,
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-15",
-      "quality_flags_count": 12,
+      "quality_flags_count": 9,
       "report_number": 215,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 41,
-        "table_3": 0
+        "table_2": 69,
+        "table_3": 0,
+        "table_4": 5
       },
       "sha256": "55cbb5f2ab877dccb71d95131995debbc24e28e6c93d1e9a31c44aa9cdd78be1",
       "snapshot_path": "tables/215_55cbb5f2ab87.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
-      "tables_available": 3,
-      "tables_machine_validated": 1
+      "tables_available": 4,
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-14",
-      "quality_flags_count": 5,
+      "quality_flags_count": 2,
       "report_number": 214,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 45,
-        "table_3": 0
+        "table_2": 69,
+        "table_3": 0,
+        "table_4": 5
       },
       "sha256": "d493317a6ca3853f552ad7a86b3382b222a6ff2d94f4619cd3ed34c69ba93093",
       "snapshot_path": "tables/214_d493317a6ca3.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
-      "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_available": 4,
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-13",
-      "quality_flags_count": 12,
+      "quality_flags_count": 9,
       "report_number": 213,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 0,
+        "table_2": 69,
         "table_3": 0,
-        "table_4": 0
+        "table_4": 5
       },
       "sha256": "d0ad9e1bbe227c91a04d2ded9b9ad0db9bba118e3873555c67b8a0a3249ccee1",
       "snapshot_path": "tables/213_d0ad9e1bbe22.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 0
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-12",
-      "quality_flags_count": 12,
+      "quality_flags_count": 9,
       "report_number": 212,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 42,
+        "table_2": 69,
         "table_3": 0,
-        "table_4": 0
+        "table_4": 4
       },
       "sha256": "164290505b7df2bc2cef32c79dab6307b8936931aa82ed50a97451e2780733cb",
       "snapshot_path": "tables/212_164290505b7d.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 0
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-11",
-      "quality_flags_count": 11,
+      "quality_flags_count": 9,
       "report_number": 211,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 42,
+        "table_2": 69,
         "table_3": 0,
         "table_4": 4
       },
@@ -3211,15 +3223,15 @@
       "snapshot_path": "tables/211_59dacf51c3ee.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 1
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-10",
-      "quality_flags_count": 11,
+      "quality_flags_count": 9,
       "report_number": 210,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 42,
+        "table_2": 69,
         "table_3": 0,
         "table_4": 7
       },
@@ -3227,11 +3239,11 @@
       "snapshot_path": "tables/210_e052ed0ef463.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 1
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-09",
-      "quality_flags_count": 11,
+      "quality_flags_count": 20,
       "report_number": 209,
       "rows_by_table": {
         "table_1": 8,
@@ -3243,15 +3255,15 @@
       "snapshot_path": "tables/209_9dfcc5507fed.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 1
+      "tables_machine_validated": 2
     },
     {
       "date": "2026-12-08",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 208,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 37,
+        "table_2": 38,
         "table_3": 0,
         "table_4": 4
       },
@@ -3263,7 +3275,7 @@
     },
     {
       "date": "2026-12-07",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 207,
       "rows_by_table": {
         "table_1": 8,
@@ -3279,11 +3291,11 @@
     },
     {
       "date": "2026-12-06",
-      "quality_flags_count": 4,
+      "quality_flags_count": 2,
       "report_number": 206,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 35,
+        "table_2": 69,
         "table_3": 0,
         "table_4": 5
       },
@@ -3291,75 +3303,75 @@
       "snapshot_path": "tables/206_732876496f53.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 1
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-12-05",
-      "quality_flags_count": 6,
+      "quality_flags_count": 5,
       "report_number": 205,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 69,
         "table_3": 0
       },
       "sha256": "e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491",
       "snapshot_path": "tables/205_e32c72a8e3a5.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_machine_validated": 1
     },
     {
       "date": "2026-12-04",
-      "quality_flags_count": 6,
+      "quality_flags_count": 5,
       "report_number": 204,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 69,
         "table_3": 0
       },
       "sha256": "d12b004889197bd6cc10ccb7968da20fcc2ab28b6beb35bfb847e6415854b33a",
       "snapshot_path": "tables/204_d12b00488919.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_machine_validated": 1
     },
     {
       "date": "2026-12-03",
-      "quality_flags_count": 6,
+      "quality_flags_count": 5,
       "report_number": 203,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 69,
         "table_3": 0
       },
       "sha256": "3913254382acfe9a9d93aaf59f346b935dbdbeec3023ca58d8c12937143da7ae",
       "snapshot_path": "tables/203_3913254382ac.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_machine_validated": 1
     },
     {
       "date": "2026-12-02",
-      "quality_flags_count": 6,
+      "quality_flags_count": 5,
       "report_number": 202,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 69,
         "table_3": 7
       },
       "sha256": "9820f445c238a9069f24a6785002952f5c621965e24ec2426292a0db9b94a14e",
       "snapshot_path": "tables/202_9820f445c238.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 3,
-      "tables_machine_validated": 0
+      "tables_machine_validated": 1
     },
     {
       "date": "2026-12-01",
-      "quality_flags_count": 3,
+      "quality_flags_count": 9,
       "report_number": 201,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 7,
         "table_4": 5
       },
@@ -3367,15 +3379,15 @@
       "snapshot_path": "tables/201_cf589802726b.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 2
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-11-30",
-      "quality_flags_count": 3,
+      "quality_flags_count": 9,
       "report_number": 200,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 6,
         "table_4": 5
       },
@@ -3383,15 +3395,15 @@
       "snapshot_path": "tables/200_c40699bc1da5.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 2
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-11-29",
-      "quality_flags_count": 9,
+      "quality_flags_count": 15,
       "report_number": 199,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 6,
         "table_4": 6
       },
@@ -3399,15 +3411,15 @@
       "snapshot_path": "tables/199_66f698bec7a3.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 1
+      "tables_machine_validated": 2
     },
     {
       "date": "2026-11-28",
-      "quality_flags_count": 3,
+      "quality_flags_count": 9,
       "report_number": 198,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 6,
         "table_4": 6
       },
@@ -3415,15 +3427,15 @@
       "snapshot_path": "tables/198_7a4173d728ee.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 2
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-11-27",
-      "quality_flags_count": 3,
+      "quality_flags_count": 2,
       "report_number": 197,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 69,
         "table_3": 7,
         "table_4": 6,
         "table_5": 0
@@ -3432,15 +3444,15 @@
       "snapshot_path": "tables/197_5533df59ab86.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 5,
-      "tables_machine_validated": 2
+      "tables_machine_validated": 3
     },
     {
       "date": "2026-11-26",
-      "quality_flags_count": 4,
+      "quality_flags_count": 13,
       "report_number": 196,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 5,
         "table_4": 6,
         "table_5": 0
@@ -3449,15 +3461,15 @@
       "snapshot_path": "tables/196_bb8a8cb7d3ef.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 5,
-      "tables_machine_validated": 1
+      "tables_machine_validated": 2
     },
     {
       "date": "2026-11-25",
-      "quality_flags_count": 4,
+      "quality_flags_count": 13,
       "report_number": 195,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 5,
         "table_4": 6,
         "table_5": 0
@@ -3466,15 +3478,15 @@
       "snapshot_path": "tables/195_e412d950e073.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 5,
-      "tables_machine_validated": 1
+      "tables_machine_validated": 2
     },
     {
       "date": "2026-11-24",
-      "quality_flags_count": 3,
+      "quality_flags_count": 1,
       "report_number": 194,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 38,
+        "table_2": 69,
         "table_3": 7,
         "table_4": 6
       },
@@ -3482,15 +3494,15 @@
       "snapshot_path": "tables/194_1c7b2387c102.json",
       "status": "PARTIAL_REVIEW_REQUIRED",
       "tables_available": 4,
-      "tables_machine_validated": 2
+      "tables_machine_validated": 4
     },
     {
       "date": "2026-11-23",
-      "quality_flags_count": 4,
+      "quality_flags_count": 5,
       "report_number": 193,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 41,
+        "table_2": 42,
         "table_3": 6,
         "table_4": 6
       },
@@ -3502,11 +3514,11 @@
     },
     {
       "date": "2026-11-22",
-      "quality_flags_count": 10,
+      "quality_flags_count": 11,
       "report_number": 192,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 36,
+        "table_2": 37,
         "table_3": 7,
         "table_4": 6
       },
@@ -3518,11 +3530,11 @@
     },
     {
       "date": "2026-11-21",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 191,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 41,
+        "table_2": 42,
         "table_3": 0,
         "table_4": 6
       },
@@ -3534,11 +3546,11 @@
     },
     {
       "date": "2026-11-20",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 190,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 0,
         "table_4": 6
       },
@@ -3550,11 +3562,11 @@
     },
     {
       "date": "2026-11-19",
-      "quality_flags_count": 10,
+      "quality_flags_count": 11,
       "report_number": 189,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 6,
         "table_4": 7,
         "table_5": 0
@@ -3567,11 +3579,11 @@
     },
     {
       "date": "2026-11-18",
-      "quality_flags_count": 10,
+      "quality_flags_count": 11,
       "report_number": 188,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 7,
         "table_4": 7,
         "table_5": 0
@@ -3584,11 +3596,11 @@
     },
     {
       "date": "2026-11-17",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 187,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 1,
         "table_4": 6,
         "table_5": 0
@@ -3601,11 +3613,11 @@
     },
     {
       "date": "2026-11-16",
-      "quality_flags_count": 10,
+      "quality_flags_count": 11,
       "report_number": 186,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 6,
         "table_4": 6,
         "table_5": 0
@@ -3618,11 +3630,11 @@
     },
     {
       "date": "2026-11-15",
-      "quality_flags_count": 12,
+      "quality_flags_count": 9,
       "report_number": 185,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 38,
+        "table_2": 65,
         "table_3": 0,
         "table_4": 5
       },
@@ -3634,11 +3646,11 @@
     },
     {
       "date": "2026-11-14",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 184,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 0,
         "table_4": 6,
         "table_5": 0
@@ -3651,11 +3663,11 @@
     },
     {
       "date": "2026-11-13",
-      "quality_flags_count": 10,
+      "quality_flags_count": 4,
       "report_number": 183,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 40,
+        "table_2": 67,
         "table_3": 0,
         "table_4": 7,
         "table_5": 0
@@ -3668,11 +3680,11 @@
     },
     {
       "date": "2026-11-12",
-      "quality_flags_count": 13,
+      "quality_flags_count": 14,
       "report_number": 182,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 0,
         "table_4": 0,
         "table_5": 0
@@ -3685,11 +3697,11 @@
     },
     {
       "date": "2026-11-11",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 181,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 0,
         "table_4": 6,
         "table_5": 0
@@ -3702,11 +3714,11 @@
     },
     {
       "date": "2026-11-10",
-      "quality_flags_count": 9,
+      "quality_flags_count": 10,
       "report_number": 180,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 0,
         "table_4": 7,
         "table_5": 0
@@ -3719,11 +3731,11 @@
     },
     {
       "date": "2026-11-09",
-      "quality_flags_count": 9,
+      "quality_flags_count": 10,
       "report_number": 179,
       "rows_by_table": {
         "table_1": 8,
-        "table_2": 39,
+        "table_2": 40,
         "table_3": 0,
         "table_4": 7
       },
@@ -4887,7 +4899,7 @@
     },
     {
       "date": "2026-08-25",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 103,
       "rows_by_table": {
         "table_1": 0
@@ -4900,7 +4912,7 @@
     },
     {
       "date": "2026-08-24",
-      "quality_flags_count": 11,
+      "quality_flags_count": 12,
       "report_number": 102,
       "rows_by_table": {
         "table_1": 0
@@ -4926,7 +4938,7 @@
     },
     {
       "date": "2026-08-22",
-      "quality_flags_count": 12,
+      "quality_flags_count": 13,
       "report_number": 99,
       "rows_by_table": {
         "table_1": 0
@@ -5017,7 +5029,7 @@
     },
     {
       "date": "2026-08-12",
-      "quality_flags_count": 10,
+      "quality_flags_count": 11,
       "report_number": 90,
       "rows_by_table": {
         "table_1": 0
@@ -5483,7 +5495,7 @@
     },
     {
       "date": "2026-07-01",
-      "quality_flags_count": 5,
+      "quality_flags_count": 6,
       "report_number": 48,
       "rows_by_table": {
         "table_1": 0,
@@ -5700,7 +5712,7 @@
     },
     {
       "date": "2026-06-14",
-      "quality_flags_count": 5,
+      "quality_flags_count": 6,
       "report_number": 31,
       "rows_by_table": {
         "table_1": 0,
@@ -5714,7 +5726,7 @@
     },
     {
       "date": "2026-06-13",
-      "quality_flags_count": 5,
+      "quality_flags_count": 6,
       "report_number": 30,
       "rows_by_table": {
         "table_1": 0,
@@ -5743,7 +5755,7 @@
     },
     {
       "date": "2026-06-10",
-      "quality_flags_count": 5,
+      "quality_flags_count": 6,
       "report_number": 27,
       "rows_by_table": {
         "table_1": 0,
@@ -5771,7 +5783,7 @@
     },
     {
       "date": "2026-06-08",
-      "quality_flags_count": 8,
+      "quality_flags_count": 9,
       "report_number": 25,
       "rows_by_table": {
         "table_1": 0,
@@ -5785,7 +5797,7 @@
     },
     {
       "date": "2026-06-07",
-      "quality_flags_count": 5,
+      "quality_flags_count": 6,
       "report_number": 24,
       "rows_by_table": {
         "table_1": 0,
@@ -5799,7 +5811,7 @@
     },
     {
       "date": "2026-06-06",
-      "quality_flags_count": 8,
+      "quality_flags_count": 9,
       "report_number": 23,
       "rows_by_table": {
         "table_1": 0,

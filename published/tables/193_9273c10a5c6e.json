@@ -3,8 +3,18 @@
   "quality_flags": [
     {
       "province": "Ituri",
-      "reason": "table2_missing_province_total",
+      "reason": "table2_healthzone_cases_do_not_reconcile",
+      "reported": 8114,
+      "sum": 97,
       "table": 2
+    },
+    {
+      "province": "Ituri",
+      "reason": "table2_healthzone_deaths_do_not_reconcile",
+      "reported": 3832,
+      "sum": 28,
+      "table": 2,
+      "unallocated": 493
     },
     {
       "province": "Tshopo",
@@ -165,7 +175,16 @@
       "flags": [
         {
           "province": "Ituri",
-          "reason": "table2_missing_province_total"
+          "reason": "table2_healthzone_cases_do_not_reconcile",
+          "reported": 8114,
+          "sum": 97
+        },
+        {
+          "province": "Ituri",
+          "reason": "table2_healthzone_deaths_do_not_reconcile",
+          "reported": 3832,
+          "sum": 28,
+          "unallocated": 493
         },
         {
           "province": "Tshopo",
@@ -183,6 +202,19 @@
       ],
       "note": "Health-zone cumulative fields only; daily merged PDF cells are not assigned to zones.",
       "province_totals": [
+        {
+          "cumulative_cases": 8114,
+          "cumulative_deaths": 3832,
+          "health_zone": null,
+          "province": "Ituri",
+          "reported_cfr_pct": 47.2,
+          "scope": "province",
+          "source": {
+            "page": 2,
+            "source_row": 4,
+            "table_id": "p2-t4"
+          }
+        },
         {
           "community_deaths_24h": 10,
           "cte_deaths_24h": 8,
@@ -304,6 +336,19 @@
         }
       ],
       "rows": [
+        {
+          "cumulative_cases": 11,
+          "cumulative_deaths": 1,
+          "health_zone": "Adja",
+          "province": "Ituri",
+          "reported_cfr_pct": 9.1,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 5,
+            "table_id": "p2-t4"
+          }
+        },
         {
           "cumulative_cases": 86,
           "cumulative_deaths": 27,

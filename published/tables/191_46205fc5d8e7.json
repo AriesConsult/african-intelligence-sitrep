@@ -2,11 +2,6 @@
   "date": "2026-11-21",
   "quality_flags": [
     {
-      "province": "Ituri",
-      "reason": "table2_missing_province_total",
-      "table": 2
-    },
-    {
       "province": "Nord-Ubangi",
       "reason": "table2_missing_province_total",
       "table": 2
@@ -15,6 +10,21 @@
       "province": "Sud-Kivu",
       "reason": "table2_missing_province_total",
       "table": 2
+    },
+    {
+      "province": "Ituri",
+      "reason": "table2_healthzone_cases_do_not_reconcile",
+      "reported": 8052,
+      "sum": 1520,
+      "table": 2
+    },
+    {
+      "province": "Ituri",
+      "reason": "table2_healthzone_deaths_do_not_reconcile",
+      "reported": 3804,
+      "sum": 553,
+      "table": 2,
+      "unallocated": 493
     },
     {
       "province": "Haut-Uélé",
@@ -211,16 +221,25 @@
       "coverage_reconciliation": "all affected province totals and health-zone case/death sums required",
       "flags": [
         {
-          "province": "Ituri",
-          "reason": "table2_missing_province_total"
-        },
-        {
           "province": "Nord-Ubangi",
           "reason": "table2_missing_province_total"
         },
         {
           "province": "Sud-Kivu",
           "reason": "table2_missing_province_total"
+        },
+        {
+          "province": "Ituri",
+          "reason": "table2_healthzone_cases_do_not_reconcile",
+          "reported": 8052,
+          "sum": 1520
+        },
+        {
+          "province": "Ituri",
+          "reason": "table2_healthzone_deaths_do_not_reconcile",
+          "reported": 3804,
+          "sum": 553,
+          "unallocated": 493
         },
         {
           "province": "Haut-Uélé",
@@ -264,6 +283,19 @@
       ],
       "note": "Health-zone cumulative fields only; daily merged PDF cells are not assigned to zones.",
       "province_totals": [
+        {
+          "cumulative_cases": 8052,
+          "cumulative_deaths": 3804,
+          "health_zone": null,
+          "province": "Ituri",
+          "reported_cfr_pct": 47.2,
+          "scope": "province",
+          "source": {
+            "page": 2,
+            "source_row": 8,
+            "table_id": "p2-t4"
+          }
+        },
         {
           "community_deaths_24h": 12,
           "cte_deaths_24h": 9,
@@ -351,6 +383,19 @@
         }
       ],
       "rows": [
+        {
+          "cumulative_cases": 11,
+          "cumulative_deaths": 1,
+          "health_zone": "Adja",
+          "province": "Ituri",
+          "reported_cfr_pct": 9.1,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 9,
+            "table_id": "p2-t4"
+          }
+        },
         {
           "cumulative_cases": 145,
           "cumulative_deaths": 47,

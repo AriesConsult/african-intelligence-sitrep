@@ -2,14 +2,6 @@
   "date": "2026-12-10",
   "quality_flags": [
     {
-      "reason": "table1_missing_provincial_or_national_totals",
-      "table": 1
-    },
-    {
-      "reason": "table2_full_coverage_cannot_be_crosschecked_with_validated_table1",
-      "table": 2
-    },
-    {
       "province": "Haut-Uélé",
       "reason": "table3_inconsistent_pipeline",
       "table": 3
@@ -61,11 +53,22 @@
   "status": "PARTIAL_REVIEW_REQUIRED",
   "tables": {
     "table_1": {
-      "flags": [
-        {
-          "reason": "table1_missing_provincial_or_national_totals"
+      "flags": [],
+      "national": {
+        "cumulative_cases": 13105,
+        "cumulative_deaths": 6545,
+        "health_zones_affected": 69,
+        "health_zones_total": 178,
+        "new_cases_24h": 68,
+        "reported_cfr_pct": 49.9,
+        "scope": "DRC",
+        "source": {
+          "page": 2,
+          "source_row": 13,
+          "table_id": "p2-t3"
         }
-      ],
+      },
+      "reconciliation": "province counts sum to national totals; reported CFR independently matches",
       "rows": [
         {
           "cumulative_cases": 8554,
@@ -180,17 +183,30 @@
           }
         }
       ],
-      "status": "REVIEW_REQUIRED"
+      "status": "MACHINE_VALIDATED"
     },
     "table_2": {
       "coverage_reconciliation": "all affected province totals and health-zone case/death sums required",
-      "flags": [
-        {
-          "reason": "table2_full_coverage_cannot_be_crosschecked_with_validated_table1"
-        }
-      ],
+      "flags": [],
       "note": "Health-zone cumulative fields only; daily merged PDF cells are not assigned to zones.",
       "province_totals": [
+        {
+          "community_deaths_24h": 10,
+          "cte_deaths_24h": 8,
+          "cumulative_cases": 8554,
+          "cumulative_deaths": 4070,
+          "deaths_24h": 18,
+          "health_zone": null,
+          "new_cases_24h": 24,
+          "province": "Ituri",
+          "reported_cfr_pct": 47.6,
+          "scope": "province",
+          "source": {
+            "page": 2,
+            "source_row": 5,
+            "table_id": "p2-t4"
+          }
+        },
         {
           "community_deaths_24h": 17,
           "cte_deaths_24h": 15,
@@ -204,8 +220,8 @@
           "scope": "province",
           "source": {
             "page": 3,
-            "source_row": 4,
-            "table_id": "p3-t7"
+            "source_row": 2,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -221,8 +237,8 @@
           "scope": "province",
           "source": {
             "page": 3,
-            "source_row": 42,
-            "table_id": "p3-t7"
+            "source_row": 21,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -238,8 +254,8 @@
           "scope": "province",
           "source": {
             "page": 3,
-            "source_row": 60,
-            "table_id": "p3-t7"
+            "source_row": 30,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -255,8 +271,8 @@
           "scope": "province",
           "source": {
             "page": 3,
-            "source_row": 76,
-            "table_id": "p3-t7"
+            "source_row": 38,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -272,8 +288,8 @@
           "scope": "province",
           "source": {
             "page": 3,
-            "source_row": 80,
-            "table_id": "p3-t7"
+            "source_row": 40,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -289,8 +305,8 @@
           "scope": "province",
           "source": {
             "page": 3,
-            "source_row": 90,
-            "table_id": "p3-t7"
+            "source_row": 45,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -306,12 +322,363 @@
           "scope": "province",
           "source": {
             "page": 3,
-            "source_row": 94,
-            "table_id": "p3-t7"
+            "source_row": 47,
+            "table_id": "p3-t6"
           }
         }
       ],
       "rows": [
+        {
+          "cumulative_cases": 11,
+          "cumulative_deaths": 1,
+          "health_zone": "Adja",
+          "province": "Ituri",
+          "reported_cfr_pct": 9.1,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 6,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 28,
+          "cumulative_deaths": 9,
+          "health_zone": "Aru",
+          "province": "Ituri",
+          "reported_cfr_pct": 32.1,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 7,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 11,
+          "cumulative_deaths": 2,
+          "health_zone": "Ariwara",
+          "province": "Ituri",
+          "reported_cfr_pct": 18.2,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 8,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 12,
+          "cumulative_deaths": 5,
+          "health_zone": "Aungba",
+          "province": "Ituri",
+          "reported_cfr_pct": 41.7,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 9,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 221,
+          "cumulative_deaths": 51,
+          "health_zone": "Bambu",
+          "province": "Ituri",
+          "reported_cfr_pct": 23.1,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 10,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 2,
+          "cumulative_deaths": 2,
+          "health_zone": "Boga",
+          "province": "Ituri",
+          "reported_cfr_pct": 100.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 11,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 2265,
+          "cumulative_deaths": 839,
+          "health_zone": "Bunia",
+          "province": "Ituri",
+          "reported_cfr_pct": 37.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 12,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 41,
+          "cumulative_deaths": 10,
+          "health_zone": "Damas",
+          "province": "Ituri",
+          "reported_cfr_pct": 24.4,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 13,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 19,
+          "cumulative_deaths": 9,
+          "health_zone": "Drodro",
+          "province": "Ituri",
+          "reported_cfr_pct": 47.4,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 14,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 99,
+          "cumulative_deaths": 32,
+          "health_zone": "Fataki",
+          "province": "Ituri",
+          "reported_cfr_pct": 32.3,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 15,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 11,
+          "cumulative_deaths": 7,
+          "health_zone": "Gethy",
+          "province": "Ituri",
+          "reported_cfr_pct": 63.6,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 16,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 4,
+          "cumulative_deaths": 1,
+          "health_zone": "Kambala",
+          "province": "Ituri",
+          "reported_cfr_pct": 25.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 17,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 44,
+          "cumulative_deaths": 16,
+          "health_zone": "Kilo",
+          "province": "Ituri",
+          "reported_cfr_pct": 36.4,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 18,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 199,
+          "cumulative_deaths": 125,
+          "health_zone": "Komanda",
+          "province": "Ituri",
+          "reported_cfr_pct": 62.8,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 19,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 390,
+          "cumulative_deaths": 192,
+          "health_zone": "Lita",
+          "province": "Ituri",
+          "reported_cfr_pct": 49.2,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 20,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 14,
+          "cumulative_deaths": 11,
+          "health_zone": "Logo",
+          "province": "Ituri",
+          "reported_cfr_pct": 78.6,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 21,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 47,
+          "cumulative_deaths": 12,
+          "health_zone": "Lolwa",
+          "province": "Ituri",
+          "reported_cfr_pct": 25.5,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 22,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 7,
+          "cumulative_deaths": 2,
+          "health_zone": "Mahagi",
+          "province": "Ituri",
+          "reported_cfr_pct": 28.6,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 23,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 213,
+          "cumulative_deaths": 124,
+          "health_zone": "Mambasa",
+          "province": "Ituri",
+          "reported_cfr_pct": 58.2,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 24,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 780,
+          "cumulative_deaths": 390,
+          "health_zone": "Mandima",
+          "province": "Ituri",
+          "reported_cfr_pct": 50.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 25,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 495,
+          "cumulative_deaths": 193,
+          "health_zone": "Mangala",
+          "province": "Ituri",
+          "reported_cfr_pct": 39.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 26,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 765,
+          "cumulative_deaths": 384,
+          "health_zone": "Mongbwalu",
+          "province": "Ituri",
+          "reported_cfr_pct": 50.2,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 27,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 351,
+          "cumulative_deaths": 210,
+          "health_zone": "Nia-Nia",
+          "province": "Ituri",
+          "reported_cfr_pct": 59.8,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 28,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 936,
+          "cumulative_deaths": 356,
+          "health_zone": "Nizi",
+          "province": "Ituri",
+          "reported_cfr_pct": 38.0,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 29,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 146,
+          "cumulative_deaths": 48,
+          "health_zone": "Nyankunde",
+          "province": "Ituri",
+          "reported_cfr_pct": 32.9,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 30,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 31,
+          "cumulative_deaths": 7,
+          "health_zone": "Rimba",
+          "province": "Ituri",
+          "reported_cfr_pct": 22.6,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 31,
+            "table_id": "p2-t4"
+          }
+        },
+        {
+          "cumulative_cases": 1326,
+          "cumulative_deaths": 512,
+          "health_zone": "Rwampara",
+          "province": "Ituri",
+          "reported_cfr_pct": 38.6,
+          "scope": "health_zone",
+          "source": {
+            "page": 2,
+            "source_row": 32,
+            "table_id": "p2-t4"
+          }
+        },
         {
           "cumulative_cases": 86,
           "cumulative_deaths": 27,
@@ -322,7 +689,7 @@
           "source": {
             "page": 3,
             "source_row": 0,
-            "table_id": "p3-t7"
+            "table_id": "p3-t6"
           }
         },
         {
@@ -334,8 +701,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 6,
-            "table_id": "p3-t7"
+            "source_row": 3,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -347,8 +714,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 8,
-            "table_id": "p3-t7"
+            "source_row": 4,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -360,8 +727,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 10,
-            "table_id": "p3-t7"
+            "source_row": 5,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -373,8 +740,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 12,
-            "table_id": "p3-t7"
+            "source_row": 6,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -386,8 +753,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 14,
-            "table_id": "p3-t7"
+            "source_row": 7,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -399,8 +766,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 16,
-            "table_id": "p3-t7"
+            "source_row": 8,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -412,8 +779,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 18,
-            "table_id": "p3-t7"
+            "source_row": 9,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -425,8 +792,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 20,
-            "table_id": "p3-t7"
+            "source_row": 10,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -438,8 +805,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 22,
-            "table_id": "p3-t7"
+            "source_row": 11,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -451,8 +818,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 24,
-            "table_id": "p3-t7"
+            "source_row": 12,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -464,8 +831,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 26,
-            "table_id": "p3-t7"
+            "source_row": 13,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -477,8 +844,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 28,
-            "table_id": "p3-t7"
+            "source_row": 14,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -490,8 +857,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 30,
-            "table_id": "p3-t7"
+            "source_row": 15,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -503,8 +870,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 32,
-            "table_id": "p3-t7"
+            "source_row": 16,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -516,8 +883,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 34,
-            "table_id": "p3-t7"
+            "source_row": 17,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -529,8 +896,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 36,
-            "table_id": "p3-t7"
+            "source_row": 18,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -542,8 +909,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 38,
-            "table_id": "p3-t7"
+            "source_row": 19,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -555,8 +922,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 40,
-            "table_id": "p3-t7"
+            "source_row": 20,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -568,8 +935,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 44,
-            "table_id": "p3-t7"
+            "source_row": 22,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -581,8 +948,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 46,
-            "table_id": "p3-t7"
+            "source_row": 23,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -594,8 +961,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 48,
-            "table_id": "p3-t7"
+            "source_row": 24,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -607,8 +974,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 50,
-            "table_id": "p3-t7"
+            "source_row": 25,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -620,8 +987,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 52,
-            "table_id": "p3-t7"
+            "source_row": 26,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -633,8 +1000,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 54,
-            "table_id": "p3-t7"
+            "source_row": 27,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -646,8 +1013,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 56,
-            "table_id": "p3-t7"
+            "source_row": 28,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -659,8 +1026,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 58,
-            "table_id": "p3-t7"
+            "source_row": 29,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -672,8 +1039,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 62,
-            "table_id": "p3-t7"
+            "source_row": 31,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -685,8 +1052,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 64,
-            "table_id": "p3-t7"
+            "source_row": 32,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -698,8 +1065,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 66,
-            "table_id": "p3-t7"
+            "source_row": 33,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -711,8 +1078,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 68,
-            "table_id": "p3-t7"
+            "source_row": 34,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -724,8 +1091,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 70,
-            "table_id": "p3-t7"
+            "source_row": 35,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -737,8 +1104,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 72,
-            "table_id": "p3-t7"
+            "source_row": 36,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -750,8 +1117,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 74,
-            "table_id": "p3-t7"
+            "source_row": 37,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -763,8 +1130,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 78,
-            "table_id": "p3-t7"
+            "source_row": 39,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -776,8 +1143,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 82,
-            "table_id": "p3-t7"
+            "source_row": 41,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -789,8 +1156,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 84,
-            "table_id": "p3-t7"
+            "source_row": 42,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -802,8 +1169,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 86,
-            "table_id": "p3-t7"
+            "source_row": 43,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -815,8 +1182,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 88,
-            "table_id": "p3-t7"
+            "source_row": 44,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -828,8 +1195,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 92,
-            "table_id": "p3-t7"
+            "source_row": 46,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -841,8 +1208,8 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 96,
-            "table_id": "p3-t7"
+            "source_row": 48,
+            "table_id": "p3-t6"
           }
         },
         {
@@ -854,19 +1221,19 @@
           "scope": "health_zone",
           "source": {
             "page": 3,
-            "source_row": 98,
-            "table_id": "p3-t7"
+            "source_row": 49,
+            "table_id": "p3-t6"
           }
         }
       ],
-      "status": "REVIEW_REQUIRED",
+      "status": "MACHINE_VALIDATED",
       "unallocated_deaths": [
         {
           "province": "Ituri",
           "source": {
             "page": 3,
-            "source_row": 2,
-            "table_id": "p3-t7"
+            "source_row": 1,
+            "table_id": "p3-t6"
           },
           "unallocated_deaths": 493
         }
@@ -1010,5 +1377,5 @@
     }
   },
   "tables_available": 4,
-  "tables_machine_validated": 1
+  "tables_machine_validated": 3
 }

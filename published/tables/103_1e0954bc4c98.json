@@ -38,6 +38,12 @@
       "table": 1
     },
     {
+      "province": null,
+      "reason": "table1_invalid_case_death_rate",
+      "row": 13,
+      "table": 1
+    },
+    {
       "reason": "table1_missing_provincial_or_national_totals",
       "table": 1
     },
@@ -96,6 +102,11 @@
           "province": "Bas-Uélé",
           "reason": "table1_invalid_case_death_rate",
           "row": 11
+        },
+        {
+          "province": null,
+          "reason": "table1_invalid_case_death_rate",
+          "row": 13
         },
         {
           "reason": "table1_missing_provincial_or_national_totals"
