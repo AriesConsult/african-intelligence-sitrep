@@ -8,6 +8,11 @@ import re
 import sys
 import unicodedata
 
+if __package__:
+    from .reconciled_sitreps import load_reconciled_originals
+else:
+    from reconciled_sitreps import load_reconciled_originals
+
 METRICS = ("cases", "deaths")
 ZONE_ALIASES = {
     "drodo": "drodro",
@@ -78,7 +83,7 @@ def load_sitreps(published, national):
     return provinces, dakwa
 
 
-def load_zones(folder, dakwa):
+def load_zones(folder, dakwa, published=None):
     geometry = json.loads((folder / "drc_health_zones.geojson").read_text())
     provinces = defaultdict(set)
     province_names = dict(PROVINCE_LABELS)
@@ -120,6 +125,19 @@ def load_zones(folder, dakwa):
                 names["dakwa"].add("Dakwa")
             values.clear()
 
+    latest = max((day for days in by_zone.values() for day, values in days.items()
+                  if values.get("cases") or values.get("deaths")), default="")
+    if published is not None:
+        for day, report in load_reconciled_originals(published, latest).items():
+            for row in report["zones"]:
+                ident = key(row["name"])
+                ident = ZONE_ALIASES.get(ident, ident)
+                if provinces[ident] != {key(row["province"])}:
+                    continue
+                names[ident].add(row["name"])
+                for metric in METRICS:
+                    by_zone[ident][day][metric].add(row[metric])
+
     zones = []
     for ident, days in sorted(by_zone.items()):
         name = next((label for label in sorted(names[ident]) if key(label) == ident), sorted(names[ident])[0])
@@ -144,7 +162,7 @@ def main(folder, published, national_path, out):
          "series": [{k: v for k, v in row.items() if k != "name"} for row in series]}
         for ident, series in sorted(provinces.items())
     ]
-    locations.extend(load_zones(folder, dakwa))
+    locations.extend(load_zones(folder, dakwa, published))
     out.write_text(json.dumps(locations, ensure_ascii=False) + "\n", encoding="utf-8")
 
 

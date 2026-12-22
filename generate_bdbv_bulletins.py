@@ -8,6 +8,7 @@ never silently treated as verified historical observations.
 import argparse, csv, datetime as dt, gzip, hashlib, html, json, re
 from collections import defaultdict, Counter
 from pathlib import Path
+from scripts.bdbv_forecasts.reconciled_sitreps import ORIGINAL_SOURCE, load_reconciled_originals
 
 FROZEN='c00b8843e6ebae8f0cd846bc43cb564a3893bfd9'
 NATIONAL={'national_cumulative_confirmed_cases':'cases','national_cumulative_confirmed_deaths':'deaths'}
@@ -133,7 +134,9 @@ def weekly_national_ledger(national, as_of, inrb_commit):
             'period_start': start, 'period_end': end, 'source_date': day,
             'baseline_source_date': baseline_day, 'status': status,
             'source_quality': quality,
-            'source_commit': FROZEN if quality == 'historical_qualified' else (inrb_commit if quality else None),
+            'source_commit': FROZEN if quality == 'historical_qualified' else (inrb_commit if quality == 'new_inrb_unverified' else None),
+            **({key: current[key] for key in ('source_report','source_url','source_pdf_sha256')}
+               if quality == ORIGINAL_SOURCE else {}),
             'cases': current['cases'] if current else None,
             'deaths': current['deaths'] if current else None,
             'changes': weekly_change_fields(current, previous),
@@ -168,7 +171,12 @@ def validate_weekly_national_ledger(ledger):
                 not all(type(row[m]) is int for m in WEEKLY_METRICS) or
                 not 0 <= row['deaths'] <= row['cases']):
                 raise ValueError(f'{end}: invalid national snapshot')
-            if not row['source_commit'] or row['source_quality'] not in ('historical_qualified','new_inrb_unverified'):
+            if row['source_quality'] == ORIGINAL_SOURCE:
+                provenance = (row.get('source_report') and row.get('source_url')
+                              and re.fullmatch(r'[a-f0-9]{64}', row.get('source_pdf_sha256') or ''))
+            else:
+                provenance = row['source_commit'] and row['source_quality'] in ('historical_qualified','new_inrb_unverified')
+            if not provenance:
                 raise ValueError(f'{end}: missing national snapshot provenance')
             expected_status = 'reported_change' if baseline_day else ('missing_previous_snapshot' if previous else 'opening_totals')
         else:
@@ -456,6 +464,13 @@ def render_html(r,lang):
     else:
         contact_rows='<tr><td colspan=\"3\">'+('Aucun tableau 4 validé pour la date de référence.' if fr else 'No machine-validated Table 4 for the reference date.')+'</td></tr>'
     delta='; '.join(k+': '+str(v) for k,v in r['changes'].items()) or '—'
+    if r['source_quality']==ORIGINAL_SOURCE:
+        original=r['national_source']
+        source_ref=f'<a href="{html.escape(original["source_url"],quote=True)}#page=2">INSP SitRep {original["source_report"]}</a>'
+        source_description='Rapport original de l’INSP, totaux rapprochés' if fr else ORIGINAL_SOURCE
+    else:
+        source_ref=f'INRB Git SHA: {r["source_commit"]}'
+        source_description=r['source_quality']
     return f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{html.escape(title)} — African Intelligence</title><link rel="stylesheet" href="/assets/css/african-intelligence.css"><style>
 :root{{--bulletin-blue:#097392;--bulletin-dark:#02475a;--bulletin-muted:#526a73;--bulletin-line:#dce9ec;--bulletin-paper:#fff}}
 *{{box-sizing:border-box}}html{{scroll-behavior:smooth}}body{{margin:0;background:#f6f9fa;color:#244953;line-height:1.6}}
@@ -491,7 +506,7 @@ tbody tr:nth-child(even){{background:#f8fbfb}}
 .bulletin-footer{{color:#526a73;font-size:.8rem;line-height:1.65;margin:28px 0;overflow-wrap:anywhere;border-top:1px solid #dce9ec;padding-top:16px}}
 @media(max-width:760px){{.cards{{grid-template-columns:1fr}}.source-digest{{grid-template-columns:1fr}}}}
 @media print{{body{{background:white}}.bulletin-page{{max-width:none}}.source-digest{{display:block}}.digest-item{{break-inside:avoid;margin:10px 0}}.passage p{{display:block}}}}
-</style></head><body><main class="bulletin-page"><nav class="bulletin-nav" aria-label="Bulletin navigation"><a href="/bdvd2026/dashboard.php#bulletins">{"Retour au tableau de bord" if fr else "Back to dashboard"}</a><a href="#annex">{"Annexe numérique" if fr else "Numerical annex"} ↓</a></nav><header class="bulletin-hero"><div class="eyebrow">AFRICAN INTELLIGENCE · BDBV 2026</div><h1>{html.escape(title)}</h1><p>{"Synthèse automatisée sans analyse générée par IA" if fr else "Deterministic source digest without AI-generated interpretation"}</p></header><div class="cards"><article>{labels[0]}<strong>{nums(r['cases'])}</strong></article><article>{labels[1]}<strong>{nums(r['deaths'])}</strong></article><article>{labels[2]}<strong>{(r['deaths']/r['cases']*100):.1f}%</strong></article></div><p class="source-meta"><strong>{"Date des données" if fr else "Source date"}:</strong> {r['source_date']} · {r['source_quality']}</p><p>{labels[5]}: {html.escape(delta)}</p><section class="bulletin-section"><h2>{labels[3]}</h2><p class="source-meta">{(('Tableau 4 · SitRep ' if fr else 'Table 4 · SitRep ')+str(t4['source_report'])+' · '+('Date des contacts : ' if fr else 'Contact reference date: ')+html.escape(str(r.get('table4_source_date') or '—'))) if t4 else ''}</p><div class="data-table-scroll"><table><thead><tr><th>{"Indicateur" if fr else "Indicator"}</th><th>{"Valeur" if fr else "Value"}</th><th>{labels[4]}</th></tr></thead><tbody>{contact_rows}</tbody></table></div></section>{source_digest_html(r,lang)}<div id="annex">{numeric_annex_html(r.get('original_report'),r.get('prior_report'),lang)}</div><footer class="bulletin-footer">INRB Git SHA: {r['source_commit']} · {"Les totaux ne couvrent que les zones qui ont déclaré une valeur; aucune donnée ND n'est convertie en zéro." if fr else "Zone sums include only numeric reporting; missing entries are not zero."} {"Différences des cumuls ≠ incidence réelle." if fr else "Differences in cumulative values are not event-date incidence."}</footer></main></body></html>'''
+</style></head><body><main class="bulletin-page"><nav class="bulletin-nav" aria-label="Bulletin navigation"><a href="/bdvd2026/dashboard.php#bulletins">{"Retour au tableau de bord" if fr else "Back to dashboard"}</a><a href="#annex">{"Annexe numérique" if fr else "Numerical annex"} ↓</a></nav><header class="bulletin-hero"><div class="eyebrow">AFRICAN INTELLIGENCE · BDBV 2026</div><h1>{html.escape(title)}</h1><p>{"Synthèse automatisée sans analyse générée par IA" if fr else "Deterministic source digest without AI-generated interpretation"}</p></header><div class="cards"><article>{labels[0]}<strong>{nums(r['cases'])}</strong></article><article>{labels[1]}<strong>{nums(r['deaths'])}</strong></article><article>{labels[2]}<strong>{(r['deaths']/r['cases']*100):.1f}%</strong></article></div><p class="source-meta"><strong>{"Date des données" if fr else "Source date"}:</strong> {r['source_date']} · {html.escape(source_description)}</p><p>{labels[5]}: {html.escape(delta)}</p><section class="bulletin-section"><h2>{labels[3]}</h2><p class="source-meta">{(('Tableau 4 · SitRep ' if fr else 'Table 4 · SitRep ')+str(t4['source_report'])+' · '+('Date des contacts : ' if fr else 'Contact reference date: ')+html.escape(str(r.get('table4_source_date') or '—'))) if t4 else ''}</p><div class="data-table-scroll"><table><thead><tr><th>{"Indicateur" if fr else "Indicator"}</th><th>{"Valeur" if fr else "Value"}</th><th>{labels[4]}</th></tr></thead><tbody>{contact_rows}</tbody></table></div></section>{source_digest_html(r,lang)}<div id="annex">{numeric_annex_html(r.get('original_report'),r.get('prior_report'),lang)}</div><footer class="bulletin-footer">{source_ref} · {"Les totaux ne couvrent que les zones qui ont déclaré une valeur; aucune donnée ND n'est convertie en zéro." if fr else "Zone sums include only numeric reporting; missing entries are not zero."} {"Différences des cumuls ≠ incidence réelle." if fr else "Differences in cumulative values are not event-date incidence."}</footer></main></body></html>'''
 
 # Publish only source-reconciled aggregate cells in the AI evidence package.
 # The printed INSP SitRep is the SAME source as the INRB transcriptions: these
@@ -551,11 +566,19 @@ def original_table_evidence(snapshot, date):
 
 def build(accepted,output,stage=None,published=None):
     rows,commit=read_evidence(accepted,stage);nat,contacts=aggregate(rows)
+    if len(nat)<2:raise ValueError('Insufficient paired national source snapshots')
+    upstream_end=max(nat)
+    recent_start=(dt.date.fromisoformat(upstream_end)-dt.timedelta(days=14)).isoformat()
+    reconciled=load_reconciled_originals(Path(published),recent_start) if published else {}
+    for day,report in reconciled.items():
+        if day>upstream_end:
+            nat[day]={**report['national'],'source':ORIGINAL_SOURCE,
+                      'source_report':report['report_number'],'source_url':report['source_url'],
+                      'source_pdf_sha256':report['source_pdf_sha256']}
     table4=load_table4(published);narratives=load_narratives(published)
     original_reports=load_original_table_snapshots(published)
     for date,record in table4.items():
         contacts.setdefault(date,{})['table4']=record
-    if len(nat)<2:raise ValueError('Insufficient paired national source snapshots')
     dates=sorted(nat);output=Path(output)
     public=output/'bdvd2026';(public/'assets/data').mkdir(parents=True,exist_ok=True)
     items=[];counts=Counter();daily_evidence=[]
@@ -584,10 +607,12 @@ def build(accepted,output,stage=None,published=None):
         detail=dict(frequency=freq,period_start=start,period_end=end,source_date=day,
                     table4_source_date=max((d for d in table4 if start<=d<=day),default=None),
                     cases=v['cases'],deaths=v['deaths'],
-                    source_quality=v['source'],source_commit=commit if v['source']!='historical_qualified' else FROZEN,
+                    source_quality=v['source'],source_commit=FROZEN if v['source']=='historical_qualified' else (
+                        commit if v['source']=='new_inrb_unverified' else None),
                     contact=contacts.get(day,{}),table4=period_table4,
                     narrative=period_narratives(narratives,start,day,max_reports=2 if freq=='daily' else 4),
-                    original_report=current_original,prior_report=previous_original,changes=delta)
+                    original_report=current_original,prior_report=previous_original,changes=delta,
+                    national_source=v)
         if freq=='daily':
             # Machine-readable, source-linked input for the separate analytical layer.
             # Published source observations and draft interpretations remain distinct.
@@ -618,13 +643,15 @@ def build(accepted,output,stage=None,published=None):
             langs.append({'lang':lang,'url':'/bdvd2026/bulletins/'+freq+'/'+end+'-'+lang+'.html'})
         title={'daily':'Daily','weekly':'Weekly','monthly':'Monthly'}[freq]+' source bulletin · '+end
         items.append({'status':'published','frequency':freq,'period_end':end,'period_start':start,'source_date':day,
-              'title':title,'summary':'Deterministic INRB GitHub source digest; provisional cumulative reporting, not onset-date incidence.',
+              'title':title,'summary':'Deterministic source digest from reconciled INSP reporting.' if v['source']==ORIGINAL_SOURCE
+                      else 'Deterministic INRB GitHub source digest; provisional cumulative reporting, not onset-date incidence.',
               'languages':langs,'automation':'rule_based_unreviewed'})
         counts[freq]+=1
     (output/'BULLETIN_ANALYTICAL_EVIDENCE.json').write_text(json.dumps({
         'schema_version':'ai-bdbv-analytical-evidence-v1',
         'source_classification':'mixed_qualified_historical_and_unverified_new_inrb',
         'interpretation_status':'NOT_REVIEWED',
+        'reconciled_original_sitreps':list(reconciled.values()),
         'days':daily_evidence},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (public/'assets/data/bulletins_public.json').write_text(json.dumps({'schema_version':'ai-bdbv-published-bulletins-v1','publication_mode':'automated_unreviewed_no_ai','historical_git_commit':FROZEN,'new_git_commit':commit,'bulletins':items},ensure_ascii=False),encoding='utf-8')
     (public/'assets/data/weekly_national_public.json').write_text(json.dumps(weekly,ensure_ascii=False),encoding='utf-8')

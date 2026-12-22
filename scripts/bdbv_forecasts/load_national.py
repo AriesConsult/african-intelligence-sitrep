@@ -8,6 +8,10 @@ from pathlib import Path
 import re
 import sys
 
+if __package__:
+    from .reconciled_sitreps import load_reconciled_originals
+else:
+    from reconciled_sitreps import load_reconciled_originals
 
 def load_counts(path, metric):
     column = f"national_cumulative_confirmed_{metric}"
@@ -33,7 +37,7 @@ def load_counts(path, metric):
     return counts
 
 
-def main(folder, output):
+def main(folder, output, published=Path("published")):
     counts = {
         metric: load_counts(folder / f"insp_sitrep__national_cumulative_confirmed_{metric}__daily.csv", metric)
         for metric in ("cases", "deaths")
@@ -46,6 +50,11 @@ def main(folder, output):
     ]
     if not records:
         raise ValueError("The national series has no paired observations")
+    for day, report in load_reconciled_originals(published, records[-1]["date"]).items():
+        records.append({
+            "date": day, **report["national"], "original_sitrep_number": report["report_number"],
+            "original_source_url": report["source_url"], "original_pdf_sha256": report["source_pdf_sha256"],
+        })
     output.write_text(json.dumps(records, indent=2) + "\n", encoding="utf-8")
 
 

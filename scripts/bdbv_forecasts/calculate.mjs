@@ -191,6 +191,10 @@ const locations = fitted.map(fit=>fit.result);
 const trials = fitted.filter(fit=>fit.result.scope!=='zone').flatMap(fit=>benchmarks(fit.result,fit.weeks));
 const base = {reference_date:reference,issued_at:issued,source_latest_report:latest.date,source_revision:revision,
   input_sha256:inputHash};
+if(latest.original_sitrep_number){
+  base.source_latest_original = {report_number:latest.original_sitrep_number,
+    source_url:latest.original_source_url, source_pdf_sha256:latest.original_pdf_sha256};
+}
 const releaseHash = createHash('sha256').update(JSON.stringify({reference,inputHash,locations,trials})).digest('hex');
 const archive = {schema_version:'ai-bdbv-geographic-forecasts-v2',...base,release_sha256:releaseHash,
   sitrep_archive_revision:reportRevision,locations};

@@ -5,6 +5,7 @@ from pathlib import Path
 import pytest
 
 from sitrep_tables import extract_five_tables, table_4
+from scripts.bdbv_forecasts.reconciled_sitreps import load_reconciled_originals
 
 
 QUEUE = Path(__file__).resolve().parents[1] / "review_queue"
@@ -43,3 +44,51 @@ def test_unnumbered_contact_grid_with_disagreeing_totals_does_not_publish():
     row[row.index("25 986")] = "25 987"
     contact = table_4(doc, {})
     assert contact is None or contact["status"] != "MACHINE_VALIDATED"
+
+
+def test_original_sitrep_can_extend_bulletins_and_forecasts(tmp_path):
+    from generate_bdbv_bulletins import build, FROZEN
+    from scripts.bdbv_forecasts.load_national import main as load_national
+
+    snapshot = extract_five_tables(original(219))
+    sha = snapshot["source_sha256"]
+    relative = f"tables/219_{sha[:12]}.json"
+    published = tmp_path / "published"
+    (published / "tables").mkdir(parents=True)
+    (published / relative).write_text(json.dumps(snapshot))
+    (published / "table_index.json").write_text(json.dumps({"reports": [{
+        "date": "2026-12-19", "report_number": 219, "sha256": sha, "snapshot_path": relative,
+    }]}))
+    received = load_reconciled_originals(published, "2026-12-18")["2026-12-19"]
+    assert received["national"] == {"cases": 13637, "deaths": 6843}
+    assert len(received["zones"]) == 69
+    assert any(z["name"] == "Dakwa" and z["cases"] == 1 for z in received["zones"])
+    assert load_reconciled_originals(published, "2026-12-19") == {}
+
+    accepted = tmp_path / "accepted.csv"
+    accepted.write_text(
+        "date,metric_id,geography_raw,curated_value,curated_revision_commit,"
+        "acceptance_tier,curated_value_eligible_for_qualified_descriptive_use\n"
+        + "".join(
+            f"{day},national_cumulative_confirmed_{metric},DRC,{value},{FROZEN},C_PINNED_CURATED_INRB_ONLY,TRUE\n"
+            for day, cases, deaths in [("2026-12-13", 13278, 6635), ("2026-12-18", 13566, 6800)]
+            for metric, value in [("cases", cases), ("deaths", deaths)]
+        )
+    )
+    output = tmp_path / "bulletins"
+    assert build(accepted, output, published=published)["latest"] == "2026-12-19"
+    evidence = json.loads((output / "BULLETIN_ANALYTICAL_EVIDENCE.json").read_text())
+    assert evidence["days"][-1]["original_sitrep_number"] == 219
+    assert evidence["days"][-1]["follow_up_pct"] == 78.9
+    assert evidence["days"][-1]["source_commit"] is None
+    assert evidence["reconciled_original_sitreps"] == [received]
+    for language in ("en", "fr"):
+        page = output / f"bdvd2026/bulletins/daily/2026-12-19-{language}.html"
+        assert received["source_url"] in page.read_text()
+
+    for metric, value in [("cases", 13566), ("deaths", 6800)]:
+        key = f"national_cumulative_confirmed_{metric}"
+        (tmp_path / f"insp_sitrep__{key}__daily.csv").write_text(f"nom,date,{key}\nDRC,2026-12-18,{value}\n")
+    forecast_input = tmp_path / "national.json"
+    load_national(tmp_path, forecast_input, published)
+    assert json.loads(forecast_input.read_text())[-1]["original_pdf_sha256"] == sha
