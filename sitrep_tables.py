@@ -107,6 +107,8 @@ def table_1(doc,output):
     rows=[]; national=None;flags=[]
     for i,r in enumerate(t['rows']):
         if len(r)<5:continue
+        if not norm(r[0]) and norm(r[1]) in ('total','total general'):
+            r=[r[1],'',*r[2:]]
         p=scope_of(r[0]);is_total=bool(re.fullmatch('total(?: general)?',norm(r[0]))) or (not norm(r[0]) and count(r[2]) is not None and count(r[3]) is not None and i>=6)
         if not p and not is_total:continue
         nc,c,d,pct=(count(r[1]),count(r[2]),count(r[3]),percent(r[4]))
@@ -152,8 +154,16 @@ def table_2(doc,output):
     # Table 2 is across two pages: page 2 line-grid, page 3 clean text-grid.
     first=table(doc,2)
     if not first:return None
-    other=next((t for t in doc.get('tables',[]) if t['page']==first['page']+1 and t.get('extractor')=='pdfplumber-text'
-               and len(t.get('rows',[]))>40 and max(map(len,t['rows']))==8),None)
+    compact_headers=[i for i,r in enumerate(first['rows'][:6])
+                     if len(r)==8 and [norm(x) for x in r[1:4]]==['cas (n)','deces (n)','letalite']]
+    compact=len(compact_headers)==1
+    continuation=[t for t in doc.get('tables',[]) if t['page']==first['page']+1
+                  and len(t.get('rows',[]))>40 and max(map(len,t['rows']))==8]
+    grids=[t for t in continuation if t.get('extractor')=='pdfplumber-lines']
+    if compact and len(grids)==1:
+        other=grids[0]
+    else:
+        other=next((t for t in continuation if t.get('extractor')=='pdfplumber-text'),None)
     if not other:
         return {'status':'REVIEW_REQUIRED','rows':[],'flags':[{'reason':'table2_continuation_not_extractable'}]}
     records=[];provrows=[];unallocated=[];issues=[];province=None
@@ -178,9 +188,15 @@ def table_2(doc,output):
                 row.update(new_cases_24h=nc,community_deaths_24h=dc,cte_deaths_24h=dh,deaths_24h=dt)
             provrows.append(row)
         else:records.append(row)
-    for i,r in enumerate(first['rows'][4:],start=4):
+    start=compact_headers[0]+1 if compact else 4
+    for i,r in enumerate(first['rows'][start:],start=start):
         if not r or not norm(r[0]):continue
-        label=norm(r[0]);label=r[0].strip().replace('\n',' ')
+        label=r[0].strip().replace('\n',' ')
+        if compact:
+            if len(r)!=8:continue
+            add(label,count(r[1]),count(r[2]),percent(r[3]),cell_prov(first,i),
+                *(count(value) for value in r[4:8]))
+            continue
         c=count(r[1]) if len(r)>1 else None
         d=next((count(r[k]) for k in (3,4) if k<len(r) and count(r[k]) is not None),None)
         pct=percent(r[5]) if len(r)>5 else None
@@ -190,8 +206,18 @@ def table_2(doc,output):
         dh=count(r[10]) if len(r)>10 else None
         dt=count(r[11]) if len(r)>11 else None
         add(label,c,d,pct,cell_prov(first,i),nc,dc,dh,dt)
+    parts=[other]
+    national1=(output['tables'].get('table_1') or {}).get('national')
+    if compact and national1 and not any(r and norm(r[0])=='total' for r in other['rows']):
+        tail=[t for t in doc.get('tables',[]) if t['page']==other['page']+1
+              and t.get('extractor')=='pdfplumber-lines' and 1<=len(t['rows'])<=10
+              and all(len(r)==8 for r in t['rows'])
+              and norm(t['rows'][-1][0])=='total'
+              and count(t['rows'][-1][1])==national1['cumulative_cases']
+              and count(t['rows'][-1][2])==national1['cumulative_deaths']]
+        if len(tail)==1:parts.extend(tail)
     pending=''
-    for i,r in enumerate(other['rows']):
+    for part,i,r in ((p,i,r) for p in parts for i,r in enumerate(p['rows'])):
         if not r or not norm(r[0]):continue
         name=r[0].strip().replace('\n',' ')
         if all(not norm(x) for x in r[1:]):
@@ -207,7 +233,7 @@ def table_2(doc,output):
         dc=count(r[5]) if len(r)>5 else None
         dh=count(r[6]) if len(r)>6 else None
         dt=count(r[7]) if len(r)>7 else None
-        add(name,c,d,pct,cell_prov(other,i),nc,dc,dh,dt)
+        add(name,c,d,pct,cell_prov(part,i),nc,dc,dh,dt)
     # Avoid duplicate province/zone collisions and conflicting rows.
     distinct={};duplicates=[]
     for row in records:
@@ -223,7 +249,7 @@ def table_2(doc,output):
             if expected and (row['cumulative_cases']!=expected['cumulative_cases'] or row['cumulative_deaths']!=expected['cumulative_deaths']):
                 issues.append({'reason':'table2_table1_provincial_disagreement','province':row['province']})
     elif not t1:issues.append({'reason':'table1_unavailable_for_crosscheck'})
-    national=next((r for r in other['rows'] if r and norm(r[0])=='total'),None)
+    national=next((r for part in parts for r in part['rows'] if r and norm(r[0])=='total'),None)
     if national and t1 and t1.get('national'):
         if count(national[1])!=t1['national']['cumulative_cases'] or count(national[2])!=t1['national']['cumulative_deaths']:
             issues.append({'reason':'table2_table1_national_disagreement'})
@@ -376,44 +402,87 @@ def table_3(doc,output):
     return {'status':'MACHINE_VALIDATED' if not flags else 'REVIEW_REQUIRED','rows':records,'national':national,
             'flags':flags,'reporting_gaps':missing,'note':'Only reporting provinces are summed; ND is never zero.'}
 
-def table_4(doc,output):
-    """Decode contact follow-up tables with varying blank-cell offsets.
+CONTACT_HEADERS={
+    'province': ('province','dps'),
+    'contacts_to_follow': ('contacts sous suivi','contacts a suivre'),
+    'contacts_seen': ('contacts vus','contacts suivis'),
+    'contact_follow_up_rate': ('taux de suivi',),
+}
 
-    A header row determines field coordinates: pdfplumber may shift the whole
-    table by one or more columns without changing the PDF's actual meaning.
-    Never infer a missing numeric denominator or silently treat ND as zero.
-    """
-    t=table(doc,4)
-    if not t:return None
-    # Earlier SitReps used Table 4 for PoE/PoC, not contact follow-up.
-    # Distinguish by original source heading; never decode cross-border columns as contacts.
-    source_heading=norm(t.get('title_context') or '')
-    if 'poe/poc' in source_heading or 'poc/poe' in source_heading:
-        return None
-    labels={'province':('province','dps'),
-            'contacts_to_follow':('contacts sous suivi','contacts a suivre'),
-            'contacts_seen':('contacts vus','contacts suivis'),
-            'contact_follow_up_rate':('taux de suivi',)}
+def _contact_header(t):
     headers=[]
     for row in t['rows'][:7]:
         positions={}
-        for key,synonyms in labels.items():
+        for key,synonyms in CONTACT_HEADERS.items():
             matches=[i for i,value in enumerate(row)
                      if norm(value) in synonyms]
             if len(matches)==1:positions[key]=matches[0]
         if len(positions)==4 and len(set(positions.values()))==4:
-            ids=[positions[k] for k in labels]
+            ids=[positions[k] for k in CONTACT_HEADERS]
             if ids==sorted(ids):headers.append(positions)
-    if len(headers)!=1:
-        return {'status':'REVIEW_REQUIRED','rows':[],'flags':[{'reason':'table4_ambiguous_or_missing_header'}]}
-    pos=headers[0]
+    return headers[0] if len(headers)==1 else None
+
+def _compact_contact_grid(t, header):
+    """Resolve empty visual spacer cells while retaining original row indices."""
+    header_values=list(header.values())
+    rows=[['']*4 for _ in t['rows']]
+    found_header=False
+    for i, row in enumerate(t['rows']):
+        cells=[value for value in row if norm(value)]
+        if not found_header:
+            if len(cells)==4 and len(row)>max(header_values) and cells==[row[j] for j in header_values]:
+                rows[i]=cells
+                found_header=True
+            continue
+        if not cells:continue
+        first=norm(cells[0])
+        is_label=scope_of(first) or first in ('total','total general')
+        if is_label and len(cells) in (1,4):
+            rows[i]=cells if len(cells)==4 else [*cells,'','','']
+        elif len(cells)==3 and i+1<len(t['rows']):
+            following=[v for v in t['rows'][i+1] if norm(v)]
+            if len(following)!=1 or not (scope_of(following[0]) or norm(following[0]) in ('total','total general')):
+                return None
+            rows[i]=['',*cells]
+        else:
+            return None
+    return {**t,'rows':rows} if found_header else None
+
+def table_4(doc,output):
+    """Find a contact grid by its caption or four distinct printed headings."""
+    numbered=table(doc,4)
+    legacy=None
+    if numbered is not None:
+        title=norm(numbered.get('title_context'))
+        if 'poe/poc' not in title and 'poc/poe' not in title:
+            header=_contact_header(numbered)
+            if header:
+                legacy=_parse_contact_grid(doc,numbered,header)
+                if legacy['status']=='MACHINE_VALIDATED':return legacy
+            else:
+                legacy={'status':'REVIEW_REQUIRED','rows':[],'flags':[{'reason':'table4_ambiguous_or_missing_header'}]}
+    candidates=[]
+    for original in doc.get('tables',[]):
+        if original.get('extractor')!='pdfplumber-lines':continue
+        header=_contact_header(original)
+        if header is None:continue
+        compact=_compact_contact_grid(original,header)
+        if compact is None:continue
+        result=_parse_contact_grid(doc,compact,{key:i for i,key in enumerate(CONTACT_HEADERS)},continuations=False)
+        if result['status']=='MACHINE_VALIDATED':candidates.append(result)
+    if len(candidates)==1:return candidates[0]
+    if len(candidates)>1:
+        return {'status':'REVIEW_REQUIRED','rows':[],'flags':[{'reason':'table4_ambiguous_contact_grid'}]}
+    return legacy
+
+def _parse_contact_grid(doc,t,pos,continuations=True):
     rows=[];national=None;flags=[];gaps=[]
     source_rows=[(i,row,pos,t) for i,row in enumerate(t['rows'])]
     # If the report breaks the contact grid across pages, the continuation
     # can shift its column origins by one. Require a unique arithmetic match
     # on a printed Total row before considering those rows part of the table.
     next_parts=[part for part in doc.get('tables',[])
-        if part.get('page')==t['page']+1
+        if continuations and part.get('page')==t['page']+1
         and part.get('extractor')=='pdfplumber-lines'
         and len(part.get('rows',[]))<=10
         and any(norm(row[0]) in ('total','total general') for row in part.get('rows',[]) if row)]
@@ -491,7 +560,7 @@ def table_4(doc,output):
         if prov:rows.append(rec)
         elif national is not None:flags.append({'reason':'table4_duplicate_national_total'})
         else:national=rec
-    if national is None and not any(f.get('reason')=='table4_ambiguous_page_continuation' for f in flags):
+    if continuations and national is None and not any(f.get('reason')=='table4_ambiguous_page_continuation' for f in flags):
         # A subset of SitReps prints the Total as the FIRST TEXT LINE of the
         # following page without PDF grid lines. Read that line only, require
         # a unique fully numerical tuple, and then enforce province summation.
@@ -507,7 +576,7 @@ def table_4(doc,output):
                               'contact_follow_up_rate':pct,
                               'source':{'page':follow[0]['page'],
                                         'table_id':'next-page-printed-contact-total','source_row':0}}
-    if national is None:
+    if continuations and national is None:
         # The archived review queue sometimes stores table candidates without
         # doc['pages']. The next page's PDF title context retains the printed
         # two-row "Total" / count-count-rate sequence. Require a UNIQUE match.
@@ -526,6 +595,9 @@ def table_4(doc,output):
                                    'table_id':part['table_id'],'source_row':0}})
         if len(candidates)==1:national=candidates[0]
         elif len(candidates)>1:flags.append({'reason':'table4_ambiguous_printed_continuation'})
+    scopes=[row['scope'] for row in rows]+[gap['scope'] for gap in gaps]
+    if len(scopes)!=len(set(scopes)):
+        flags.append({'reason':'table4_duplicate_province'})
     if national is None or len(rows)<4:
         flags.append({'reason':'table4_missing_national_or_provinces'})
     else:
