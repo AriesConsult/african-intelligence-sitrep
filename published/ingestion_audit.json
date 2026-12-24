@@ -1,12 +1,12 @@
 {
   "schema_version": "bdbv-ingestion-audit-v1",
-  "generated_at": "2026-12-23T12:30:44.136265+00:00",
+  "generated_at": "2026-12-24T12:39:04.866610+00:00",
   "assessment": "PARTIAL_VALIDATION",
   "collected": {
-    "registry_documents": 212,
-    "queue_documents_verified": 212,
-    "unique_report_numbers": 204,
-    "highest_report_number": 221,
+    "registry_documents": 213,
+    "queue_documents_verified": 213,
+    "unique_report_numbers": 205,
+    "highest_report_number": 222,
     "numbering_gaps_not_equivalent_to_missing_publications": [
       3,
       7,
@@ -28,29 +28,29 @@
     ]
   },
   "tables": {
-    "indexed_reports": 204,
+    "indexed_reports": 205,
     "validation_distribution": {
       "0": 118,
       "1": 35,
       "2": 20,
-      "3": 26,
+      "3": 27,
       "4": 4,
       "5": 1
     },
     "reports_with_at_least_n_validated_tables": {
-      "1": 86,
-      "2": 51,
-      "3": 31,
+      "1": 87,
+      "2": 52,
+      "3": 32,
       "4": 5,
       "5": 1
     },
     "rows_recovered": {
       "table_1": {
-        "records_with_rows": 116,
+        "records_with_rows": 117,
         "status_unavailable_from_index": true
       },
       "table_2": {
-        "records_with_rows": 113,
+        "records_with_rows": 114,
         "status_unavailable_from_index": true
       },
       "table_3": {
@@ -58,7 +58,7 @@
         "status_unavailable_from_index": true
       },
       "table_4": {
-        "records_with_rows": 47,
+        "records_with_rows": 48,
         "status_unavailable_from_index": true
       },
       "table_5": {
@@ -67,14 +67,14 @@
       }
     },
     "status_distribution": {
-      "PARTIAL_REVIEW_REQUIRED": 197,
+      "PARTIAL_REVIEW_REQUIRED": 198,
       "VALIDATED_WHERE_RECONCILED": 1,
       "REVISION_REQUIRES_REVIEW": 6
     }
   },
   "feed": {
-    "observations_declared": 167,
-    "observations_verified": 167,
+    "observations_declared": 170,
+    "observations_verified": 170,
     "metrics": [
       "alerts_received",
       "alerts_validated",
@@ -98,23 +98,22 @@
   ],
   "narratives": {
     "status": "ALL_CATALOGUED_REPORTS_CLASSIFIED",
-    "reports_with_candidates": 212,
-    "candidate_blocks_for_review": 5517,
+    "reports_with_candidates": 213,
+    "candidate_blocks_for_review": 5534,
     "unclassified_report_numbers": [],
     "last_run_failures": [],
     "all_candidates_require_review": true
   },
   "original_pdf_archives": {
     "status": "PARTIAL",
-    "archived_document_hashes": 210,
-    "latest_report_hashes": 204,
-    "remaining_latest_hashes": 2,
+    "archived_document_hashes": 212,
+    "latest_report_hashes": 205,
+    "remaining_latest_hashes": 1,
     "unarchived_report_keys": [
-      "220:4dbd224abbee7fd78e88d45e2ea35dac4700f7b9c06fde87d66a7fde70b05482",
-      "221:dee93da77c8d21586247d128d31dd2de3e5ce4006b78de6d9ed9e119f3134e43"
+      "222:35b663b89a34f7eda8f48d9d180ff673b61d77d90ca19268e62382731d9d3198"
     ],
     "malformed_archive_index_keys": [],
-    "release_count": 37,
+    "release_count": 38,
     "note": "Immutable GitHub Release inventory; archive asset checksums are in embedded manifests."
   }
 }
