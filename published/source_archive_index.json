@@ -2139,10 +2139,20 @@
       "report_number": 223,
       "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68",
       "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N223_23-12-2026_VF.pdf"
+    },
+    "224:f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8": {
+      "archive_member": "SitRep_224_f1114fd8a95f.pdf",
+      "download_url": "https://github.com/AriesConsult/african-intelligence-sitrep/releases/download/bdbv-sitrep-originals-51943251266/original_sitreps.zip",
+      "pdf_bytes": 919155,
+      "release_tag": "bdbv-sitrep-originals-51943251266",
+      "report_date": "2026-12-24",
+      "report_number": 224,
+      "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8",
+      "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N224_24-12-2026_VF.pdf"
     }
   },
-  "archived_documents": 214,
-  "generated_at": "2026-12-25T12:25:33.862630+00:00",
+  "archived_documents": 215,
+  "generated_at": "2026-12-26T11:48:43.902483+00:00",
   "releases": [
     {
       "created_at": "2026-11-07T21:09:27.514631+00:00",
@@ -2383,6 +2393,12 @@
       "download_url": "https://github.com/AriesConsult/african-intelligence-sitrep/releases/download/bdbv-sitrep-originals-51784597757/original_sitreps.zip",
       "source_count": 1,
       "tag": "bdbv-sitrep-originals-51784597757"
+    },
+    {
+      "created_at": "2026-12-26T11:48:40.807426+00:00",
+      "download_url": "https://github.com/AriesConsult/african-intelligence-sitrep/releases/download/bdbv-sitrep-originals-51943251266/original_sitreps.zip",
+      "source_count": 1,
+      "tag": "bdbv-sitrep-originals-51943251266"
     }
   ],
   "schema_version": "bdbv-pdf-release-index-v1"

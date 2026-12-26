@@ -1,5 +1,5 @@
 {
-  "candidate_blocks_checked": 5553,
+  "candidate_blocks_checked": 5574,
   "daily_topic_mentions": [
     {
       "candidate_blocks": 3,
@@ -14064,212 +14064,290 @@
       "date": "2026-12-23",
       "mentioning_reports": 1,
       "topic": "vaccination"
+    },
+    {
+      "candidate_blocks": 5,
+      "date": "2026-12-24",
+      "mentioning_reports": 1,
+      "topic": "border_screening"
+    },
+    {
+      "candidate_blocks": 7,
+      "date": "2026-12-24",
+      "mentioning_reports": 1,
+      "topic": "community_engagement"
+    },
+    {
+      "candidate_blocks": 5,
+      "date": "2026-12-24",
+      "mentioning_reports": 1,
+      "topic": "contact_tracing"
+    },
+    {
+      "candidate_blocks": 7,
+      "date": "2026-12-24",
+      "mentioning_reports": 1,
+      "topic": "ipc_and_burials"
+    },
+    {
+      "candidate_blocks": 6,
+      "date": "2026-12-24",
+      "mentioning_reports": 1,
+      "topic": "laboratory"
+    },
+    {
+      "candidate_blocks": 6,
+      "date": "2026-12-24",
+      "mentioning_reports": 1,
+      "topic": "logistics_and_supplies"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-12-24",
+      "mentioning_reports": 1,
+      "topic": "psychosocial_support"
+    },
+    {
+      "candidate_blocks": 1,
+      "date": "2026-12-24",
+      "mentioning_reports": 1,
+      "topic": "security"
+    },
+    {
+      "candidate_blocks": 7,
+      "date": "2026-12-24",
+      "mentioning_reports": 1,
+      "topic": "service_continuity"
+    },
+    {
+      "candidate_blocks": 10,
+      "date": "2026-12-24",
+      "mentioning_reports": 1,
+      "topic": "surveillance_and_alerts"
+    },
+    {
+      "candidate_blocks": 11,
+      "date": "2026-12-24",
+      "mentioning_reports": 1,
+      "topic": "treatment_capacity"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-12-24",
+      "mentioning_reports": 1,
+      "topic": "unclassified"
+    },
+    {
+      "candidate_blocks": 2,
+      "date": "2026-12-24",
+      "mentioning_reports": 1,
+      "topic": "vaccination"
     }
   ],
   "event_type_province_clusters": [
     {
-      "candidate_passages": 450,
+      "candidate_passages": 454,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 120,
+      "distinct_reporting_sitreps": 121,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-07-26",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "1. COORDINATION 1.1. Principales Actions La coordination inter-DPS (Tshopo et Bas-Uélé) sous SGI maintient un pilotage quotidien actif à travers les réunions de coordination et de piliers, la supervis",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
+            "candidate_id": "224-p04-b003-e6dc515fad",
+            "date": "2026-12-24",
+            "page": 4,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Le laboratoire a reçu 372 échantillons, analysé 315 et maintient 38 en cours, avec 34/177 positifs sur les nouveaux (19,2 %), 26/82 sur les repr",
+          "source": {
+            "candidate_id": "224-p07-b001-d857b80db3",
+            "date": "2026-12-24",
             "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
+          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
           "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
+            "candidate_id": "224-p08-b000-5662f99a0d",
+            "date": "2026-12-24",
             "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
-          "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
-            "page": 9,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 481,
+      "candidate_passages": 485,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 137,
+      "distinct_reporting_sitreps": 138,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-06-30",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Le laboratoire a reçu 372 échantillons, analysé 315 et maintient 38 en cours, avec 34/177 positifs sur les nouveaux (19,2 %), 26/82 sur les repr",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
+            "candidate_id": "224-p07-b001-d857b80db3",
+            "date": "2026-12-24",
             "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
+          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
           "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
+            "candidate_id": "224-p08-b000-5662f99a0d",
+            "date": "2026-12-24",
             "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
+          "excerpt": "rupture à Makeke/Mandima) et la prise en charge nutritionnelle/LNPE/SLM des nourrissons et cas MAS/MAM. Le suivi clinique détaillé d'un cas critique illustre la stabilisation sous réanimation lourde à",
           "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
+            "candidate_id": "224-p09-b000-6f3dd3f5a1",
+            "date": "2026-12-24",
             "page": 9,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 737,
+      "candidate_passages": 740,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 196,
+      "distinct_reporting_sitreps": 197,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-05-19",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Ituri",
       "recent_examples": [
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Le laboratoire a reçu 372 échantillons, analysé 315 et maintient 38 en cours, avec 34/177 positifs sur les nouveaux (19,2 %), 26/82 sur les repr",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
+            "candidate_id": "224-p07-b001-d857b80db3",
+            "date": "2026-12-24",
             "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
+          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
           "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
+            "candidate_id": "224-p08-b000-5662f99a0d",
+            "date": "2026-12-24",
             "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
+          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
           "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
-            "page": 9,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "candidate_id": "224-p10-b000-7d4f3ffc32",
+            "date": "2026-12-24",
+            "page": 10,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 736,
+      "candidate_passages": 742,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 186,
+      "distinct_reporting_sitreps": 187,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-05-27",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Nord-Kivu",
       "recent_examples": [
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Le laboratoire a reçu 372 échantillons, analysé 315 et maintient 38 en cours, avec 34/177 positifs sur les nouveaux (19,2 %), 26/82 sur les repr",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
+            "candidate_id": "224-p07-b001-d857b80db3",
+            "date": "2026-12-24",
             "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
+          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
           "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
+            "candidate_id": "224-p08-b000-5662f99a0d",
+            "date": "2026-12-24",
             "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
+          "excerpt": "rupture à Makeke/Mandima) et la prise en charge nutritionnelle/LNPE/SLM des nourrissons et cas MAS/MAM. Le suivi clinique détaillé d'un cas critique illustre la stabilisation sous réanimation lourde à",
           "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
+            "candidate_id": "224-p09-b000-6f3dd3f5a1",
+            "date": "2026-12-24",
             "page": 9,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 151,
+      "candidate_passages": 153,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 49,
+      "distinct_reporting_sitreps": 50,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-10-19",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Nord-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Le laboratoire a reçu 372 échantillons, analysé 315 et maintient 38 en cours, avec 34/177 positifs sur les nouveaux (19,2 %), 26/82 sur les repr",
+          "source": {
+            "candidate_id": "224-p07-b001-d857b80db3",
+            "date": "2026-12-24",
+            "page": 7,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
+          "excerpt": "rupture à Makeke/Mandima) et la prise en charge nutritionnelle/LNPE/SLM des nourrissons et cas MAS/MAM. Le suivi clinique détaillé d'un cas critique illustre la stabilisation sous réanimation lourde à",
+          "source": {
+            "candidate_id": "224-p09-b000-6f3dd3f5a1",
+            "date": "2026-12-24",
+            "page": 9,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
         {
           "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
           "source": {
             "candidate_id": "223-p07-b000-448c4f96cb",
             "date": "2026-12-23",
             "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
-          "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
-            "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
-          "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
-            "page": 9,
             "report_number": 223,
             "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
           }
@@ -14320,98 +14398,118 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 139,
+      "candidate_passages": 142,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 59,
+      "distinct_reporting_sitreps": 60,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-09-11",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Sud-Ubangi",
       "recent_examples": [
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
-            "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
-          "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
+            "candidate_id": "224-p08-b000-5662f99a0d",
+            "date": "2026-12-24",
             "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
+          "excerpt": "rupture à Makeke/Mandima) et la prise en charge nutritionnelle/LNPE/SLM des nourrissons et cas MAS/MAM. Le suivi clinique détaillé d'un cas critique illustre la stabilisation sous réanimation lourde à",
           "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
+            "candidate_id": "224-p09-b000-6f3dd3f5a1",
+            "date": "2026-12-24",
             "page": 9,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
+          "excerpt": "2.7. Communication sur les risques et engagement communautaire (CREC) 2.7.1. Principales actions Nord-Kivu : La mobilisation a touché 131 557 personnes en VAD (47 565 visites), 24 123 en causeries (47",
+          "source": {
+            "candidate_id": "224-p09-b001-75e9f2ed27",
+            "date": "2026-12-24",
+            "page": 9,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 585,
+      "candidate_passages": 591,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 150,
+      "distinct_reporting_sitreps": 151,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-06-30",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Tshopo",
       "recent_examples": [
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "1. COORDINATION 1.1. Principales Actions La coordination inter-DPS (Tshopo et Bas-Uélé) sous SGI maintient un pilotage quotidien actif à travers les réunions de coordination et de piliers, la supervis",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
+            "candidate_id": "224-p04-b003-e6dc515fad",
+            "date": "2026-12-24",
+            "page": 4,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
+          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Le laboratoire a reçu 372 échantillons, analysé 315 et maintient 38 en cours, avec 34/177 positifs sur les nouveaux (19,2 %), 26/82 sur les repr",
+          "source": {
+            "candidate_id": "224-p07-b001-d857b80db3",
+            "date": "2026-12-24",
             "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
+          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
           "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
+            "candidate_id": "224-p08-b000-5662f99a0d",
+            "date": "2026-12-24",
             "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
-          "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
-            "page": 9,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 385,
+      "candidate_passages": 387,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 182,
+      "distinct_reporting_sitreps": 183,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-05-14",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "geography_not_explicit",
       "recent_examples": [
+        {
+          "excerpt": "de Kabondo (OMS), assuré l'appui transport aux piliers et actualisé les stocks. Le besoin de 2 pirogues motorisées pour Lubunga et la pré-rupture en EPI (Tyvek et Tychem) constituent les alertes majeu",
+          "source": {
+            "candidate_id": "224-p11-b000-a42cf4be07",
+            "date": "2026-12-24",
+            "page": 11,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
+          "excerpt": "Entre le 17 et le 18 mai 2026, les autorités nationales, avec l'appui des partenaires, ont renforcé la riposte par la déclaration de l'urgence de santé publique de portée nationale puis continentale, ",
+          "source": {
+            "candidate_id": "224-p12-b007-a25f7bfabc",
+            "date": "2026-12-24",
+            "page": 12,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
         {
           "excerpt": "1. COORDINATION 1.1. Principales Actions Les activités de coordination se traduisent principalement par la participation aux réunions de coordination provinciale du SGI, la collecte, la compilation, l",
           "source": {
@@ -14421,233 +14519,213 @@
             "report_number": 223,
             "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
           }
-        },
-        {
-          "excerpt": "Entre le 17 et le 18 mai 2026, les autorités nationales, avec l'appui des partenaires, ont renforcé la riposte par la déclaration de l'urgence de santé publique de portée nationale puis continentale, ",
-          "source": {
-            "candidate_id": "223-p12-b007-a25f7bfabc",
-            "date": "2026-12-23",
-            "page": 12,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "Entre le 17 et le 18 mai 2026, les autorités nationales, avec l'appui des partenaires, ont renforcé la riposte par la déclaration de l'urgence de santé publique de portée nationale puis continentale, ",
-          "source": {
-            "candidate_id": "222-p12-b007-a25f7bfabc",
-            "date": "2026-12-22",
-            "page": 12,
-            "report_number": 222,
-            "source_sha256": "35b663b89a34f7eda8f48d9d180ff673b61d77d90ca19268e62382731d9d3198"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 367,
+      "candidate_passages": 373,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 117,
+      "distinct_reporting_sitreps": 118,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-08-12",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "ainsi que des limites de mobilité et de connectivité (manque de transport, besoin de 2 pirogues motorisées pour Lubunga, sites non rapportants au Bas-Uélé et retards de paiement).",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
+            "candidate_id": "224-p05-b000-8f5d72e4ac",
+            "date": "2026-12-24",
+            "page": 5,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
+          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
+          "source": {
+            "candidate_id": "224-p06-b011-44dd88838c",
+            "date": "2026-12-24",
+            "page": 6,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
+          "excerpt": "notifiées, 197 validées (82 corps sans vie) et 16 confirmés (dernier cas le 14/12 à Bulongo/Mutwanga). La levée des refus d'isolement et le rétablissement de la complétude des 7 sites manquants demeur",
+          "source": {
+            "candidate_id": "224-p07-b000-e3f3948d0b",
+            "date": "2026-12-24",
             "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
-          "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
-            "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
-          "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
-            "page": 9,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 398,
+      "candidate_passages": 402,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 134,
+      "distinct_reporting_sitreps": 135,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-07-02",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
-          "excerpt": "La coordination reste confrontée à des fragilités transversales de traçabilité et d'harmonisation, marquées par des écarts de compteurs entre tableaux, des déficits de complétude des rapports (notamme",
+          "excerpt": "notifiées, 197 validées (82 corps sans vie) et 16 confirmés (dernier cas le 14/12 à Bulongo/Mutwanga). La levée des refus d'isolement et le rétablissement de la complétude des 7 sites manquants demeur",
           "source": {
-            "candidate_id": "223-p04-b004-bfe14f9239",
-            "date": "2026-12-23",
-            "page": 4,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
-          "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
+            "candidate_id": "224-p07-b000-e3f3948d0b",
+            "date": "2026-12-24",
             "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
+          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
           "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
+            "candidate_id": "224-p08-b000-5662f99a0d",
+            "date": "2026-12-24",
             "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
+          "excerpt": "rupture à Makeke/Mandima) et la prise en charge nutritionnelle/LNPE/SLM des nourrissons et cas MAS/MAM. Le suivi clinique détaillé d'un cas critique illustre la stabilisation sous réanimation lourde à",
+          "source": {
+            "candidate_id": "224-p09-b000-6f3dd3f5a1",
+            "date": "2026-12-24",
+            "page": 9,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 572,
+      "candidate_passages": 576,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 167,
+      "distinct_reporting_sitreps": 168,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-05-24",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Ituri",
       "recent_examples": [
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
-            "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "candidate_id": "224-p06-b011-44dd88838c",
+            "date": "2026-12-24",
+            "page": 6,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
+          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
           "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
+            "candidate_id": "224-p08-b000-5662f99a0d",
+            "date": "2026-12-24",
             "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
+          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
           "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
-            "page": 9,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "candidate_id": "224-p10-b000-7d4f3ffc32",
+            "date": "2026-12-24",
+            "page": 10,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 518,
+      "candidate_passages": 524,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 171,
+      "distinct_reporting_sitreps": 172,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-05-20",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Nord-Kivu",
       "recent_examples": [
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
-            "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "candidate_id": "224-p06-b011-44dd88838c",
+            "date": "2026-12-24",
+            "page": 6,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
+          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
           "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
+            "candidate_id": "224-p08-b000-5662f99a0d",
+            "date": "2026-12-24",
             "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
+          "excerpt": "rupture à Makeke/Mandima) et la prise en charge nutritionnelle/LNPE/SLM des nourrissons et cas MAS/MAM. Le suivi clinique détaillé d'un cas critique illustre la stabilisation sous réanimation lourde à",
           "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
+            "candidate_id": "224-p09-b000-6f3dd3f5a1",
+            "date": "2026-12-24",
             "page": 9,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 101,
+      "candidate_passages": 103,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 41,
+      "distinct_reporting_sitreps": 42,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-10-19",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Nord-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "notifiées, 197 validées (82 corps sans vie) et 16 confirmés (dernier cas le 14/12 à Bulongo/Mutwanga). La levée des refus d'isolement et le rétablissement de la complétude des 7 sites manquants demeur",
+          "source": {
+            "candidate_id": "224-p07-b000-e3f3948d0b",
+            "date": "2026-12-24",
+            "page": 7,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
+          "excerpt": "rupture à Makeke/Mandima) et la prise en charge nutritionnelle/LNPE/SLM des nourrissons et cas MAS/MAM. Le suivi clinique détaillé d'un cas critique illustre la stabilisation sous réanimation lourde à",
+          "source": {
+            "candidate_id": "224-p09-b000-6f3dd3f5a1",
+            "date": "2026-12-24",
+            "page": 9,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
         {
           "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
           "source": {
             "candidate_id": "223-p07-b000-448c4f96cb",
             "date": "2026-12-23",
             "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
-          "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
-            "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
-          "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
-            "page": 9,
             "report_number": 223,
             "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
           }
@@ -14698,98 +14776,108 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 97,
+      "candidate_passages": 100,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 48,
+      "distinct_reporting_sitreps": 49,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-09-11",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Sud-Ubangi",
       "recent_examples": [
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "notifiées, 197 validées (82 corps sans vie) et 16 confirmés (dernier cas le 14/12 à Bulongo/Mutwanga). La levée des refus d'isolement et le rétablissement de la complétude des 7 sites manquants demeur",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
+            "candidate_id": "224-p07-b000-e3f3948d0b",
+            "date": "2026-12-24",
             "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
+          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
           "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
+            "candidate_id": "224-p08-b000-5662f99a0d",
+            "date": "2026-12-24",
             "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
+          "excerpt": "rupture à Makeke/Mandima) et la prise en charge nutritionnelle/LNPE/SLM des nourrissons et cas MAS/MAM. Le suivi clinique détaillé d'un cas critique illustre la stabilisation sous réanimation lourde à",
           "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
+            "candidate_id": "224-p09-b000-6f3dd3f5a1",
+            "date": "2026-12-24",
             "page": 9,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 473,
+      "candidate_passages": 480,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 142,
+      "distinct_reporting_sitreps": 143,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-07-02",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Tshopo",
       "recent_examples": [
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "Les deux provinces font face à des contraintes structurelles et opérationnelles convergentes qui fragilisent la chaîne de riposte : refus de transfert et d'isolement (notamment 87 % des alertes validé",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
+            "candidate_id": "224-p04-b004-f21a87b150",
+            "date": "2026-12-24",
+            "page": 4,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
+          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
+          "source": {
+            "candidate_id": "224-p06-b011-44dd88838c",
+            "date": "2026-12-24",
+            "page": 6,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
+          "excerpt": "notifiées, 197 validées (82 corps sans vie) et 16 confirmés (dernier cas le 14/12 à Bulongo/Mutwanga). La levée des refus d'isolement et le rétablissement de la complétude des 7 sites manquants demeur",
+          "source": {
+            "candidate_id": "224-p07-b000-e3f3948d0b",
+            "date": "2026-12-24",
             "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
-          "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
-            "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
-          "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
-            "page": 9,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 206,
+      "candidate_passages": 207,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 106,
+      "distinct_reporting_sitreps": 107,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-05-14",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "geography_not_explicit",
       "recent_examples": [
+        {
+          "excerpt": "de Kabondo (OMS), assuré l'appui transport aux piliers et actualisé les stocks. Le besoin de 2 pirogues motorisées pour Lubunga et la pré-rupture en EPI (Tyvek et Tychem) constituent les alertes majeu",
+          "source": {
+            "candidate_id": "224-p11-b000-a42cf4be07",
+            "date": "2026-12-24",
+            "page": 11,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
         {
           "excerpt": "mobilité insuffisante aux niveaux intermédiaire et zonal ainsi qu’une structuration encore incomplète du reporting PSEA et de l’alignement de certains partenaires.",
           "source": {
@@ -14809,29 +14897,39 @@
             "report_number": 223,
             "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
           }
-        },
-        {
-          "excerpt": "déplacements de population), une mobilité insuffisante aux niveaux intermédiaire et zonal ainsi qu'une structuration encore incomplète du reporting PSEA et de l'alignement de certains partenaires.",
-          "source": {
-            "candidate_id": "222-p05-b000-a74e016a84",
-            "date": "2026-12-22",
-            "page": 5,
-            "report_number": 222,
-            "source_sha256": "35b663b89a34f7eda8f48d9d180ff673b61d77d90ca19268e62382731d9d3198"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 97,
+      "candidate_passages": 99,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 59,
+      "distinct_reporting_sitreps": 60,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-08-19",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
+        {
+          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
+          "source": {
+            "candidate_id": "224-p06-b011-44dd88838c",
+            "date": "2026-12-24",
+            "page": 6,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
+          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
+          "source": {
+            "candidate_id": "224-p10-b000-7d4f3ffc32",
+            "date": "2026-12-24",
+            "page": 10,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
         {
           "excerpt": "Défi majeur Rupture de stock de vaccins menaçant la PEP autour des nouveaux cas (Haut-Uélé), couverture inégale des contacts hors des foyers principaux, et suivi rigoureux des MAPI ainsi que de la ges",
           "source": {
@@ -14841,39 +14939,29 @@
             "report_number": 223,
             "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
           }
-        },
-        {
-          "excerpt": "2.9. Communication sur les risques et engagement communautaire (CREC) 2.9.1. Principales actions Nord-Kivu : Le pilier a mobilisé 127 563 personnes en VAD, 22 691 en causeries, 10 592 en communication",
-          "source": {
-            "candidate_id": "222-p10-b000-f4910dbd8b",
-            "date": "2026-12-22",
-            "page": 10,
-            "report_number": 222,
-            "source_sha256": "35b663b89a34f7eda8f48d9d180ff673b61d77d90ca19268e62382731d9d3198"
-          }
-        },
-        {
-          "excerpt": "Au 21 décembre 2026, le taux de suivi des contacts s'établit à 78,6 % (24 137/30 712), contre 77,4 % la veille, en deçà du seuil de 95 %. En Ituri, le taux recule (83,6 % ; 9 653/11 549, contre 91,9 %",
-          "source": {
-            "candidate_id": "221-p06-b010-97c26b2aca",
-            "date": "2026-12-21",
-            "page": 6,
-            "report_number": 221,
-            "source_sha256": "dee93da77c8d21586247d128d31dd2de3e5ce4006b78de6d9ed9e119f3134e43"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 135,
+      "candidate_passages": 136,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 87,
+      "distinct_reporting_sitreps": 88,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-07-30",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
+        {
+          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
+          "source": {
+            "candidate_id": "224-p10-b000-7d4f3ffc32",
+            "date": "2026-12-24",
+            "page": 10,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
         {
           "excerpt": "La coordination reste confrontée à des fragilités transversales de traçabilité et d'harmonisation, marquées par des écarts de compteurs entre tableaux, des déficits de complétude des rapports (notamme",
           "source": {
@@ -14893,71 +14981,39 @@
             "report_number": 223,
             "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
           }
-        },
-        {
-          "excerpt": "2. La coordination reste confrontée à des fragilités transversales de traçabilité et d'harmonisation, marquées par des écarts de compteurs entre tableaux, des déficits de complétude des rapports (nota",
-          "source": {
-            "candidate_id": "222-p04-b004-9f63db9b0a",
-            "date": "2026-12-22",
-            "page": 4,
-            "report_number": 222,
-            "source_sha256": "35b663b89a34f7eda8f48d9d180ff673b61d77d90ca19268e62382731d9d3198"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 185,
-      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 111,
-      "event_type_candidate": "security_incident",
-      "first_report_date": "2026-05-24",
-      "last_report_date": "2026-12-23",
-      "province_mention": "Ituri",
-      "recent_examples": [
-        {
-          "excerpt": "Défi majeur Rupture de stock de vaccins menaçant la PEP autour des nouveaux cas (Haut-Uélé), couverture inégale des contacts hors des foyers principaux, et suivi rigoureux des MAPI ainsi que de la ges",
-          "source": {
-            "candidate_id": "223-p10-b000-a84fc1d20d",
-            "date": "2026-12-23",
-            "page": 10,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "Le principal défi réside dans la sécurisation de la traçabilité et du bouclage rapide autour des cas avec des contacts non vus ou perdus de vue, des suspects non isolés ou non transférés, des pertes d",
-          "source": {
-            "candidate_id": "222-p06-b012-5f4753cb5a",
-            "date": "2026-12-22",
-            "page": 6,
-            "report_number": 222,
-            "source_sha256": "35b663b89a34f7eda8f48d9d180ff673b61d77d90ca19268e62382731d9d3198"
-          }
-        },
-        {
-          "excerpt": "2.9. Communication sur les risques et engagement communautaire (CREC) 2.9.1. Principales actions Nord-Kivu : Le pilier a mobilisé 127 563 personnes en VAD, 22 691 en causeries, 10 592 en communication",
-          "source": {
-            "candidate_id": "222-p10-b000-f4910dbd8b",
-            "date": "2026-12-22",
-            "page": 10,
-            "report_number": 222,
-            "source_sha256": "35b663b89a34f7eda8f48d9d180ff673b61d77d90ca19268e62382731d9d3198"
-          }
-        }
-      ],
-      "review_status": "UNVERIFIED_THEME_CLUSTER"
-    },
-    {
-      "candidate_passages": 177,
+      "candidate_passages": 187,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
       "distinct_reporting_sitreps": 112,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-05-24",
-      "last_report_date": "2026-12-23",
-      "province_mention": "Nord-Kivu",
+      "last_report_date": "2026-12-24",
+      "province_mention": "Ituri",
       "recent_examples": [
+        {
+          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
+          "source": {
+            "candidate_id": "224-p06-b011-44dd88838c",
+            "date": "2026-12-24",
+            "page": 6,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
+          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
+          "source": {
+            "candidate_id": "224-p10-b000-7d4f3ffc32",
+            "date": "2026-12-24",
+            "page": 10,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
         {
           "excerpt": "Défi majeur Rupture de stock de vaccins menaçant la PEP autour des nouveaux cas (Haut-Uélé), couverture inégale des contacts hors des foyers principaux, et suivi rigoureux des MAPI ainsi que de la ges",
           "source": {
@@ -14967,25 +15023,47 @@
             "report_number": 223,
             "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
           }
-        },
+        }
+      ],
+      "review_status": "UNVERIFIED_THEME_CLUSTER"
+    },
+    {
+      "candidate_passages": 179,
+      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
+      "distinct_reporting_sitreps": 113,
+      "event_type_candidate": "security_incident",
+      "first_report_date": "2026-05-24",
+      "last_report_date": "2026-12-24",
+      "province_mention": "Nord-Kivu",
+      "recent_examples": [
         {
-          "excerpt": "2.9. Communication sur les risques et engagement communautaire (CREC) 2.9.1. Principales actions Nord-Kivu : Le pilier a mobilisé 127 563 personnes en VAD, 22 691 en causeries, 10 592 en communication",
+          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
           "source": {
-            "candidate_id": "222-p10-b000-f4910dbd8b",
-            "date": "2026-12-22",
-            "page": 10,
-            "report_number": 222,
-            "source_sha256": "35b663b89a34f7eda8f48d9d180ff673b61d77d90ca19268e62382731d9d3198"
+            "candidate_id": "224-p06-b011-44dd88838c",
+            "date": "2026-12-24",
+            "page": 6,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "Le défi principal réside dans la résorption des déficits de mobilité, d'approvisionnement et d'infrastructure d’appui notamment l'insuffisance de véhicules ou motos aux niveaux intermédiaire et zonal,",
+          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
           "source": {
-            "candidate_id": "222-p11-b002-64b470957e",
-            "date": "2026-12-22",
-            "page": 11,
-            "report_number": 222,
-            "source_sha256": "35b663b89a34f7eda8f48d9d180ff673b61d77d90ca19268e62382731d9d3198"
+            "candidate_id": "224-p10-b000-7d4f3ffc32",
+            "date": "2026-12-24",
+            "page": 10,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
+          "excerpt": "Défi majeur Rupture de stock de vaccins menaçant la PEP autour des nouveaux cas (Haut-Uélé), couverture inégale des contacts hors des foyers principaux, et suivi rigoureux des MAPI ainsi que de la ges",
+          "source": {
+            "candidate_id": "223-p10-b000-a84fc1d20d",
+            "date": "2026-12-23",
+            "page": 10,
+            "report_number": 223,
+            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
           }
         }
       ],
@@ -15118,42 +15196,42 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 142,
+      "candidate_passages": 145,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 87,
+      "distinct_reporting_sitreps": 88,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-07-14",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Tshopo",
       "recent_examples": [
         {
-          "excerpt": "Défi majeur Rupture de stock de vaccins menaçant la PEP autour des nouveaux cas (Haut-Uélé), couverture inégale des contacts hors des foyers principaux, et suivi rigoureux des MAPI ainsi que de la ges",
+          "excerpt": "Les deux provinces font face à des contraintes structurelles et opérationnelles convergentes qui fragilisent la chaîne de riposte : refus de transfert et d'isolement (notamment 87 % des alertes validé",
           "source": {
-            "candidate_id": "223-p10-b000-a84fc1d20d",
-            "date": "2026-12-23",
-            "page": 10,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "candidate_id": "224-p04-b004-f21a87b150",
+            "date": "2026-12-24",
+            "page": 4,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "2.9. Communication sur les risques et engagement communautaire (CREC) 2.9.1. Principales actions Nord-Kivu : Le pilier a mobilisé 127 563 personnes en VAD, 22 691 en causeries, 10 592 en communication",
+          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
           "source": {
-            "candidate_id": "222-p10-b000-f4910dbd8b",
-            "date": "2026-12-22",
-            "page": 10,
-            "report_number": 222,
-            "source_sha256": "35b663b89a34f7eda8f48d9d180ff673b61d77d90ca19268e62382731d9d3198"
-          }
-        },
-        {
-          "excerpt": "Au 21 décembre 2026, le taux de suivi des contacts s'établit à 78,6 % (24 137/30 712), contre 77,4 % la veille, en deçà du seuil de 95 %. En Ituri, le taux recule (83,6 % ; 9 653/11 549, contre 91,9 %",
-          "source": {
-            "candidate_id": "221-p06-b010-97c26b2aca",
-            "date": "2026-12-21",
+            "candidate_id": "224-p06-b011-44dd88838c",
+            "date": "2026-12-24",
             "page": 6,
-            "report_number": 221,
-            "source_sha256": "dee93da77c8d21586247d128d31dd2de3e5ce4006b78de6d9ed9e119f3134e43"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
+          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
+          "source": {
+            "candidate_id": "224-p10-b000-7d4f3ffc32",
+            "date": "2026-12-24",
+            "page": 10,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         }
       ],
@@ -15202,57 +15280,77 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 189,
+      "candidate_passages": 192,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 87,
+      "distinct_reporting_sitreps": 88,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-08-20",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
-            "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "candidate_id": "224-p06-b011-44dd88838c",
+            "date": "2026-12-24",
+            "page": 6,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
+          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
           "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
+            "candidate_id": "224-p08-b000-5662f99a0d",
+            "date": "2026-12-24",
             "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
+          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
           "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
-            "page": 9,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "candidate_id": "224-p10-b000-7d4f3ffc32",
+            "date": "2026-12-24",
+            "page": 10,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 200,
+      "candidate_passages": 202,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 100,
+      "distinct_reporting_sitreps": 101,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-08-07",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
+          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
+          "source": {
+            "candidate_id": "224-p08-b000-5662f99a0d",
+            "date": "2026-12-24",
+            "page": 8,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
+          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
+          "source": {
+            "candidate_id": "224-p10-b000-7d4f3ffc32",
+            "date": "2026-12-24",
+            "page": 10,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
           "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
           "source": {
             "candidate_id": "223-p07-b000-448c4f96cb",
@@ -15261,109 +15359,89 @@
             "report_number": 223,
             "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
           }
-        },
-        {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
-          "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
-            "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
-          "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
-            "page": 9,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 266,
+      "candidate_passages": 269,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 136,
+      "distinct_reporting_sitreps": 137,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-07-06",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Ituri",
       "recent_examples": [
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
-            "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "candidate_id": "224-p06-b011-44dd88838c",
+            "date": "2026-12-24",
+            "page": 6,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
+          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
           "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
+            "candidate_id": "224-p08-b000-5662f99a0d",
+            "date": "2026-12-24",
             "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
+          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
           "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
-            "page": 9,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "candidate_id": "224-p10-b000-7d4f3ffc32",
+            "date": "2026-12-24",
+            "page": 10,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 203,
+      "candidate_passages": 206,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 102,
+      "distinct_reporting_sitreps": 103,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-06-02",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Nord-Kivu",
       "recent_examples": [
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
-            "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "candidate_id": "224-p06-b011-44dd88838c",
+            "date": "2026-12-24",
+            "page": 6,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
+          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
           "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
+            "candidate_id": "224-p08-b000-5662f99a0d",
+            "date": "2026-12-24",
             "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
+          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
           "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
-            "page": 9,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "candidate_id": "224-p10-b000-7d4f3ffc32",
+            "date": "2026-12-24",
+            "page": 10,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         }
       ],
@@ -15454,14 +15532,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 78,
+      "candidate_passages": 79,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 41,
+      "distinct_reporting_sitreps": 42,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-10-29",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Sud-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
+          "source": {
+            "candidate_id": "224-p08-b000-5662f99a0d",
+            "date": "2026-12-24",
+            "page": 8,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
         {
           "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
           "source": {
@@ -15478,16 +15566,6 @@
             "candidate_id": "223-p08-b000-814ddf5106",
             "date": "2026-12-23",
             "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
-          "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
-            "page": 9,
             "report_number": 223,
             "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
           }
@@ -15496,42 +15574,42 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 233,
+      "candidate_passages": 237,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 111,
+      "distinct_reporting_sitreps": 112,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-07-16",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-24",
       "province_mention": "Tshopo",
       "recent_examples": [
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "Les deux provinces font face à des contraintes structurelles et opérationnelles convergentes qui fragilisent la chaîne de riposte : refus de transfert et d'isolement (notamment 87 % des alertes validé",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
-            "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "candidate_id": "224-p04-b004-f21a87b150",
+            "date": "2026-12-24",
+            "page": 4,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         },
         {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
+          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
           "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
+            "candidate_id": "224-p06-b011-44dd88838c",
+            "date": "2026-12-24",
+            "page": 6,
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+          }
+        },
+        {
+          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
+          "source": {
+            "candidate_id": "224-p08-b000-5662f99a0d",
+            "date": "2026-12-24",
             "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
-          "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
-            "page": 9,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 224,
+            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
         }
       ],
@@ -15684,6 +15762,22 @@
     {
       "distinct_sitreps": 20,
       "example_source": {
+        "candidate_id": "224-p12-b007-a25f7bfabc",
+        "date": "2026-12-24",
+        "page": 12,
+        "report_number": 224,
+        "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+      },
+      "first_date": "2026-11-28",
+      "last_date": "2026-12-24",
+      "source_text_sha256": "a25f7bfabc283e35867afe9a50db326310ed8edaf300ce33f5e9e194d93be4dc",
+      "topic_candidates": [
+        "unclassified"
+      ]
+    },
+    {
+      "distinct_sitreps": 20,
+      "example_source": {
         "candidate_id": "058-p11-b008-d5e5bf1623",
         "date": "2026-07-11",
         "page": 11,
@@ -15717,17 +15811,17 @@
     {
       "distinct_sitreps": 19,
       "example_source": {
-        "candidate_id": "223-p12-b007-a25f7bfabc",
-        "date": "2026-12-23",
+        "candidate_id": "224-p12-b009-91c3ebdb7c",
+        "date": "2026-12-24",
         "page": 12,
-        "report_number": 223,
-        "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+        "report_number": 224,
+        "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
       },
-      "first_date": "2026-11-28",
-      "last_date": "2026-12-23",
-      "source_text_sha256": "a25f7bfabc283e35867afe9a50db326310ed8edaf300ce33f5e9e194d93be4dc",
+      "first_date": "2026-12-06",
+      "last_date": "2026-12-24",
+      "source_text_sha256": "91c3ebdb7cd736bb2bcc5e49318aced4456e16369c14f46b4b0bf676dcddc3bb",
       "topic_candidates": [
-        "unclassified"
+        "contact_tracing"
       ]
     },
     {
@@ -15764,22 +15858,6 @@
         "ipc_and_burials",
         "laboratory",
         "security"
-      ]
-    },
-    {
-      "distinct_sitreps": 18,
-      "example_source": {
-        "candidate_id": "223-p12-b009-91c3ebdb7c",
-        "date": "2026-12-23",
-        "page": 12,
-        "report_number": 223,
-        "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-      },
-      "first_date": "2026-12-06",
-      "last_date": "2026-12-23",
-      "source_text_sha256": "91c3ebdb7cd736bb2bcc5e49318aced4456e16369c14f46b4b0bf676dcddc3bb",
-      "topic_candidates": [
-        "contact_tracing"
       ]
     },
     {
@@ -18756,10 +18834,10 @@
       ]
     }
   ],
-  "generated_at": "2026-12-25T12:25:28.437710+00:00",
+  "generated_at": "2026-12-26T11:48:39.157622+00:00",
   "interpretation_limit": "Counts measure source text coverage and mention frequency, NOT outbreak event incidence, response effectiveness, or causal effects.",
   "methodology": "Lexical grouping by tags and mentioned province; repeated exact source-text hashes are not independent incidents.",
-  "reports_classified": 214,
+  "reports_classified": 215,
   "review_status": "REVIEW_REQUIRED",
   "schema_version": "bdbv-narrative-signals-v1"
 }
