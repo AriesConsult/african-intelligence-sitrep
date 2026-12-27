@@ -1,5 +1,5 @@
 {
-  "candidate_blocks_checked": 5574,
+  "candidate_blocks_checked": 5593,
   "daily_topic_mentions": [
     {
       "candidate_blocks": 3,
@@ -14142,214 +14142,292 @@
       "date": "2026-12-24",
       "mentioning_reports": 1,
       "topic": "vaccination"
+    },
+    {
+      "candidate_blocks": 5,
+      "date": "2026-12-25",
+      "mentioning_reports": 1,
+      "topic": "border_screening"
+    },
+    {
+      "candidate_blocks": 5,
+      "date": "2026-12-25",
+      "mentioning_reports": 1,
+      "topic": "community_engagement"
+    },
+    {
+      "candidate_blocks": 5,
+      "date": "2026-12-25",
+      "mentioning_reports": 1,
+      "topic": "contact_tracing"
+    },
+    {
+      "candidate_blocks": 9,
+      "date": "2026-12-25",
+      "mentioning_reports": 1,
+      "topic": "ipc_and_burials"
+    },
+    {
+      "candidate_blocks": 5,
+      "date": "2026-12-25",
+      "mentioning_reports": 1,
+      "topic": "laboratory"
+    },
+    {
+      "candidate_blocks": 8,
+      "date": "2026-12-25",
+      "mentioning_reports": 1,
+      "topic": "logistics_and_supplies"
+    },
+    {
+      "candidate_blocks": 3,
+      "date": "2026-12-25",
+      "mentioning_reports": 1,
+      "topic": "psychosocial_support"
+    },
+    {
+      "candidate_blocks": 4,
+      "date": "2026-12-25",
+      "mentioning_reports": 1,
+      "topic": "security"
+    },
+    {
+      "candidate_blocks": 3,
+      "date": "2026-12-25",
+      "mentioning_reports": 1,
+      "topic": "service_continuity"
+    },
+    {
+      "candidate_blocks": 12,
+      "date": "2026-12-25",
+      "mentioning_reports": 1,
+      "topic": "surveillance_and_alerts"
+    },
+    {
+      "candidate_blocks": 7,
+      "date": "2026-12-25",
+      "mentioning_reports": 1,
+      "topic": "treatment_capacity"
+    },
+    {
+      "candidate_blocks": 1,
+      "date": "2026-12-25",
+      "mentioning_reports": 1,
+      "topic": "unclassified"
+    },
+    {
+      "candidate_blocks": 3,
+      "date": "2026-12-25",
+      "mentioning_reports": 1,
+      "topic": "vaccination"
     }
   ],
   "event_type_province_clusters": [
     {
-      "candidate_passages": 454,
+      "candidate_passages": 458,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 121,
+      "distinct_reporting_sitreps": 122,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-07-26",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
         {
-          "excerpt": "1. COORDINATION 1.1. Principales Actions La coordination inter-DPS (Tshopo et Bas-Uélé) sous SGI maintient un pilotage quotidien actif à travers les réunions de coordination et de piliers, la supervis",
+          "excerpt": "1. COORDINATION 1.1. Principales Actions Au 25 décembre 2026, la coordination de la riposte contre la 17e épidémie de MVE s’est articulée autour du suivi multipiliers et de la consolidation des donnée",
           "source": {
-            "candidate_id": "224-p04-b003-e6dc515fad",
-            "date": "2026-12-24",
+            "candidate_id": "225-p04-b003-cb735e7046",
+            "date": "2026-12-25",
             "page": 4,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Le laboratoire a reçu 372 échantillons, analysé 315 et maintient 38 en cours, avec 34/177 positifs sur les nouveaux (19,2 %), 26/82 sur les repr",
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
           "source": {
-            "candidate_id": "224-p07-b001-d857b80db3",
-            "date": "2026-12-24",
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
             "page": 7,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
+          "excerpt": "MVE, ainsi que sur la vérification de la disponibilité des réactifs, consommables et EPI. Un briefing sur le diagnostic moléculaire, la biochimie et le séquençage (avec l’Institut Pasteur de Dakar) a ",
           "source": {
-            "candidate_id": "224-p08-b000-5662f99a0d",
-            "date": "2026-12-24",
-            "page": 8,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "candidate_id": "225-p07-b001-7477d85bd8",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 485,
+      "candidate_passages": 490,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 138,
+      "distinct_reporting_sitreps": 139,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-06-30",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Le laboratoire a reçu 372 échantillons, analysé 315 et maintient 38 en cours, avec 34/177 positifs sur les nouveaux (19,2 %), 26/82 sur les repr",
+          "excerpt": "1. COORDINATION 1.1. Principales Actions Au 25 décembre 2026, la coordination de la riposte contre la 17e épidémie de MVE s’est articulée autour du suivi multipiliers et de la consolidation des donnée",
           "source": {
-            "candidate_id": "224-p07-b001-d857b80db3",
-            "date": "2026-12-24",
+            "candidate_id": "225-p04-b003-cb735e7046",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
+          "source": {
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
             "page": 7,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
+          "excerpt": "au jour suivant), tout en menant le briefing de 331 prestataires et le suivi de 165 ESS mais sans distribution de kits PCI. Haut-Uélé : Les activités ont inclus l'ouverture de 1/1 ring (100 %), la déc",
           "source": {
-            "candidate_id": "224-p08-b000-5662f99a0d",
-            "date": "2026-12-24",
+            "candidate_id": "225-p08-b000-1368df5cd8",
+            "date": "2026-12-25",
             "page": 8,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "rupture à Makeke/Mandima) et la prise en charge nutritionnelle/LNPE/SLM des nourrissons et cas MAS/MAM. Le suivi clinique détaillé d'un cas critique illustre la stabilisation sous réanimation lourde à",
-          "source": {
-            "candidate_id": "224-p09-b000-6f3dd3f5a1",
-            "date": "2026-12-24",
-            "page": 9,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 740,
+      "candidate_passages": 745,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 197,
+      "distinct_reporting_sitreps": 198,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-05-19",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Ituri",
       "recent_examples": [
         {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Le laboratoire a reçu 372 échantillons, analysé 315 et maintient 38 en cours, avec 34/177 positifs sur les nouveaux (19,2 %), 26/82 sur les repr",
+          "excerpt": "1. COORDINATION 1.1. Principales Actions Au 25 décembre 2026, la coordination de la riposte contre la 17e épidémie de MVE s’est articulée autour du suivi multipiliers et de la consolidation des donnée",
           "source": {
-            "candidate_id": "224-p07-b001-d857b80db3",
-            "date": "2026-12-24",
+            "candidate_id": "225-p04-b003-cb735e7046",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
+          "source": {
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
             "page": 7,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
+          "excerpt": "au jour suivant), tout en menant le briefing de 331 prestataires et le suivi de 165 ESS mais sans distribution de kits PCI. Haut-Uélé : Les activités ont inclus l'ouverture de 1/1 ring (100 %), la déc",
           "source": {
-            "candidate_id": "224-p08-b000-5662f99a0d",
-            "date": "2026-12-24",
+            "candidate_id": "225-p08-b000-1368df5cd8",
+            "date": "2026-12-25",
             "page": 8,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
-          "source": {
-            "candidate_id": "224-p10-b000-7d4f3ffc32",
-            "date": "2026-12-24",
-            "page": 10,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 742,
+      "candidate_passages": 747,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 187,
+      "distinct_reporting_sitreps": 188,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-05-27",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Nord-Kivu",
       "recent_examples": [
         {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Le laboratoire a reçu 372 échantillons, analysé 315 et maintient 38 en cours, avec 34/177 positifs sur les nouveaux (19,2 %), 26/82 sur les repr",
+          "excerpt": "1. COORDINATION 1.1. Principales Actions Au 25 décembre 2026, la coordination de la riposte contre la 17e épidémie de MVE s’est articulée autour du suivi multipiliers et de la consolidation des donnée",
           "source": {
-            "candidate_id": "224-p07-b001-d857b80db3",
-            "date": "2026-12-24",
+            "candidate_id": "225-p04-b003-cb735e7046",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
+          "source": {
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
             "page": 7,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
+          "excerpt": "MVE, ainsi que sur la vérification de la disponibilité des réactifs, consommables et EPI. Un briefing sur le diagnostic moléculaire, la biochimie et le séquençage (avec l’Institut Pasteur de Dakar) a ",
           "source": {
-            "candidate_id": "224-p08-b000-5662f99a0d",
-            "date": "2026-12-24",
-            "page": 8,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "rupture à Makeke/Mandima) et la prise en charge nutritionnelle/LNPE/SLM des nourrissons et cas MAS/MAM. Le suivi clinique détaillé d'un cas critique illustre la stabilisation sous réanimation lourde à",
-          "source": {
-            "candidate_id": "224-p09-b000-6f3dd3f5a1",
-            "date": "2026-12-24",
-            "page": 9,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "candidate_id": "225-p07-b001-7477d85bd8",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 153,
+      "candidate_passages": 156,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 50,
+      "distinct_reporting_sitreps": 51,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-10-19",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Nord-Ubangi",
       "recent_examples": [
         {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Le laboratoire a reçu 372 échantillons, analysé 315 et maintient 38 en cours, avec 34/177 positifs sur les nouveaux (19,2 %), 26/82 sur les repr",
+          "excerpt": "1. COORDINATION 1.1. Principales Actions Au 25 décembre 2026, la coordination de la riposte contre la 17e épidémie de MVE s’est articulée autour du suivi multipiliers et de la consolidation des donnée",
           "source": {
-            "candidate_id": "224-p07-b001-d857b80db3",
-            "date": "2026-12-24",
-            "page": 7,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "candidate_id": "225-p04-b003-cb735e7046",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "rupture à Makeke/Mandima) et la prise en charge nutritionnelle/LNPE/SLM des nourrissons et cas MAS/MAM. Le suivi clinique détaillé d'un cas critique illustre la stabilisation sous réanimation lourde à",
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
           "source": {
-            "candidate_id": "224-p09-b000-6f3dd3f5a1",
-            "date": "2026-12-24",
-            "page": 9,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "au jour suivant), tout en menant le briefing de 331 prestataires et le suivi de 165 ESS mais sans distribution de kits PCI. Haut-Uélé : Les activités ont inclus l'ouverture de 1/1 ring (100 %), la déc",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
-            "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "candidate_id": "225-p08-b000-1368df5cd8",
+            "date": "2026-12-25",
+            "page": 8,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
@@ -14398,14 +14476,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 142,
+      "candidate_passages": 143,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 60,
+      "distinct_reporting_sitreps": 61,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-09-11",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Sud-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
+          "source": {
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
         {
           "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
           "source": {
@@ -14425,71 +14513,81 @@
             "report_number": 224,
             "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
-        },
-        {
-          "excerpt": "2.7. Communication sur les risques et engagement communautaire (CREC) 2.7.1. Principales actions Nord-Kivu : La mobilisation a touché 131 557 personnes en VAD (47 565 visites), 24 123 en causeries (47",
-          "source": {
-            "candidate_id": "224-p09-b001-75e9f2ed27",
-            "date": "2026-12-24",
-            "page": 9,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 591,
+      "candidate_passages": 595,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 151,
+      "distinct_reporting_sitreps": 152,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-06-30",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Tshopo",
       "recent_examples": [
         {
-          "excerpt": "1. COORDINATION 1.1. Principales Actions La coordination inter-DPS (Tshopo et Bas-Uélé) sous SGI maintient un pilotage quotidien actif à travers les réunions de coordination et de piliers, la supervis",
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
           "source": {
-            "candidate_id": "224-p04-b003-e6dc515fad",
-            "date": "2026-12-24",
-            "page": 4,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "2.3. Laboratoire 2.3.1. Principales actions Nord-Kivu : Le laboratoire a reçu 372 échantillons, analysé 315 et maintient 38 en cours, avec 34/177 positifs sur les nouveaux (19,2 %), 26/82 sur les repr",
-          "source": {
-            "candidate_id": "224-p07-b001-d857b80db3",
-            "date": "2026-12-24",
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
             "page": 7,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
+          "excerpt": "au jour suivant), tout en menant le briefing de 331 prestataires et le suivi de 165 ESS mais sans distribution de kits PCI. Haut-Uélé : Les activités ont inclus l'ouverture de 1/1 ring (100 %), la déc",
           "source": {
-            "candidate_id": "224-p08-b000-5662f99a0d",
-            "date": "2026-12-24",
+            "candidate_id": "225-p08-b000-1368df5cd8",
+            "date": "2026-12-25",
             "page": 8,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "Défi majeur La prise en charge est freinée par le suivi des cas critiques, notamment en Ituri (16 malades critiques) et au Haut-Uélé (2 malades critiques), ainsi que par la nécessité de maintenir la q",
+          "source": {
+            "candidate_id": "225-p09-b000-6d98be1c16",
+            "date": "2026-12-25",
+            "page": 9,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 387,
+      "candidate_passages": 389,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 183,
+      "distinct_reporting_sitreps": 184,
       "event_type_candidate": "activity_or_delivery",
       "first_report_date": "2026-05-14",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "geography_not_explicit",
       "recent_examples": [
+        {
+          "excerpt": "Les alertes prioritaires à 24–72 h portent sur la pré-rupture en EPI (combinaisons Tyvek et Tychem) et le besoin de deux pirogues motorisées pour la traversée de Lubunga, en plus de la nécessité d'ass",
+          "source": {
+            "candidate_id": "225-p10-b001-70efa363f6",
+            "date": "2026-12-25",
+            "page": 10,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "Entre le 17 et le 18 mai 2026, les autorités nationales, avec l'appui des partenaires, ont renforcé la riposte par la déclaration de l'urgence de santé publique de portée nationale puis continentale, ",
+          "source": {
+            "candidate_id": "225-p11-b007-a25f7bfabc",
+            "date": "2026-12-25",
+            "page": 11,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
         {
           "excerpt": "de Kabondo (OMS), assuré l'appui transport aux piliers et actualisé les stocks. Le besoin de 2 pirogues motorisées pour Lubunga et la pré-rupture en EPI (Tyvek et Tychem) constituent les alertes majeu",
           "source": {
@@ -14499,235 +14597,215 @@
             "report_number": 224,
             "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
-        },
-        {
-          "excerpt": "Entre le 17 et le 18 mai 2026, les autorités nationales, avec l'appui des partenaires, ont renforcé la riposte par la déclaration de l'urgence de santé publique de portée nationale puis continentale, ",
-          "source": {
-            "candidate_id": "224-p12-b007-a25f7bfabc",
-            "date": "2026-12-24",
-            "page": 12,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "1. COORDINATION 1.1. Principales Actions Les activités de coordination se traduisent principalement par la participation aux réunions de coordination provinciale du SGI, la collecte, la compilation, l",
-          "source": {
-            "candidate_id": "223-p04-b003-81d3c3bee6",
-            "date": "2026-12-23",
-            "page": 4,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 373,
+      "candidate_passages": 379,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 118,
+      "distinct_reporting_sitreps": 119,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-08-12",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
         {
-          "excerpt": "ainsi que des limites de mobilité et de connectivité (manque de transport, besoin de 2 pirogues motorisées pour Lubunga, sites non rapportants au Bas-Uélé et retards de paiement).",
+          "excerpt": "La coordination fait face à des fragilités opérationnelles et structurelles majeures : une complétude et une promptitude inégales des rapports selon les provinces et les piliers (notamment en CREC en ",
           "source": {
-            "candidate_id": "224-p05-b000-8f5d72e4ac",
-            "date": "2026-12-24",
-            "page": 5,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "candidate_id": "225-p04-b004-5c7de7acc9",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
+          "excerpt": "Le défi majeur de la surveillance réside dans l’insuffisance de détection et de suivi exhaustif des contacts, marquée par des contacts jamais vus ou non suivis (Nord-Kivu, Ituri, Bas-Uélé), des déplac",
           "source": {
-            "candidate_id": "224-p06-b011-44dd88838c",
-            "date": "2026-12-24",
+            "candidate_id": "225-p06-b011-abd3e3e51e",
+            "date": "2026-12-25",
             "page": 6,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "notifiées, 197 validées (82 corps sans vie) et 16 confirmés (dernier cas le 14/12 à Bulongo/Mutwanga). La levée des refus d'isolement et le rétablissement de la complétude des 7 sites manquants demeur",
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
           "source": {
-            "candidate_id": "224-p07-b000-e3f3948d0b",
-            "date": "2026-12-24",
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
             "page": 7,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 402,
+      "candidate_passages": 410,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 135,
+      "distinct_reporting_sitreps": 136,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-07-02",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
-          "excerpt": "notifiées, 197 validées (82 corps sans vie) et 16 confirmés (dernier cas le 14/12 à Bulongo/Mutwanga). La levée des refus d'isolement et le rétablissement de la complétude des 7 sites manquants demeur",
+          "excerpt": "La coordination fait face à des fragilités opérationnelles et structurelles majeures : une complétude et une promptitude inégales des rapports selon les provinces et les piliers (notamment en CREC en ",
           "source": {
-            "candidate_id": "224-p07-b000-e3f3948d0b",
-            "date": "2026-12-24",
-            "page": 7,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "candidate_id": "225-p04-b004-5c7de7acc9",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
+          "excerpt": "ambulances en panne, délabrement WASH), l’arrêt de la vaccination au Haut-Uélé par dépassement budgétaire, ainsi que le déficit chronique de mobilité, de connectivité et de prise en charge logistique/",
           "source": {
-            "candidate_id": "224-p08-b000-5662f99a0d",
-            "date": "2026-12-24",
-            "page": 8,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "candidate_id": "225-p05-b000-20233dd377",
+            "date": "2026-12-25",
+            "page": 5,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "rupture à Makeke/Mandima) et la prise en charge nutritionnelle/LNPE/SLM des nourrissons et cas MAS/MAM. Le suivi clinique détaillé d'un cas critique illustre la stabilisation sous réanimation lourde à",
+          "excerpt": "Le défi majeur de la surveillance réside dans l’insuffisance de détection et de suivi exhaustif des contacts, marquée par des contacts jamais vus ou non suivis (Nord-Kivu, Ituri, Bas-Uélé), des déplac",
           "source": {
-            "candidate_id": "224-p09-b000-6f3dd3f5a1",
-            "date": "2026-12-24",
-            "page": 9,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "candidate_id": "225-p06-b011-abd3e3e51e",
+            "date": "2026-12-25",
+            "page": 6,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 576,
+      "candidate_passages": 583,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 168,
+      "distinct_reporting_sitreps": 169,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-05-24",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Ituri",
       "recent_examples": [
         {
-          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
+          "excerpt": "La coordination fait face à des fragilités opérationnelles et structurelles majeures : une complétude et une promptitude inégales des rapports selon les provinces et les piliers (notamment en CREC en ",
           "source": {
-            "candidate_id": "224-p06-b011-44dd88838c",
-            "date": "2026-12-24",
+            "candidate_id": "225-p04-b004-5c7de7acc9",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "Le défi majeur de la surveillance réside dans l’insuffisance de détection et de suivi exhaustif des contacts, marquée par des contacts jamais vus ou non suivis (Nord-Kivu, Ituri, Bas-Uélé), des déplac",
+          "source": {
+            "candidate_id": "225-p06-b011-abd3e3e51e",
+            "date": "2026-12-25",
             "page": 6,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
           "source": {
-            "candidate_id": "224-p08-b000-5662f99a0d",
-            "date": "2026-12-24",
-            "page": 8,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
-          "source": {
-            "candidate_id": "224-p10-b000-7d4f3ffc32",
-            "date": "2026-12-24",
-            "page": 10,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 524,
+      "candidate_passages": 531,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 172,
+      "distinct_reporting_sitreps": 173,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-05-20",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Nord-Kivu",
       "recent_examples": [
         {
-          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
+          "excerpt": "La coordination fait face à des fragilités opérationnelles et structurelles majeures : une complétude et une promptitude inégales des rapports selon les provinces et les piliers (notamment en CREC en ",
           "source": {
-            "candidate_id": "224-p06-b011-44dd88838c",
-            "date": "2026-12-24",
+            "candidate_id": "225-p04-b004-5c7de7acc9",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "Le défi majeur de la surveillance réside dans l’insuffisance de détection et de suivi exhaustif des contacts, marquée par des contacts jamais vus ou non suivis (Nord-Kivu, Ituri, Bas-Uélé), des déplac",
+          "source": {
+            "candidate_id": "225-p06-b011-abd3e3e51e",
+            "date": "2026-12-25",
             "page": 6,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
           "source": {
-            "candidate_id": "224-p08-b000-5662f99a0d",
-            "date": "2026-12-24",
-            "page": 8,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "rupture à Makeke/Mandima) et la prise en charge nutritionnelle/LNPE/SLM des nourrissons et cas MAS/MAM. Le suivi clinique détaillé d'un cas critique illustre la stabilisation sous réanimation lourde à",
-          "source": {
-            "candidate_id": "224-p09-b000-6f3dd3f5a1",
-            "date": "2026-12-24",
-            "page": 9,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 103,
+      "candidate_passages": 107,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 42,
+      "distinct_reporting_sitreps": 43,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-10-19",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Nord-Ubangi",
       "recent_examples": [
         {
-          "excerpt": "notifiées, 197 validées (82 corps sans vie) et 16 confirmés (dernier cas le 14/12 à Bulongo/Mutwanga). La levée des refus d'isolement et le rétablissement de la complétude des 7 sites manquants demeur",
+          "excerpt": "La coordination fait face à des fragilités opérationnelles et structurelles majeures : une complétude et une promptitude inégales des rapports selon les provinces et les piliers (notamment en CREC en ",
           "source": {
-            "candidate_id": "224-p07-b000-e3f3948d0b",
-            "date": "2026-12-24",
-            "page": 7,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "candidate_id": "225-p04-b004-5c7de7acc9",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "rupture à Makeke/Mandima) et la prise en charge nutritionnelle/LNPE/SLM des nourrissons et cas MAS/MAM. Le suivi clinique détaillé d'un cas critique illustre la stabilisation sous réanimation lourde à",
+          "excerpt": "Le défi majeur de la surveillance réside dans l’insuffisance de détection et de suivi exhaustif des contacts, marquée par des contacts jamais vus ou non suivis (Nord-Kivu, Ituri, Bas-Uélé), des déplac",
           "source": {
-            "candidate_id": "224-p09-b000-6f3dd3f5a1",
-            "date": "2026-12-24",
-            "page": 9,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "candidate_id": "225-p06-b011-abd3e3e51e",
+            "date": "2026-12-25",
+            "page": 6,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
             "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
@@ -14776,14 +14854,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 100,
+      "candidate_passages": 101,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 49,
+      "distinct_reporting_sitreps": 50,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-09-11",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Sud-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
+          "source": {
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
         {
           "excerpt": "notifiées, 197 validées (82 corps sans vie) et 16 confirmés (dernier cas le 14/12 à Bulongo/Mutwanga). La levée des refus d'isolement et le rétablissement de la complétude des 7 sites manquants demeur",
           "source": {
@@ -14803,71 +14891,71 @@
             "report_number": 224,
             "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
-        },
-        {
-          "excerpt": "rupture à Makeke/Mandima) et la prise en charge nutritionnelle/LNPE/SLM des nourrissons et cas MAS/MAM. Le suivi clinique détaillé d'un cas critique illustre la stabilisation sous réanimation lourde à",
-          "source": {
-            "candidate_id": "224-p09-b000-6f3dd3f5a1",
-            "date": "2026-12-24",
-            "page": 9,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 480,
+      "candidate_passages": 484,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 143,
+      "distinct_reporting_sitreps": 144,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-07-02",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Tshopo",
       "recent_examples": [
         {
-          "excerpt": "Les deux provinces font face à des contraintes structurelles et opérationnelles convergentes qui fragilisent la chaîne de riposte : refus de transfert et d'isolement (notamment 87 % des alertes validé",
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
           "source": {
-            "candidate_id": "224-p04-b004-f21a87b150",
-            "date": "2026-12-24",
-            "page": 4,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
-          "source": {
-            "candidate_id": "224-p06-b011-44dd88838c",
-            "date": "2026-12-24",
-            "page": 6,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "notifiées, 197 validées (82 corps sans vie) et 16 confirmés (dernier cas le 14/12 à Bulongo/Mutwanga). La levée des refus d'isolement et le rétablissement de la complétude des 7 sites manquants demeur",
-          "source": {
-            "candidate_id": "224-p07-b000-e3f3948d0b",
-            "date": "2026-12-24",
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
             "page": 7,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "au jour suivant), tout en menant le briefing de 331 prestataires et le suivi de 165 ESS mais sans distribution de kits PCI. Haut-Uélé : Les activités ont inclus l'ouverture de 1/1 ring (100 %), la déc",
+          "source": {
+            "candidate_id": "225-p08-b000-1368df5cd8",
+            "date": "2026-12-25",
+            "page": 8,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "Défi majeur La prise en charge est freinée par le suivi des cas critiques, notamment en Ituri (16 malades critiques) et au Haut-Uélé (2 malades critiques), ainsi que par la nécessité de maintenir la q",
+          "source": {
+            "candidate_id": "225-p09-b000-6d98be1c16",
+            "date": "2026-12-25",
+            "page": 9,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 207,
+      "candidate_passages": 208,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 107,
+      "distinct_reporting_sitreps": 108,
       "event_type_candidate": "resource_constraint",
       "first_report_date": "2026-05-14",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "geography_not_explicit",
       "recent_examples": [
+        {
+          "excerpt": "Les alertes prioritaires à 24–72 h portent sur la pré-rupture en EPI (combinaisons Tyvek et Tychem) et le besoin de deux pirogues motorisées pour la traversée de Lubunga, en plus de la nécessité d'ass",
+          "source": {
+            "candidate_id": "225-p10-b001-70efa363f6",
+            "date": "2026-12-25",
+            "page": 10,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
         {
           "excerpt": "de Kabondo (OMS), assuré l'appui transport aux piliers et actualisé les stocks. Le besoin de 2 pirogues motorisées pour Lubunga et la pré-rupture en EPI (Tyvek et Tychem) constituent les alertes majeu",
           "source": {
@@ -14887,225 +14975,215 @@
             "report_number": 223,
             "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
           }
-        },
-        {
-          "excerpt": "Insuffisance de matériels de prise en charge dans les ESS, manque d'outils informatiques et de suivi des stocks, absence d'internet dans certains BCZ, et déficit de moyens de transport. 3. Sécurité Pr",
-          "source": {
-            "candidate_id": "223-p11-b002-c507683042",
-            "date": "2026-12-23",
-            "page": 11,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 99,
+      "candidate_passages": 103,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 60,
+      "distinct_reporting_sitreps": 61,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-08-19",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
         {
-          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
+          "excerpt": "La coordination fait face à des fragilités opérationnelles et structurelles majeures : une complétude et une promptitude inégales des rapports selon les provinces et les piliers (notamment en CREC en ",
           "source": {
-            "candidate_id": "224-p06-b011-44dd88838c",
-            "date": "2026-12-24",
+            "candidate_id": "225-p04-b004-5c7de7acc9",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "Le défi majeur de la surveillance réside dans l’insuffisance de détection et de suivi exhaustif des contacts, marquée par des contacts jamais vus ou non suivis (Nord-Kivu, Ituri, Bas-Uélé), des déplac",
+          "source": {
+            "candidate_id": "225-p06-b011-abd3e3e51e",
+            "date": "2026-12-25",
             "page": 6,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
           "source": {
-            "candidate_id": "224-p10-b000-7d4f3ffc32",
-            "date": "2026-12-24",
-            "page": 10,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "Défi majeur Rupture de stock de vaccins menaçant la PEP autour des nouveaux cas (Haut-Uélé), couverture inégale des contacts hors des foyers principaux, et suivi rigoureux des MAPI ainsi que de la ges",
-          "source": {
-            "candidate_id": "223-p10-b000-a84fc1d20d",
-            "date": "2026-12-23",
-            "page": 10,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 136,
+      "candidate_passages": 141,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 88,
+      "distinct_reporting_sitreps": 89,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-07-30",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
-          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
+          "excerpt": "La coordination fait face à des fragilités opérationnelles et structurelles majeures : une complétude et une promptitude inégales des rapports selon les provinces et les piliers (notamment en CREC en ",
           "source": {
-            "candidate_id": "224-p10-b000-7d4f3ffc32",
-            "date": "2026-12-24",
-            "page": 10,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "La coordination reste confrontée à des fragilités transversales de traçabilité et d'harmonisation, marquées par des écarts de compteurs entre tableaux, des déficits de complétude des rapports (notamme",
-          "source": {
-            "candidate_id": "223-p04-b004-bfe14f9239",
-            "date": "2026-12-23",
+            "candidate_id": "225-p04-b004-5c7de7acc9",
+            "date": "2026-12-25",
             "page": 4,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Défi majeur Rupture de stock de vaccins menaçant la PEP autour des nouveaux cas (Haut-Uélé), couverture inégale des contacts hors des foyers principaux, et suivi rigoureux des MAPI ainsi que de la ges",
+          "excerpt": "Le défi majeur de la surveillance réside dans l’insuffisance de détection et de suivi exhaustif des contacts, marquée par des contacts jamais vus ou non suivis (Nord-Kivu, Ituri, Bas-Uélé), des déplac",
           "source": {
-            "candidate_id": "223-p10-b000-a84fc1d20d",
-            "date": "2026-12-23",
-            "page": 10,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        }
-      ],
-      "review_status": "UNVERIFIED_THEME_CLUSTER"
-    },
-    {
-      "candidate_passages": 187,
-      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 112,
-      "event_type_candidate": "security_incident",
-      "first_report_date": "2026-05-24",
-      "last_report_date": "2026-12-24",
-      "province_mention": "Ituri",
-      "recent_examples": [
-        {
-          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
-          "source": {
-            "candidate_id": "224-p06-b011-44dd88838c",
-            "date": "2026-12-24",
+            "candidate_id": "225-p06-b011-abd3e3e51e",
+            "date": "2026-12-25",
             "page": 6,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
           "source": {
-            "candidate_id": "224-p10-b000-7d4f3ffc32",
-            "date": "2026-12-24",
-            "page": 10,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "Défi majeur Rupture de stock de vaccins menaçant la PEP autour des nouveaux cas (Haut-Uélé), couverture inégale des contacts hors des foyers principaux, et suivi rigoureux des MAPI ainsi que de la ges",
-          "source": {
-            "candidate_id": "223-p10-b000-a84fc1d20d",
-            "date": "2026-12-23",
-            "page": 10,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 179,
+      "candidate_passages": 192,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
       "distinct_reporting_sitreps": 113,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-05-24",
-      "last_report_date": "2026-12-24",
-      "province_mention": "Nord-Kivu",
+      "last_report_date": "2026-12-25",
+      "province_mention": "Ituri",
       "recent_examples": [
         {
-          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
+          "excerpt": "La coordination fait face à des fragilités opérationnelles et structurelles majeures : une complétude et une promptitude inégales des rapports selon les provinces et les piliers (notamment en CREC en ",
           "source": {
-            "candidate_id": "224-p06-b011-44dd88838c",
-            "date": "2026-12-24",
+            "candidate_id": "225-p04-b004-5c7de7acc9",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "Le défi majeur de la surveillance réside dans l’insuffisance de détection et de suivi exhaustif des contacts, marquée par des contacts jamais vus ou non suivis (Nord-Kivu, Ituri, Bas-Uélé), des déplac",
+          "source": {
+            "candidate_id": "225-p06-b011-abd3e3e51e",
+            "date": "2026-12-25",
             "page": 6,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
           "source": {
-            "candidate_id": "224-p10-b000-7d4f3ffc32",
-            "date": "2026-12-24",
-            "page": 10,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "Défi majeur Rupture de stock de vaccins menaçant la PEP autour des nouveaux cas (Haut-Uélé), couverture inégale des contacts hors des foyers principaux, et suivi rigoureux des MAPI ainsi que de la ges",
-          "source": {
-            "candidate_id": "223-p10-b000-a84fc1d20d",
-            "date": "2026-12-23",
-            "page": 10,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 28,
+      "candidate_passages": 184,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 19,
+      "distinct_reporting_sitreps": 114,
+      "event_type_candidate": "security_incident",
+      "first_report_date": "2026-05-24",
+      "last_report_date": "2026-12-25",
+      "province_mention": "Nord-Kivu",
+      "recent_examples": [
+        {
+          "excerpt": "La coordination fait face à des fragilités opérationnelles et structurelles majeures : une complétude et une promptitude inégales des rapports selon les provinces et les piliers (notamment en CREC en ",
+          "source": {
+            "candidate_id": "225-p04-b004-5c7de7acc9",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "Le défi majeur de la surveillance réside dans l’insuffisance de détection et de suivi exhaustif des contacts, marquée par des contacts jamais vus ou non suivis (Nord-Kivu, Ituri, Bas-Uélé), des déplac",
+          "source": {
+            "candidate_id": "225-p06-b011-abd3e3e51e",
+            "date": "2026-12-25",
+            "page": 6,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
+          "source": {
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        }
+      ],
+      "review_status": "UNVERIFIED_THEME_CLUSTER"
+    },
+    {
+      "candidate_passages": 31,
+      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
+      "distinct_reporting_sitreps": 20,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-10-30",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-25",
       "province_mention": "Nord-Ubangi",
       "recent_examples": [
         {
-          "excerpt": "Défi majeur Rupture de stock de vaccins menaçant la PEP autour des nouveaux cas (Haut-Uélé), couverture inégale des contacts hors des foyers principaux, et suivi rigoureux des MAPI ainsi que de la ges",
+          "excerpt": "La coordination fait face à des fragilités opérationnelles et structurelles majeures : une complétude et une promptitude inégales des rapports selon les provinces et les piliers (notamment en CREC en ",
           "source": {
-            "candidate_id": "223-p10-b000-a84fc1d20d",
-            "date": "2026-12-23",
-            "page": 10,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "candidate_id": "225-p04-b004-5c7de7acc9",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "2.9. Communication sur les risques et engagement communautaire (CREC) 2.9.1. Principales actions Nord-Kivu : Le pilier a mobilisé 127 563 personnes en VAD, 22 691 en causeries, 10 592 en communication",
+          "excerpt": "Le défi majeur de la surveillance réside dans l’insuffisance de détection et de suivi exhaustif des contacts, marquée par des contacts jamais vus ou non suivis (Nord-Kivu, Ituri, Bas-Uélé), des déplac",
           "source": {
-            "candidate_id": "222-p10-b000-f4910dbd8b",
-            "date": "2026-12-22",
-            "page": 10,
-            "report_number": 222,
-            "source_sha256": "35b663b89a34f7eda8f48d9d180ff673b61d77d90ca19268e62382731d9d3198"
-          }
-        },
-        {
-          "excerpt": "Au 21 décembre 2026, le taux de suivi des contacts s'établit à 78,6 % (24 137/30 712), contre 77,4 % la veille, en deçà du seuil de 95 %. En Ituri, le taux recule (83,6 % ; 9 653/11 549, contre 91,9 %",
-          "source": {
-            "candidate_id": "221-p06-b010-97c26b2aca",
-            "date": "2026-12-21",
+            "candidate_id": "225-p06-b011-abd3e3e51e",
+            "date": "2026-12-25",
             "page": 6,
-            "report_number": 221,
-            "source_sha256": "dee93da77c8d21586247d128d31dd2de3e5ce4006b78de6d9ed9e119f3134e43"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
+          "source": {
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
@@ -15154,14 +15232,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 38,
+      "candidate_passages": 39,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 29,
+      "distinct_reporting_sitreps": 30,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-10-28",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-25",
       "province_mention": "Sud-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
+          "source": {
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
         {
           "excerpt": "Défi majeur Rupture de stock de vaccins menaçant la PEP autour des nouveaux cas (Haut-Uélé), couverture inégale des contacts hors des foyers principaux, et suivi rigoureux des MAPI ainsi que de la ges",
           "source": {
@@ -15181,55 +15269,45 @@
             "report_number": 222,
             "source_sha256": "35b663b89a34f7eda8f48d9d180ff673b61d77d90ca19268e62382731d9d3198"
           }
-        },
-        {
-          "excerpt": "Au 21 décembre 2026, le taux de suivi des contacts s'établit à 78,6 % (24 137/30 712), contre 77,4 % la veille, en deçà du seuil de 95 %. En Ituri, le taux recule (83,6 % ; 9 653/11 549, contre 91,9 %",
-          "source": {
-            "candidate_id": "221-p06-b010-97c26b2aca",
-            "date": "2026-12-21",
-            "page": 6,
-            "report_number": 221,
-            "source_sha256": "dee93da77c8d21586247d128d31dd2de3e5ce4006b78de6d9ed9e119f3134e43"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 145,
+      "candidate_passages": 147,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 88,
+      "distinct_reporting_sitreps": 89,
       "event_type_candidate": "security_incident",
       "first_report_date": "2026-07-14",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Tshopo",
       "recent_examples": [
+        {
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
+          "source": {
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "Défi majeur La prise en charge est freinée par le suivi des cas critiques, notamment en Ituri (16 malades critiques) et au Haut-Uélé (2 malades critiques), ainsi que par la nécessité de maintenir la q",
+          "source": {
+            "candidate_id": "225-p09-b000-6d98be1c16",
+            "date": "2026-12-25",
+            "page": 9,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
         {
           "excerpt": "Les deux provinces font face à des contraintes structurelles et opérationnelles convergentes qui fragilisent la chaîne de riposte : refus de transfert et d'isolement (notamment 87 % des alertes validé",
           "source": {
             "candidate_id": "224-p04-b004-f21a87b150",
             "date": "2026-12-24",
             "page": 4,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
-          "source": {
-            "candidate_id": "224-p06-b011-44dd88838c",
-            "date": "2026-12-24",
-            "page": 6,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
-          "source": {
-            "candidate_id": "224-p10-b000-7d4f3ffc32",
-            "date": "2026-12-24",
-            "page": 10,
             "report_number": 224,
             "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
@@ -15280,126 +15358,42 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 192,
+      "candidate_passages": 195,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 88,
+      "distinct_reporting_sitreps": 89,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-08-20",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Bas-Uélé",
       "recent_examples": [
         {
-          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
+          "excerpt": "La coordination fait face à des fragilités opérationnelles et structurelles majeures : une complétude et une promptitude inégales des rapports selon les provinces et les piliers (notamment en CREC en ",
           "source": {
-            "candidate_id": "224-p06-b011-44dd88838c",
-            "date": "2026-12-24",
-            "page": 6,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "candidate_id": "225-p04-b004-5c7de7acc9",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
           "source": {
-            "candidate_id": "224-p08-b000-5662f99a0d",
-            "date": "2026-12-24",
-            "page": 8,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
-          "source": {
-            "candidate_id": "224-p10-b000-7d4f3ffc32",
-            "date": "2026-12-24",
-            "page": 10,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        }
-      ],
-      "review_status": "UNVERIFIED_THEME_CLUSTER"
-    },
-    {
-      "candidate_passages": 202,
-      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 101,
-      "event_type_candidate": "service_disruption",
-      "first_report_date": "2026-08-07",
-      "last_report_date": "2026-12-24",
-      "province_mention": "Haut-Uélé",
-      "recent_examples": [
-        {
-          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
-          "source": {
-            "candidate_id": "224-p08-b000-5662f99a0d",
-            "date": "2026-12-24",
-            "page": 8,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
-          "source": {
-            "candidate_id": "224-p10-b000-7d4f3ffc32",
-            "date": "2026-12-24",
-            "page": 10,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
-          "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
             "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        }
-      ],
-      "review_status": "UNVERIFIED_THEME_CLUSTER"
-    },
-    {
-      "candidate_passages": 269,
-      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 137,
-      "event_type_candidate": "service_disruption",
-      "first_report_date": "2026-07-06",
-      "last_report_date": "2026-12-24",
-      "province_mention": "Ituri",
-      "recent_examples": [
-        {
-          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
-          "source": {
-            "candidate_id": "224-p06-b011-44dd88838c",
-            "date": "2026-12-24",
-            "page": 6,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
+          "excerpt": "au jour suivant), tout en menant le briefing de 331 prestataires et le suivi de 165 ESS mais sans distribution de kits PCI. Haut-Uélé : Les activités ont inclus l'ouverture de 1/1 ring (100 %), la déc",
           "source": {
-            "candidate_id": "224-p08-b000-5662f99a0d",
-            "date": "2026-12-24",
+            "candidate_id": "225-p08-b000-1368df5cd8",
+            "date": "2026-12-25",
             "page": 8,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
-          "source": {
-            "candidate_id": "224-p10-b000-7d4f3ffc32",
-            "date": "2026-12-24",
-            "page": 10,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
@@ -15408,82 +15402,166 @@
     {
       "candidate_passages": 206,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 103,
+      "distinct_reporting_sitreps": 102,
       "event_type_candidate": "service_disruption",
-      "first_report_date": "2026-06-02",
-      "last_report_date": "2026-12-24",
-      "province_mention": "Nord-Kivu",
+      "first_report_date": "2026-08-07",
+      "last_report_date": "2026-12-25",
+      "province_mention": "Haut-Uélé",
       "recent_examples": [
         {
-          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
+          "excerpt": "La coordination fait face à des fragilités opérationnelles et structurelles majeures : une complétude et une promptitude inégales des rapports selon les provinces et les piliers (notamment en CREC en ",
           "source": {
-            "candidate_id": "224-p06-b011-44dd88838c",
-            "date": "2026-12-24",
-            "page": 6,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "candidate_id": "225-p04-b004-5c7de7acc9",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
+          "excerpt": "ambulances en panne, délabrement WASH), l’arrêt de la vaccination au Haut-Uélé par dépassement budgétaire, ainsi que le déficit chronique de mobilité, de connectivité et de prise en charge logistique/",
           "source": {
-            "candidate_id": "224-p08-b000-5662f99a0d",
-            "date": "2026-12-24",
-            "page": 8,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "candidate_id": "225-p05-b000-20233dd377",
+            "date": "2026-12-25",
+            "page": 5,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Bas-Uélé : L'équipe a noté la grève des superviseurs PCI et l'accompagnement des RECO de la Croix-Rouge par FHI360, puis mené des visites à domicile (2 711 personnes à Bondo, Ganga, Buta), des causeri",
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
           "source": {
-            "candidate_id": "224-p10-b000-7d4f3ffc32",
-            "date": "2026-12-24",
-            "page": 10,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 66,
+      "candidate_passages": 272,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 35,
+      "distinct_reporting_sitreps": 138,
+      "event_type_candidate": "service_disruption",
+      "first_report_date": "2026-07-06",
+      "last_report_date": "2026-12-25",
+      "province_mention": "Ituri",
+      "recent_examples": [
+        {
+          "excerpt": "La coordination fait face à des fragilités opérationnelles et structurelles majeures : une complétude et une promptitude inégales des rapports selon les provinces et les piliers (notamment en CREC en ",
+          "source": {
+            "candidate_id": "225-p04-b004-5c7de7acc9",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
+          "source": {
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "au jour suivant), tout en menant le briefing de 331 prestataires et le suivi de 165 ESS mais sans distribution de kits PCI. Haut-Uélé : Les activités ont inclus l'ouverture de 1/1 ring (100 %), la déc",
+          "source": {
+            "candidate_id": "225-p08-b000-1368df5cd8",
+            "date": "2026-12-25",
+            "page": 8,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        }
+      ],
+      "review_status": "UNVERIFIED_THEME_CLUSTER"
+    },
+    {
+      "candidate_passages": 209,
+      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
+      "distinct_reporting_sitreps": 104,
+      "event_type_candidate": "service_disruption",
+      "first_report_date": "2026-06-02",
+      "last_report_date": "2026-12-25",
+      "province_mention": "Nord-Kivu",
+      "recent_examples": [
+        {
+          "excerpt": "La coordination fait face à des fragilités opérationnelles et structurelles majeures : une complétude et une promptitude inégales des rapports selon les provinces et les piliers (notamment en CREC en ",
+          "source": {
+            "candidate_id": "225-p04-b004-5c7de7acc9",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
+          "source": {
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "au jour suivant), tout en menant le briefing de 331 prestataires et le suivi de 165 ESS mais sans distribution de kits PCI. Haut-Uélé : Les activités ont inclus l'ouverture de 1/1 ring (100 %), la déc",
+          "source": {
+            "candidate_id": "225-p08-b000-1368df5cd8",
+            "date": "2026-12-25",
+            "page": 8,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        }
+      ],
+      "review_status": "UNVERIFIED_THEME_CLUSTER"
+    },
+    {
+      "candidate_passages": 69,
+      "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
+      "distinct_reporting_sitreps": 36,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-10-30",
-      "last_report_date": "2026-12-23",
+      "last_report_date": "2026-12-25",
       "province_mention": "Nord-Ubangi",
       "recent_examples": [
         {
-          "excerpt": "14/12 à Bulongo/Mutwanga). La remontée des 7 sites manquants et la poursuite du contrôle aux points stratégiques demeurent essentielles. Tshopo : Le dispositif a enregistré 41 728 voyageurs passés, av",
+          "excerpt": "La coordination fait face à des fragilités opérationnelles et structurelles majeures : une complétude et une promptitude inégales des rapports selon les provinces et les piliers (notamment en CREC en ",
           "source": {
-            "candidate_id": "223-p07-b000-448c4f96cb",
-            "date": "2026-12-23",
+            "candidate_id": "225-p04-b004-5c7de7acc9",
+            "date": "2026-12-25",
+            "page": 4,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
+          "source": {
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
             "page": 7,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         },
         {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
+          "excerpt": "au jour suivant), tout en menant le briefing de 331 prestataires et le suivi de 165 ESS mais sans distribution de kits PCI. Haut-Uélé : Les activités ont inclus l'ouverture de 1/1 ring (100 %), la déc",
           "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
+            "candidate_id": "225-p08-b000-1368df5cd8",
+            "date": "2026-12-25",
             "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
-        },
-        {
-          "excerpt": "kits ménages, faible formation des prestataires/PPL, grève des superviseurs PCI (Bas-Uélé), absence d'incinérateurs en morgue, et refus familiaux ou échecs de prélèvement/swab lors des EDS. 2.5. Prise",
-          "source": {
-            "candidate_id": "223-p09-b000-27739c53c1",
-            "date": "2026-12-23",
-            "page": 9,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
           }
         }
       ],
@@ -15532,14 +15610,24 @@
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 79,
+      "candidate_passages": 80,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 42,
+      "distinct_reporting_sitreps": 43,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-10-29",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Sud-Ubangi",
       "recent_examples": [
+        {
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
+          "source": {
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
         {
           "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
           "source": {
@@ -15559,55 +15647,45 @@
             "report_number": 223,
             "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
           }
-        },
-        {
-          "excerpt": "Watsa). La poursuite de la réactivité analytique et l'harmonisation des compteurs entre tableaux demeurent à consolider. Nord-Ubangi : L'activité rapporte 1 nouvel échantillon reçu, 0 reprélèvement, 1",
-          "source": {
-            "candidate_id": "223-p08-b000-814ddf5106",
-            "date": "2026-12-23",
-            "page": 8,
-            "report_number": 223,
-            "source_sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68"
-          }
         }
       ],
       "review_status": "UNVERIFIED_THEME_CLUSTER"
     },
     {
-      "candidate_passages": 237,
+      "candidate_passages": 239,
       "caution": "May combine unrelated events; no incident identity or causal claim is asserted.",
-      "distinct_reporting_sitreps": 112,
+      "distinct_reporting_sitreps": 113,
       "event_type_candidate": "service_disruption",
       "first_report_date": "2026-07-16",
-      "last_report_date": "2026-12-24",
+      "last_report_date": "2026-12-25",
       "province_mention": "Tshopo",
       "recent_examples": [
+        {
+          "excerpt": "notifiée ce jour mais avec une complétude des rapports de 69,6 % (16/23) et un cumul de 465 alertes remontées (197 validées, 82 corps interceptés). Sud-Ubangi : Sur l’axe Akula (ZS Bulu, Port Akula), ",
+          "source": {
+            "candidate_id": "225-p07-b000-d874fbe9d0",
+            "date": "2026-12-25",
+            "page": 7,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
+        {
+          "excerpt": "au jour suivant), tout en menant le briefing de 331 prestataires et le suivi de 165 ESS mais sans distribution de kits PCI. Haut-Uélé : Les activités ont inclus l'ouverture de 1/1 ring (100 %), la déc",
+          "source": {
+            "candidate_id": "225-p08-b000-1368df5cd8",
+            "date": "2026-12-25",
+            "page": 8,
+            "report_number": 225,
+            "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+          }
+        },
         {
           "excerpt": "Les deux provinces font face à des contraintes structurelles et opérationnelles convergentes qui fragilisent la chaîne de riposte : refus de transfert et d'isolement (notamment 87 % des alertes validé",
           "source": {
             "candidate_id": "224-p04-b004-f21a87b150",
             "date": "2026-12-24",
             "page": 4,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "Les principaux défis portent sur le refus de transfert et d'isolement des alertes validées (notamment 87 % non isolées en Tshopo), la faible remontée des alertes communautaires et des décès liée aux r",
-          "source": {
-            "candidate_id": "224-p06-b011-44dd88838c",
-            "date": "2026-12-24",
-            "page": 6,
-            "report_number": 224,
-            "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-          }
-        },
-        {
-          "excerpt": "Dakar) et suivi de la disponibilité des réactifs/EPI. La poursuite des SOP, des inventaires et du suivi de la chaîne d'analyse reste à maintenir. Défi majeur Le pilier doit consolider la réconciliatio",
-          "source": {
-            "candidate_id": "224-p08-b000-5662f99a0d",
-            "date": "2026-12-24",
-            "page": 8,
             "report_number": 224,
             "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
           }
@@ -15760,19 +15838,35 @@
       ]
     },
     {
-      "distinct_sitreps": 20,
+      "distinct_sitreps": 21,
       "example_source": {
-        "candidate_id": "224-p12-b007-a25f7bfabc",
-        "date": "2026-12-24",
-        "page": 12,
-        "report_number": 224,
-        "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
+        "candidate_id": "225-p11-b007-a25f7bfabc",
+        "date": "2026-12-25",
+        "page": 11,
+        "report_number": 225,
+        "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
       },
       "first_date": "2026-11-28",
-      "last_date": "2026-12-24",
+      "last_date": "2026-12-25",
       "source_text_sha256": "a25f7bfabc283e35867afe9a50db326310ed8edaf300ce33f5e9e194d93be4dc",
       "topic_candidates": [
         "unclassified"
+      ]
+    },
+    {
+      "distinct_sitreps": 20,
+      "example_source": {
+        "candidate_id": "225-p11-b009-91c3ebdb7c",
+        "date": "2026-12-25",
+        "page": 11,
+        "report_number": 225,
+        "source_sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b"
+      },
+      "first_date": "2026-12-06",
+      "last_date": "2026-12-25",
+      "source_text_sha256": "91c3ebdb7cd736bb2bcc5e49318aced4456e16369c14f46b4b0bf676dcddc3bb",
+      "topic_candidates": [
+        "contact_tracing"
       ]
     },
     {
@@ -15806,22 +15900,6 @@
       "source_text_sha256": "814389b29ef81793afaf659bde72e072a483280820a9eda0bba2a5a82cfe58ff",
       "topic_candidates": [
         "security"
-      ]
-    },
-    {
-      "distinct_sitreps": 19,
-      "example_source": {
-        "candidate_id": "224-p12-b009-91c3ebdb7c",
-        "date": "2026-12-24",
-        "page": 12,
-        "report_number": 224,
-        "source_sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8"
-      },
-      "first_date": "2026-12-06",
-      "last_date": "2026-12-24",
-      "source_text_sha256": "91c3ebdb7cd736bb2bcc5e49318aced4456e16369c14f46b4b0bf676dcddc3bb",
-      "topic_candidates": [
-        "contact_tracing"
       ]
     },
     {
@@ -18834,10 +18912,10 @@
       ]
     }
   ],
-  "generated_at": "2026-12-26T11:48:39.157622+00:00",
+  "generated_at": "2026-12-27T11:31:42.367147+00:00",
   "interpretation_limit": "Counts measure source text coverage and mention frequency, NOT outbreak event incidence, response effectiveness, or causal effects.",
   "methodology": "Lexical grouping by tags and mentioned province; repeated exact source-text hashes are not independent incidents.",
-  "reports_classified": 215,
+  "reports_classified": 216,
   "review_status": "REVIEW_REQUIRED",
   "schema_version": "bdbv-narrative-signals-v1"
 }
