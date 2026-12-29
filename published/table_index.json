@@ -1,6 +1,37 @@
 {
   "all_reports": [
     {
+      "date": "2026-12-27",
+      "quality_flags_count": 9,
+      "report_number": 227,
+      "rows_by_table": {
+        "table_1": 8,
+        "table_2": 69,
+        "table_3": 0,
+        "table_4": 4
+      },
+      "sha256": "8cad089a32d4c6bc2534358e261159a719f42cb4ced2e9c60459c4ede95e0f70",
+      "snapshot_path": "tables/227_8cad089a32d4.json",
+      "status": "PARTIAL_REVIEW_REQUIRED",
+      "tables_available": 4,
+      "tables_machine_validated": 3
+    },
+    {
+      "date": "2026-12-26",
+      "quality_flags_count": 9,
+      "report_number": 226,
+      "rows_by_table": {
+        "table_1": 8,
+        "table_2": 69,
+        "table_3": 0
+      },
+      "sha256": "44572c9321af4eb4d65852ed91ea7e876e31c169a88ff9b1f27870cf1b553333",
+      "snapshot_path": "tables/226_44572c9321af.json",
+      "status": "PARTIAL_REVIEW_REQUIRED",
+      "tables_available": 3,
+      "tables_machine_validated": 2
+    },
+    {
       "date": "2026-12-25",
       "quality_flags_count": 10,
       "report_number": 225,
@@ -3177,6 +3208,37 @@
   "methodology": "Parsed SitRep tables 1–5; validation status per table; unvalidated cells remain in review_queue.",
   "reports": [
     {
+      "date": "2026-12-27",
+      "quality_flags_count": 9,
+      "report_number": 227,
+      "rows_by_table": {
+        "table_1": 8,
+        "table_2": 69,
+        "table_3": 0,
+        "table_4": 4
+      },
+      "sha256": "8cad089a32d4c6bc2534358e261159a719f42cb4ced2e9c60459c4ede95e0f70",
+      "snapshot_path": "tables/227_8cad089a32d4.json",
+      "status": "PARTIAL_REVIEW_REQUIRED",
+      "tables_available": 4,
+      "tables_machine_validated": 3
+    },
+    {
+      "date": "2026-12-26",
+      "quality_flags_count": 9,
+      "report_number": 226,
+      "rows_by_table": {
+        "table_1": 8,
+        "table_2": 69,
+        "table_3": 0
+      },
+      "sha256": "44572c9321af4eb4d65852ed91ea7e876e31c169a88ff9b1f27870cf1b553333",
+      "snapshot_path": "tables/226_44572c9321af.json",
+      "status": "PARTIAL_REVIEW_REQUIRED",
+      "tables_available": 3,
+      "tables_machine_validated": 2
+    },
+    {
       "date": "2026-12-25",
       "quality_flags_count": 10,
       "report_number": 225,
@@ -6230,8 +6292,8 @@
       "tables_machine_validated": 0
     }
   ],
-  "reports_processed": 216,
+  "reports_processed": 218,
   "schema_version": "bdbv-sitrep-tables-v1",
   "source_repository": "https://github.com/INRB-UMIE/BDBV2026-Data",
-  "unique_reports": 208
+  "unique_reports": 210
 }
